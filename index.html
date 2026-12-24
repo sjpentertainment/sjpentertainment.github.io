@@ -119,6 +119,8 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   max-width:610px;
   z-index:2;
 }
+.hero-tagline{display:inline-block;margin:8px 0 2px;padding:6px 11px;border:1px solid #ffffff70;border-radius:999px;background:#ffffff20;color:#fff;font-family:"Hind Siliguri",sans-serif;font-size:clamp(12px,1.6vw,15px);font-weight:600;backdrop-filter:blur(6px)}
+.hero-title span+span{margin-top:.035em}
 .hero-title{
   font-family:"Hind Siliguri",sans-serif;
   font-size:clamp(48px,7vw,78px);
@@ -229,7 +231,7 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
 <div id="searchPanel" hidden style="margin:-12px 0 18px"><input id="siteSearch" type="search" placeholder="খেলা, নাটক, সিনেমা খুঁজুন..." aria-label="কনটেন্ট খুঁজুন" style="width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;color:#17243a;font:inherit;box-shadow:0 4px 16px #20334a0a"></div>
 <section class="hero">
   <img class="hero-art hero-composite" src="https://sjp-technologies.github.io/sjp-play/file_000000009e6c9208946e3188add432b2.png" alt="ক্রিকেট, ফুটবল, বাংলা নাটক ও সিনেমার সমন্বিত বিনোদনচিত্র" fetchpriority="high">
-  <div class="hero-copy"><div class="eyebrow">THE HOME OF ENTERTAINMENT</div><h1 class="hero-title"><span>সব বিনোদন</span><span class="hero-title-accent">এক জায়গায়</span></h1><p>লাইভ স্পোর্টস, সেরা হাইলাইটস, বাংলা নাটক ও সিনেমা—আপনার পছন্দের বিনোদন, এক অভিজ্ঞতায়।</p><div class="actions"><button class="primary" onclick="document.querySelector('#live').scrollIntoView({behavior:'smooth'})">▶ এখনই দেখুন</button><button class="secondary" onclick="document.querySelector('#discover').scrollIntoView({behavior:'smooth'})">এক্সপ্লোর করুন</button></div></div>
+  <div class="hero-copy"><div class="eyebrow">THE HOME OF ENTERTAINMENT</div><div class="hero-tagline">বিনোদন ও খেলাধুলা সব একই প্লাটফর্মে</div><h1 class="hero-title" aria-label="সব বিনোদন এক জায়গায়"><span>সব বিনোদন</span><span class="hero-title-accent">এক জায়গায়</span></h1><p>লাইভ স্পোর্টস, সেরা হাইলাইটস, বাংলা নাটক ও সিনেমা—আপনার পছন্দের বিনোদন, এক অভিজ্ঞতায়।</p><div class="actions"><button class="primary" onclick="document.querySelector('#live').scrollIntoView({behavior:'smooth'})">▶ এখনই দেখুন</button><button class="secondary" onclick="document.querySelector('#discover').scrollIntoView({behavior:'smooth'})">এক্সপ্লোর করুন</button></div></div>
 </section>
 <nav class="chips" aria-label="Categories"><button class="chip active" data-filter="all">For You</button><button class="chip" data-filter="sports">🏆 Sports</button><button class="chip" data-filter="highlights">Highlights</button><button class="chip" data-filter="natok">বাংলা নাটক</button><button class="chip" data-filter="movies">Movies</button><button class="chip" data-filter="music">Music</button><button class="chip" data-filter="events">Live Events</button></nav>
 <section class="section" id="obiramChannel" aria-label="SJP-এর নিজস্ব YouTube চ্যানেল">
@@ -397,7 +399,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
    const obj=root?.match&&typeof root.match==='object'?{...root,...root.match}:root;
    return obj&&typeof obj==='object'?{...base,...obj,_detail:obj}:base;
  };
- const scoreStoreKey='sjp-play-live-score-cache-v2';
+ const scoreStoreKey='sjp-entertainment-live-score-cache-v3';
  const scoreStore=(()=>{try{return JSON.parse(localStorage.getItem(scoreStoreKey)||'{}')}catch{return {}}})();
  const saveScoreCache=()=>{try{localStorage.setItem(scoreStoreKey,JSON.stringify(scoreStore))}catch{}};
 
@@ -473,7 +475,9 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
  const matchSlug=m=>clean(m?.slug??m?.match_slug??m?.matchSlug??m?.url_slug??m?.match?.slug??m?.event?.slug??m?.fixture?.slug??m?.url?.split('/').filter(Boolean).pop()??m?.match_url?.split('/').filter(Boolean).pop());
  const makeMatchSlug=m=>[team(m,'home'),team(m,'away')].map(x=>clean(x).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')).filter(Boolean).join('-vs-');
  async function enrichLiveMatches(rows){
-   const targets=rows.filter(x=>x.sport.sport==='cricket'&&(isLive(x.m)||!score(x.m,'home','cricket')||!score(x.m,'away','cricket'))&&(matchId(x.m)||matchSlug(x.m)||makeMatchSlug(x.m)));
+   // Only enrich genuinely live cricket matches; do not stall the whole list
+   // while requesting details for dozens of upcoming/finished fixtures.
+   const targets=rows.filter(x=>x.sport.sport==='cricket'&&isLive(x.m)&&(!score(x.m,'home','cricket')||!score(x.m,'away','cricket'))&&(matchId(x.m)||matchSlug(x.m)||makeMatchSlug(x.m))).slice(0,8);
    for(const item of targets){
      const id=matchId(item.m),slug=matchSlug(item.m)||makeMatchSlug(item.m),key=item.sport.sport+':'+(id||slug),saved=scoreStore[key];
      if(saved&&Date.now()-saved.at<60*1000)item.m=detailMerge(item.m,saved.data);
@@ -525,8 +529,8 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
    if(!shown){const p=document.createElement('p');p.className='match';p.textContent='এই মুহূর্তে নির্ভরযোগ্যভাবে দেখানোর মতো সম্পূর্ণ ম্যাচের তথ্য পাওয়া যায়নি। দল ও সময় নিশ্চিত না হলে অসম্পূর্ণ ম্যাচ দেখানো হবে না।';strip.append(p);}host.append(strip);}
  tabs.addEventListener('click',e=>{const b=e.target.closest('[data-sports-category]');if(b)render(b.dataset.sportsCategory);});
  let loadBusy=false;
- async function load(){if(loadBusy)return;loadBusy=true;try{const results=await Promise.allSettled(feeds.map(async f=>{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);try{const r=await fetch('https://sportscore.com/api/widget/matches/?sport='+f.sport+'&limit=50',{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();const payload=d?.data??d?.response??d?.result??d;const items=Array.isArray(d.matches)?d.matches:Array.isArray(payload?.matches)?payload.matches:Array.isArray(payload?.events)?payload.events:Array.isArray(payload?.fixtures)?payload.fixtures:Array.isArray(payload?.results)?payload.results:Array.isArray(payload)?payload:[];return {feed:f,items};}finally{clearTimeout(timer);}}));const good=results.filter(x=>x.status==='fulfilled').map(x=>x.value);all=good.flatMap(x=>x.items.map(m=>({m,sport:x.feed})));await enrichLiveMatches(all);all.sort((a,b)=>Number(isLive(b.m))-Number(isLive(a.m)));if(good.length){render(tabs.querySelector('.chip.active')?.dataset.sportsCategory||'cricket');if(!all.length)console.warn('SJP Entertainment sports feed: providers returned no matches');}else{host.textContent='লাইভ স্কোর সার্ভার থেকে সাড়া পাওয়া যাচ্ছে না। কিছুক্ষণ পর আবার চেষ্টা করুন।';console.warn('SJP Entertainment sports feeds failed:',results.map(x=>x.reason));}}finally{loadBusy=false;}}
- load();setInterval(load,180000);
+ async function load(){if(loadBusy)return;loadBusy=true;try{const results=await Promise.allSettled(feeds.map(async f=>{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);try{const r=await fetch('https://sportscore.com/api/widget/matches/?sport='+f.sport+'&limit=50',{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();const payload=d?.data??d?.response??d?.result??d;const items=Array.isArray(d.matches)?d.matches:Array.isArray(payload?.matches)?payload.matches:Array.isArray(payload?.events)?payload.events:Array.isArray(payload?.fixtures)?payload.fixtures:Array.isArray(payload?.results)?payload.results:Array.isArray(payload)?payload:[];return {feed:f,items};}finally{clearTimeout(timer);}}));const good=results.filter(x=>x.status==='fulfilled').map(x=>x.value);all=good.flatMap(x=>x.items.map(m=>({m,sport:x.feed})));all.sort((a,b)=>Number(isLive(b.m))-Number(isLive(a.m)));if(good.length){const selected=tabs.querySelector('.chip.active')?.dataset.sportsCategory||'cricket';render(selected);if(!all.length)console.warn('SJP Entertainment sports feed: providers returned no matches');/* Render fixtures first; enrich only live score gaps afterwards. */await enrichLiveMatches(all);all.sort((a,b)=>Number(isLive(b.m))-Number(isLive(a.m)));render(selected);}else{host.textContent='লাইভ স্কোর সার্ভার থেকে সাড়া পাওয়া যাচ্ছে না। কিছুক্ষণ পর আবার চেষ্টা করুন।';console.warn('SJP Entertainment sports feeds failed:',results.map(x=>x.reason));}}finally{loadBusy=false;}}
+ load();setInterval(load,60000);
 })();
 </script>
 </body></html>
