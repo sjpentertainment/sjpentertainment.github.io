@@ -1,0 +1,77 @@
+name: Sync SJP Play published video records
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "watch.html"
+      - ".github/workflows/sync-published-videos.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: published-video-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout site
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch approved video list from the existing SJP Play API
+        run: |
+          mkdir -p data
+          node <<'NODE'
+          const fs = require("fs");
+          const url = "https://sjp-play-api.shahjalalpramanik-bpl.workers.dev/api/videos?src=sjp-entertainment";
+          (async () => {
+            const response = await fetch(url, {
+              headers: { accept: "application/json", "user-agent": "SJP-Entertainment-Published-Video-Sync/1.0" },
+              signal: AbortSignal.timeout(20000)
+            });
+            if (!response.ok) throw new Error("SJP Play API returned HTTP " + response.status);
+            const payload = await response.json();
+            if (!payload || !Array.isArray(payload.items)) throw new Error("Unexpected /api/videos response shape; refusing to overwrite the last good snapshot");
+            const seen = new Set();
+            const items = payload.items.filter(item => item && typeof item.id === "string" && item.id.trim())
+              .filter(item => { if (seen.has(item.id)) return false; seen.add(item.id); return true; })
+              .map(item => ({
+                id: item.id,
+                title: String(item.title || "ভিডিও"),
+                description: String(item.description || ""),
+                category: String(item.category || "VIDEO"),
+                language: String(item.language || "বাংলা"),
+                published_at: item.published_at || null,
+                thumbnail_url: item.thumbnail_url || null,
+                view_count: Math.max(0, Number(item.view_count) || 0)
+              }));
+            const file = "data/published-videos.json";
+            let previous = { items: [] };
+            try { previous = JSON.parse(fs.readFileSync(file, "utf8")); } catch {}
+            if (!items.length && Array.isArray(previous.items) && previous.items.length) {
+              console.log("API returned an empty list; keeping the last published snapshot to protect existing video records.");
+              process.exit(0);
+            }
+            fs.writeFileSync(file, JSON.stringify({ updated_at: new Date().toISOString(), source: "SJP Play published API", items }, null, 2) + "\n");
+            console.log("Saved " + items.length + " published video records.");
+          })().catch(error => { console.error(error); process.exit(1); });
+          NODE
+      - name: Publish updated snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/published-videos.json
+          if git diff --cached --quiet; then
+            echo "Published video snapshot is already current."
+          else
+            git commit -m "Sync approved SJP Play videos"
+            git push
+          fi
