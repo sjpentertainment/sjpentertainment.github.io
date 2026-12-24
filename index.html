@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f8fc">
+<link rel="manifest" href="./manifest.webmanifest">
+<title>SJP Entertainment — Sports, Movies & Entertainment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090d1b;--panel:#11182a;--panel2:#182238;--text:#f5f7ff;--muted:#9ca8bf;--line:#26334b;--lime:#c7f36b;--cyan:#62d9e8;--pink:#ff668b;--gold:#ffc76b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#25385c 0,transparent 34%),var(--bg);color:var(--text);font-family:"DM Sans","Hind Siliguri",sans-serif;min-height:100vh}button{font:inherit;color:inherit;border:0;cursor:pointer}.app{max-width:1160px;margin:auto;padding:22px 24px 108px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:11px;font-size:22px;font-weight:800;letter-spacing:-.7px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,var(--lime),#6fd4c8);display:grid;place-items:center;color:#0c1421;font-size:19px;font-weight:900;box-shadow:0 8px 28px #9bdc6840}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:700;margin-top:1px}.top-actions{display:flex;align-items:center;gap:10px}.icon-btn,.profile{height:42px;border:1px solid var(--line);background:#111a2b;border-radius:14px;padding:0 13px}.profile{display:flex;align-items:center;gap:8px;font-weight:700}.avatar{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#ffbd77,#ff668b);display:grid;place-items:center;color:#182033;font-size:12px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2.2px;color:var(--lime);font-weight:800}.hero{position:relative;overflow:hidden;border-radius:28px;min-height:330px;padding:34px;display:flex;align-items:flex-end;background:linear-gradient(90deg,#08111feF 0%,#0c1429c9 48%,#10172b20 100%),linear-gradient(135deg,#1c5261,#a04b53 52%,#e9a45b);isolation:isolate}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 76% 32%,#ffd28a70,transparent 22%),linear-gradient(135deg,transparent 40%,#05091680)}.hero-art{position:absolute;right:6%;top:10%;font-size:clamp(100px,20vw,210px);opacity:.8;filter:drop-shadow(0 18px 28px #0008);transform:rotate(-9deg)}.hero-copy{max-width:520px;position:relative}.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.02;letter-spacing:-2px;margin:12px 0}.hero p{color:#dce4f2;max-width:440px;line-height:1.65;margin:0 0 22px}.actions{display:flex;gap:10px;flex-wrap:wrap}.primary,.secondary{border-radius:13px;padding:12px 18px;font-weight:800}.primary{background:var(--lime);color:#101828}.secondary{background:#ffffff18;border:1px solid #ffffff45;backdrop-filter:blur(8px)}.chips{display:flex;gap:9px;overflow:auto;padding:24px 0 8px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{white-space:nowrap;background:#111a2b;border:1px solid var(--line);padding:10px 15px;border-radius:999px;color:#c6d0e2;font-weight:700;font-size:13px}.chip.active{background:var(--lime);color:#101828;border-color:var(--lime)}.section{margin-top:30px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:15px}.section h2{font-size:21px;letter-spacing:-.5px;margin:5px 0 0}.see-all{color:var(--lime);font-size:13px;font-weight:800;text-decoration:none}.live-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.match{background:linear-gradient(145deg,#18243a,#101828);border:1px solid var(--line);border-radius:19px;padding:17px;min-width:0}.match-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px}.live-dot{color:#ff718d;font-weight:800;letter-spacing:1px}.teams{display:flex;align-items:center;justify-content:space-between;margin:18px 0 13px}.team{text-align:center;min-width:65px;font-size:12px;font-weight:700}.crest{width:44px;height:44px;border-radius:15px;background:#26344b;display:grid;place-items:center;font-size:22px;margin:0 auto 7px}.vs{color:#75829b;font-size:11px;font-weight:800}.match-foot{border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.content-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.poster{min-width:0}.poster-art{height:190px;border-radius:17px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:14px;background:linear-gradient(145deg,#29445b,#d27b61)}.poster-art:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 65% 30%,#ffffff55,transparent 20%),linear-gradient(0deg,#050916df,transparent 72%)}.poster-art span{position:relative;font-size:38px;filter:drop-shadow(0 8px 12px #0007)}.poster-art .tag{position:absolute;top:11px;left:11px;background:#0a1224d9;border:1px solid #ffffff30;border-radius:8px;padding:5px 8px;font-size:9px;letter-spacing:1px;font-weight:800;color:var(--lime)}.poster:nth-child(2) .poster-art{background:linear-gradient(145deg,#342f5f,#b56e9b)}.poster:nth-child(3) .poster-art{background:linear-gradient(145deg,#124a4a,#82b78c)}.poster:nth-child(4) .poster-art{background:linear-gradient(145deg,#66402d,#e2ad67)}.poster-title{font-weight:800;font-size:13px;margin:10px 2px 3px}.poster-meta{color:var(--muted);font-size:11px;margin:0 2px}.wide-card{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(105deg,#18283b,#202849);border:1px solid var(--line);border-radius:20px;padding:20px 22px}.wide-card p{color:var(--muted);font-size:13px;margin:6px 0 0}.wide-icon{font-size:40px}.bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:10;background:#0b1121ed;border-top:1px solid #26334b;backdrop-filter:blur(18px);padding:10px max(16px,calc((100vw - 720px)/2)) calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:space-around}.nav-item{display:grid;gap:4px;justify-items:center;color:#8492ab;background:transparent;font-size:10px;font-weight:700;min-width:54px}.nav-item b{font-size:19px;font-weight:500}.nav-item.active{color:var(--lime)}.notice{color:#8492a9;font-size:11px;line-height:1.5;margin-top:24px;text-align:center}
+@media(max-width:760px){.app{padding:16px 15px 100px}.topbar{margin-bottom:18px}.profile span:last-child{display:none}.hero{min-height:300px;padding:23px;border-radius:22px}.hero-art{right:0;top:14%;opacity:.5}.live-strip{grid-template-columns:1fr;gap:9px}.match{padding:13px 15px}.teams{margin:12px 0}.team{display:flex;align-items:center;gap:9px}.crest{margin:0;width:38px;height:38px}.content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.poster-art{height:175px}.section{margin-top:25px}.section h2{font-size:19px}.wide-card{padding:16px}.hero h1{font-size:39px}.hero p{font-size:13px}}
+@media(min-width:761px) and (max-width:980px){.content-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* Light theme refresh */
+:root{color-scheme:light;--bg:#f3f6fb;--panel:#ffffff;--panel2:#edf2f8;--text:#17243a;--muted:#66758c;--line:#dce4ef;--lime:#78a92c;--cyan:#168b9b;--pink:#d94d70;--gold:#a96a12}
+body{background:radial-gradient(ellipse at 85% -10%,#dceafa 0,transparent 36%),var(--bg);color:var(--text)}
+.icon-btn,.profile,.chip{background:#fff;color:#33445e;border-color:var(--line);box-shadow:0 2px 10px #20334a0a}
+.hero{background:linear-gradient(90deg,#14283beF 0%,#1d3448c9 48%,#24384a20 100%),linear-gradient(135deg,#9bcbd0,#d9a4a1 52%,#f2cf94)}
+.hero p{color:#f2f6fb}.chip{color:#52627a}.chip.active{background:var(--lime);color:#fff;border-color:var(--lime)}
+.match{background:linear-gradient(145deg,#fff,#f2f6fb);border-color:var(--line);box-shadow:0 5px 18px #20334a0a}.crest{background:#e8eef6}
+.poster-art{box-shadow:0 5px 18px #20334a12}.wide-card{background:linear-gradient(105deg,#fff,#edf3fa);border-color:var(--line);box-shadow:0 5px 18px #20334a0a}.wide-card p{color:var(--muted)}
+.bottom-nav{background:#ffffffed;border-color:var(--line);box-shadow:0 -5px 20px #20334a0a}.nav-item{color:#718098}.nav-item.active{color:#66951e}
+.notice{color:#68778d}
+@media(prefers-reduced-motion:no-preference){.primary,.secondary,.chip,.poster-art,.match{transition:transform .18s ease,box-shadow .18s ease}.primary:active,.secondary:active,.chip:active{transform:scale(.97)}}
+
+/* SJP Entertainment unified red + magenta brand theme */
+:root{color-scheme:light;--bg:#f7f5f8;--panel:#fff;--panel2:#fff0f5;--text:#241a25;--muted:#756a78;--line:#f0dce5;--lime:#e60046;--cyan:#c52d72;--pink:#f12b83;--gold:#a96a12}
+body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),var(--bg);color:var(--text)}
+.logo{background:linear-gradient(145deg,#e60046,#f12b83);color:#fff;box-shadow:0 8px 24px #e6004630}
+.hero{background:linear-gradient(90deg,#54102fF2 0%,#a90048D9 48%,#e6004630 100%),linear-gradient(130deg,#8b1749,#e60058 55%,#fa75a4)}
+.hero:before{background:radial-gradient(circle at 76% 32%,#ffd3e480,transparent 23%),linear-gradient(135deg,transparent 40%,#39001955)}
+.hero .eyebrow{color:#ffd9e7}.hero p{color:#ffedf3}
+.primary{background:linear-gradient(105deg,#e60046,#f12b83);color:#fff;box-shadow:0 7px 18px #e6004630}
+.secondary{background:#ffffff20;border-color:#ffffff70;color:#fff}
+.icon-btn,.profile,.chip{background:#fff;color:#443344;border-color:var(--line);box-shadow:0 3px 12px #6a17300a}
+.chip{color:#655462}.chip.active{background:linear-gradient(100deg,#e60046,#f12b83);color:#fff;border-color:#e60046}
+.eyebrow{color:#d6004d}.match{background:linear-gradient(145deg,#fff,#fff7fa);border-color:var(--line);box-shadow:0 5px 18px #6a17300a}.crest{background:#fff0f5}
+.poster-art{box-shadow:0 5px 18px #6a173012}.poster-art .tag{background:#e60046;color:#fff;border-color:#ffffff70}
+.wide-card{background:linear-gradient(105deg,#fff,#fff0f5);border-color:var(--line);box-shadow:0 5px 18px #6a17300a}
+.see-all{color:#d6004d}.bottom-nav{background:#ffffffed;border-color:var(--line);box-shadow:0 -5px 20px #6a17300a}.nav-item{color:#887986}.nav-item.active{color:#e60046}
+@media(prefers-reduced-motion:no-preference){.primary,.secondary,.chip,.poster-art,.match{transition:transform .18s ease,box-shadow .18s ease}.primary:hover,.chip:hover{box-shadow:0 7px 20px #e6004620}}
+
+/* Premium Bengali hero typography — preserve the SJP red/magenta brand palette */
+.hero-title{font-family:"Hind Siliguri","DM Sans",sans-serif;font-weight:700;font-size:clamp(43px,6.3vw,70px);line-height:1.13;letter-spacing:-1.1px;margin:13px 0 15px;isolation:isolate}
+.hero-title span{display:block}
+.hero-title-accent{width:max-content;max-width:100%;padding:0 .10em .10em 0;background:linear-gradient(100deg,#fff7fb 0%,#ffd0e1 35%,#fff 58%,#ff9cbe 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:.35px #fff0f5;text-shadow:0 1px 0 #b51b55,0 2px 0 #a9164b,0 3px 0 #90113f,0 4px 0 #790d35,0 6px 9px #21000f9c,0 13px 22px #21000f70;filter:drop-shadow(0 3px 8px #ff7aa866)}
+.hero-title span:first-child{color:#fff;text-shadow:0 2px 0 #a9164b,0 4px 0 #790d35,0 7px 14px #21000f80}
+@media(max-width:760px){.hero-title{font-size:clamp(40px,10vw,54px);line-height:1.16;letter-spacing:-.7px}}
+
+/* Cinematic entertainment collage — sports + Bangla drama/film production */
+.hero-art{position:absolute;right:4%;top:7%;width:min(47%,590px);height:86%;opacity:1;filter:none;transform:none;display:block;pointer-events:none}
+.hero-photo{position:absolute;object-fit:cover;border:2px solid #ffffff55;border-radius:22px;box-shadow:0 22px 55px #08000b99;transition:transform .35s ease}
+.hero-photo-cricket{width:57%;height:69%;right:3%;top:4%;z-index:2;transform:rotate(5deg);object-position:center}
+.hero-photo-football{width:55%;height:55%;right:37%;top:36%;z-index:1;transform:rotate(-7deg);object-position:center}
+.hero-photo-drama{width:48%;height:47%;right:0;bottom:1%;z-index:3;transform:rotate(2deg);object-position:center}
+@media(max-width:760px){.hero-art{right:1%;top:4%;width:58%;height:52%;opacity:.58}.hero-photo{border-radius:14px}.hero-photo-cricket{width:65%;height:67%}.hero-photo-football{width:62%;height:52%;right:34%;top:42%}.hero-photo-drama{width:55%;height:45%}.hero-copy{z-index:4}}
+
+/* Full-title vivid 3D Bengali lettering */
+.hero-title{
+  font-family:"Hind Siliguri","DM Sans",sans-serif;
+  font-weight:700;
+  font-size:clamp(43px,6.3vw,70px);
+  line-height:1.14;
+  letter-spacing:-1.1px;
+  margin:13px 0 15px;
+  isolation:isolate;
+  filter:drop-shadow(0 5px 5px #3b001b88) drop-shadow(0 12px 18px #52002155);
+}
+.hero-title span{
+  display:block;
+  width:max-content;
+  max-width:100%;
+  padding:0 .10em .12em 0;
+  color:transparent;
+  -webkit-background-clip:text;
+  background-clip:text;
+  background-image:linear-gradient(105deg,#fffdfd 0%,#ffd4e4 17%,#ff75ad 34%,#ffdf83 51%,#fff8d9 64%,#ff70a8 82%,#ffe5f0 100%);
+  -webkit-text-stroke:.55px #fff4f8;
+  text-shadow:0 1px 0 #d52a68,0 2px 0 #b51a56,0 3px 0 #941044,0 4px 0 #760b35,0 6px 0 #590728,0 8px 12px #21000fba,0 15px 24px #21000f80;
+}
+.hero-title .hero-title-accent{width:max-content;max-width:100%}
+@media(max-width:760px){
+ .hero-title{font-size:clamp(40px,10vw,54px);line-height:1.17;letter-spacing:-.7px}
+}
+
+
+/* Single realistic composite hero artwork */
+.hero{background:#54102f;min-height:350px}
+.hero-art.hero-composite{position:absolute;z-index:0;right:0;top:0;width:62%;height:100%;object-fit:cover;object-position:center;opacity:1;filter:none;transform:none;display:block;border:0;border-radius:0;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#54102f 0%,#54102ff2 31%,#54102f9c 52%,#54102f18 100%)}
+.hero-copy{z-index:2;max-width:570px}
+@media(max-width:760px){.hero{min-height:340px}.hero-art.hero-composite{width:100%;height:100%;opacity:.58;object-position:center}.hero:after{background:linear-gradient(90deg,#54102ff5 0%,#54102fcf 48%,#54102f65 100%)}.hero-copy{max-width:100%}}
+
+
+/* Final hero correction: show the entire composite clearly and give the Bengali title a genuinely new treatment */
+.hero{
+  min-height:390px;
+  padding:38px;
+  background:#101522;
+}
+.hero-art.hero-composite{
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 42%;
+  opacity:1;
+  z-index:0;
+}
+.hero:after{
+  background:linear-gradient(90deg,rgba(8,12,22,.88) 0%,rgba(8,12,22,.68) 34%,rgba(8,12,22,.20) 62%,rgba(8,12,22,0) 100%);
+}
+.hero:before{display:none}
+.hero-copy{
+  max-width:610px;
+  z-index:2;
+}
+.hero-title{
+  font-family:"Hind Siliguri",sans-serif;
+  font-size:clamp(48px,7vw,78px);
+  font-weight:700;
+  line-height:1.13;
+  letter-spacing:-1.4px;
+  margin:16px 0 20px;
+  filter:none;
+}
+.hero-title span{
+  display:block;
+  width:max-content;
+  max-width:100%;
+  padding:0 .12em .12em 0;
+  background:linear-gradient(180deg,#ffffff 0%,#fff5d5 38%,#f6c65c 72%,#c47a19 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(255,248,225,.8);
+  text-shadow:0 1px 0 #9c5b12,0 2px 0 #8b4b0d,0 3px 0 #713908,0 4px 0 #552806,0 7px 0 #3c1b05,0 10px 15px rgba(0,0,0,.72),0 18px 26px rgba(0,0,0,.55);
+}
+.hero-title .hero-title-accent{
+  background:linear-gradient(180deg,#fffef7 0%,#ffe8a0 30%,#ffc247 62%,#e18a16 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+@media(max-width:760px){
+  .hero{min-height:370px;padding:22px}
+  .hero-art.hero-composite{width:100%;height:100%;object-position:center center;opacity:1}
+  .hero:after{background:linear-gradient(90deg,rgba(7,11,20,.78) 0%,rgba(7,11,20,.54) 52%,rgba(7,11,20,.18) 100%)}
+  .hero-title{font-size:clamp(43px,11vw,58px);line-height:1.16;letter-spacing:-.8px}
+  .hero-copy{max-width:100%}
+}
+
+
+/* Official video embeds */
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.video-card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:0 6px 22px #6a173010}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#160d17}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-title{font-weight:800;font-size:15px;margin:12px 4px 3px;color:var(--text)}
+.video-meta{font-size:12px;color:var(--muted);margin:0 4px 4px}
+@media(max-width:680px){.video-grid{grid-template-columns:1fr;gap:12px}.video-card{padding:8px}.video-title{font-size:14px}}
+
+
+/* Featured first-party channel */
+.owned-channel{position:relative;display:flex;align-items:center;gap:22px;overflow:hidden;padding:24px;border:1px solid #f2b8cb;border-radius:22px;background:linear-gradient(115deg,#fff 0%,#fff0f5 58%,#ffe0eb 100%);box-shadow:0 10px 30px #8a164015}
+.owned-channel:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-55px;top:-110px;background:radial-gradient(circle,#e6004620,transparent 70%);pointer-events:none}
+.owned-channel-mark{flex:0 0 82px;height:82px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(145deg,#e60046,#f12b83);color:#fff;font-size:25px;font-weight:900;letter-spacing:-1px;box-shadow:0 9px 22px #e6004635}
+.owned-channel-copy{position:relative;z-index:1;min-width:0}.owned-channel h2{font-size:clamp(21px,3vw,28px);margin:5px 0;color:#351324}.owned-channel p{max-width:650px;color:#6f5360;line-height:1.6;margin:0 0 15px;font-size:13px}
+.owned-channel-actions{display:flex;gap:10px;flex-wrap:wrap}.owned-channel-actions a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.owned-channel .secondary{background:#fff;color:#8d1643;border:1px solid #efb8cc}
+.owned-channel-ribbon{position:absolute;right:17px;bottom:14px;color:#a52b55;font-size:9px;font-weight:900;letter-spacing:1.5px}
+@media(max-width:680px){.owned-channel{align-items:flex-start;gap:13px;padding:17px}.owned-channel-mark{flex-basis:56px;height:56px;border-radius:17px;font-size:18px}.owned-channel-actions{display:grid;grid-template-columns:1fr}.owned-channel-actions a{width:100%;font-size:12px}.owned-channel-ribbon{right:12px;bottom:7px;font-size:8px}}
+
+/* Clear entertainment department cards and horizontal video shelves */
+#discover,.section[data-category="music"],.section[data-category="natok"],.section[data-category="movies"]{margin-top:46px}
+#discover>.section-head,.section[data-category="music"]>.section-head,.section[data-category="natok"]>.section-head,.section[data-category="movies"]>.section-head{
+  min-height:82px;padding:16px 20px;margin-bottom:18px;border:1px solid #f0cbd9;border-radius:18px;
+  background:linear-gradient(110deg,#fff 0%,#fff1f6 100%);box-shadow:0 7px 22px #6a17300b;
+}
+#discover>.section-head h2,.section[data-category="music"]>.section-head h2,.section[data-category="natok"]>.section-head h2,.section[data-category="movies"]>.section-head h2{
+  font-family:"Hind Siliguri","DM Sans",sans-serif;font-size:clamp(24px,3vw,30px);font-weight:700;letter-spacing:0;margin-top:4px;color:#321b2b
+}
+#discover>.section-head .eyebrow,.section[data-category="music"]>.section-head .eyebrow,.section[data-category="natok"]>.section-head .eyebrow,.section[data-category="movies"]>.section-head .eyebrow{font-size:11px;letter-spacing:2px}
+#discover .video-grid,.section[data-category="music"] .video-grid,.section[data-category="natok"] .video-grid,.section[data-category="movies"] .video-grid{
+  display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);grid-template-columns:none;
+  gap:16px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 16px;scroll-snap-type:x mandatory;
+  overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#e6a5bd #f9eaf0;
+}
+#discover .video-card,.section[data-category="music"] .video-card,.section[data-category="natok"] .video-card,.section[data-category="movies"] .video-card{scroll-snap-align:start}
+@media(max-width:760px){
+ #discover,.section[data-category="music"],.section[data-category="natok"],.section[data-category="movies"]{margin-top:38px}
+ #discover>.section-head,.section[data-category="music"]>.section-head,.section[data-category="natok"]>.section-head,.section[data-category="movies"]>.section-head{min-height:76px;padding:13px 15px;margin-bottom:15px}
+ #discover>.section-head h2,.section[data-category="music"]>.section-head h2,.section[data-category="natok"]>.section-head h2,.section[data-category="movies"]>.section-head h2{font-size:25px}
+ #discover .video-grid,.section[data-category="music"] .video-grid,.section[data-category="natok"] .video-grid,.section[data-category="movies"] .video-grid{grid-auto-columns:minmax(0,82%);grid-auto-columns:82%;gap:13px;padding-bottom:14px}
+}
+
+
+/* Live match scorecards: horizontal swipe shelf instead of a tall vertical list */
+#live .live-strip{
+  display:grid;
+  grid-auto-flow:column;
+  grid-auto-columns:minmax(280px, calc((100% - 26px)/3));
+  grid-template-columns:none;
+  gap:13px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding:2px 3px 14px;
+  scroll-snap-type:x mandatory;
+  overscroll-behavior-x:contain;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+}
+#live .live-strip>.match{width:100%;min-width:0;scroll-snap-align:start}
+@media(max-width:760px){
+  #live .live-strip{grid-auto-columns:minmax(260px,84%);gap:11px}
+}
+#cricketScoreModal{position:fixed;inset:0;z-index:120;background:#050914ef;display:none;overflow:auto;padding:0}#cricketScoreModal.open{display:block}.score-page{max-width:980px;min-height:100%;margin:auto;background:#0d1728;color:#f4f7fb;padding:18px 16px 50px}.score-head{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;background:#0d1728ed;padding:8px 0 14px;z-index:2}.score-back{background:#1b2a40;border:1px solid #30415b;color:#fff;border-radius:12px;padding:10px 14px;font-weight:800}.score-title{font-size:22px;font-weight:900;margin:10px 0 4px}.score-meta{font-size:12px;color:#9eacc1;line-height:1.6}.score-summary{background:linear-gradient(130deg,#182941,#142235);border:1px solid #2b3d56;border-radius:18px;padding:16px;margin:14px 0}.score-summary-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:7px 0}.score-team{display:flex;align-items:center;gap:9px;font-weight:800}.score-team img{width:30px;height:30px;object-fit:contain;border-radius:50%;background:#fff}.score-total{font-size:23px;font-weight:950;color:var(--lime)}.score-status{font-size:12px;color:var(--lime);font-weight:800}.score-block{background:#111e31;border:1px solid #293b54;border-radius:16px;padding:14px;margin:13px 0;overflow:hidden}.score-block h3{font-size:16px;margin:0 0 12px;color:#dce7f7}.score-table-wrap{overflow-x:auto}.score-table{width:100%;border-collapse:collapse;min-width:560px;font-size:12px}.score-table th,.score-table td{padding:10px 8px;border-bottom:1px solid #26364c;text-align:right;white-space:nowrap}.score-table th:first-child,.score-table td:first-child{text-align:left}.score-table th{color:#91a3bc;font-size:11px;font-weight:700}.score-muted{color:#91a3bc;font-size:12px;line-height:1.6}.score-empty{border:1px dashed #3a4b63;border-radius:13px;padding:15px;color:#a9b8cc;font-size:13px;line-height:1.7}.score-updated{font-size:11px;color:#8193ad;margin-top:16px}.match.cricket-clickable{cursor:pointer}.match.cricket-clickable:focus-visible{outline:2px solid var(--lime);outline-offset:3px}@media(min-width:761px){#cricketScoreModal{padding:20px}.score-page{border:1px solid #293b54;border-radius:22px;min-height:calc(100% - 40px)}}</style>
+</head>
+<body>
+<main class="app">
+<header class="topbar">
+  <div class="brand"><div class="logo">▶</div><div>SJP Entertainment<small>SPORTS · MOVIES · ENTERTAINMENT</small></div></div>
+  <div class="top-actions"><a class="icon-btn" href="./upload.html" style="display:flex;align-items:center;text-decoration:none;color:var(--lime);font-weight:800">＋ Upload</a><button class="icon-btn" id="searchToggle" aria-label="Search" aria-expanded="false">⌕</button><button class="profile"><span class="avatar">G</span><span>Guest</span></button></div>
+</header>
+<div id="searchPanel" hidden style="margin:-12px 0 18px"><input id="siteSearch" type="search" placeholder="খেলা, নাটক, সিনেমা খুঁজুন..." aria-label="কনটেন্ট খুঁজুন" style="width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;color:#17243a;font:inherit;box-shadow:0 4px 16px #20334a0a"></div>
+<section class="hero">
+  <img class="hero-art hero-composite" src="https://sjp-technologies.github.io/sjp-play/file_000000009e6c9208946e3188add432b2.png" alt="ক্রিকেট, ফুটবল, বাংলা নাটক ও সিনেমার সমন্বিত বিনোদনচিত্র" fetchpriority="high">
+  <div class="hero-copy"><div class="eyebrow">THE HOME OF ENTERTAINMENT</div><h1 class="hero-title"><span>সব বিনোদন</span><span class="hero-title-accent">এক জায়গায়</span></h1><p>লাইভ স্পোর্টস, সেরা হাইলাইটস, বাংলা নাটক ও সিনেমা—আপনার পছন্দের বিনোদন, এক অভিজ্ঞতায়।</p><div class="actions"><button class="primary" onclick="document.querySelector('#live').scrollIntoView({behavior:'smooth'})">▶ এখনই দেখুন</button><button class="secondary" onclick="document.querySelector('#discover').scrollIntoView({behavior:'smooth'})">এক্সপ্লোর করুন</button></div></div>
+</section>
+<nav class="chips" aria-label="Categories"><button class="chip active" data-filter="all">For You</button><button class="chip" data-filter="sports">🏆 Sports</button><button class="chip" data-filter="highlights">Highlights</button><button class="chip" data-filter="natok">বাংলা নাটক</button><button class="chip" data-filter="movies">Movies</button><button class="chip" data-filter="music">Music</button><button class="chip" data-filter="events">Live Events</button></nav>
+<section class="section" id="obiramChannel" aria-label="SJP-এর নিজস্ব YouTube চ্যানেল">
+  <div class="owned-channel">
+    <div class="owned-channel-mark">OB</div>
+    <div class="owned-channel-copy">
+      <div class="eyebrow">OUR OWN CHANNEL · FEATURED</div>
+      <h2>Obiram Bangla News 24</h2>
+      <p>SJP পরিবারের নিজস্ব YouTube চ্যানেল। আমাদের সংবাদ, ভিডিও ও নতুন প্রকাশনা সরাসরি মূল চ্যানেল থেকেই দেখুন।</p>
+      <div class="owned-channel-actions">
+        <a class="primary" href="https://www.youtube.com/@obirambanglanews24" target="_blank" rel="noopener noreferrer">▶ নিজের চ্যানেলের ভিডিও দেখুন</a>
+        <a class="secondary" href="./upload.html">＋ SJP Entertainment-তে ভিডিও জমা দিন</a>
+      </div>
+    </div>
+    <div class="owned-channel-ribbon">SJP OWN CHANNEL</div>
+  </div>
+</section>
+<section class="section" id="live" data-category="sports">
+  <div class="section-head"><div><div class="eyebrow">HAPPENING NOW</div><h2>🔴 লাইভ ম্যাচ</h2></div><a class="see-all" href="#live">সব ম্যাচ দেখুন ↗</a></div>
+  <div class="chips" id="sportsCategoryTabs" aria-label="Sports categories" style="padding:4px 0 14px">
+    <button class="chip" data-sports-category="popular">⭐ জনপ্রিয় প্রতিযোগিতা</button>
+    <button class="chip active" data-sports-category="cricket">🏏 ক্রিকেট</button>
+    <button class="chip" data-sports-category="football">⚽ ফুটবল</button>
+    <button class="chip" data-sports-category="international">🌍 আন্তর্জাতিক</button>
+    <button class="chip" data-sports-category="bangladesh">🇧🇩 বাংলাদেশ</button>
+  </div>
+  <div class="actions" style="margin:0 0 14px"><a class="primary" href="./d3-trophy.html" style="text-decoration:none;display:inline-block">🇧🇩 D3 Trophy Match Centre ↗</a></div>
+  <div id="sportsCategoryContent" aria-live="polite"><div class="live-strip" id="sportsMatches"><article class="match"><p style="color:var(--muted)">ম্যাচের তথ্য আনা হচ্ছে…</p></article></div></div>
+  <div class="notice" style="text-align:left"><a href="https://sportscore.com/" rel="dofollow" target="_blank" style="color:var(--lime);text-decoration:none;font-weight:700">Powered by SportScore</a> · এখানে কেবল ডেটা ফিডে পাওয়া ম্যাচ দেখানো হবে। কোনো প্রতিযোগিতার কভারেজ নিশ্চিত না হলে সেটিকে সমর্থিত বলা হবে না।</div>
+</section>
+<section class="section" id="discover" data-category="highlights">
+  <div class="section-head"><div><div class="eyebrow">OFFICIAL SPORTS VIDEOS</div><h2>সেরা হাইলাইটস</h2></div><a class="see-all" href="https://www.icc-cricket.com/videos/categories/match-highlights" target="_blank" rel="noopener">ICC-এর সব হাইলাইটস ↗</a></div>
+  <div class="video-grid">
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/_cV8QcKp3GU" title="FIFA World Cup — ম্যাচ হাইলাইটস" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">FIFA World Cup — ম্যাচ হাইলাইটস</div><p class="video-meta">FIFA-এর অফিসিয়াল ভিডিও</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUt2JXOLNxqry7B_4rRZME3Q" title="ক্রিকেট হাইলাইটস ও সেরা মুহূর্ত" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">ক্রিকেট হাইলাইটস ও সেরা মুহূর্ত</div><p class="video-meta">ICC-এর অফিসিয়াল ভিডিও প্লেলিস্ট</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUpcTrCXblq78GZrTUTLWeBw" title="ফুটবল হাইলাইটস — FIFA" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">ফুটবল হাইলাইটস — FIFA</div><p class="video-meta">FIFA-এর অফিসিয়াল ভিডিও প্লেলিস্ট</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UU0gsMYK1dqQ5KqOQfavVNkg" title="বাংলাদেশ ক্রিকেট — টাইগার্স" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">বাংলাদেশ ক্রিকেট — টাইগার্স</div><p class="video-meta">বাংলাদেশ ক্রিকেট বোর্ডের অফিসিয়াল চ্যানেল</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUhh-akEbUM8_6ghGVnJd6cQ" title="ব্যাডমিন্টন হাইলাইটস" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">ব্যাডমিন্টন হাইলাইটস</div><p class="video-meta">Badminton World Federation · BWF TV</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUbcxFkd6B9xUU54InHv4Tig" title="টেনিস হাইলাইটস" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">টেনিস হাইলাইটস</div><p class="video-meta">ATP Tour · Tennis TV</p></article>
+  </div>
+</section>
+<section class="section" id="featuredMusicVideo" data-category="music">
+  <div class="section-head"><div><div class="eyebrow">MUSIC · FEATURED VIDEO</div><h2>🎵 নির্বাচিত মিউজিক ভিডিও</h2></div><a class="see-all" href="https://youtu.be/vQ-Nh4MnHp8" target="_blank" rel="noopener noreferrer">YouTube-এ খুলুন ↗</a></div>
+  <div class="video-grid">
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/vQ-Nh4MnHp8" title="নির্বাচিত মিউজিক ভিডিও" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">Obiram Bangla News 24 — মিউজিক ভিডিও</div><p class="video-meta">নিজস্ব YouTube চ্যানেল · অফিসিয়াল ভিডিও</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/hOQGFf3Qj4o" title="মিউজিক ভিডিও" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">মিউজিক ভিডিও</div><p class="video-meta">YouTube · ভিডিও প্লেয়ার</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/b_hlkSbZ1XM" title="মিউজিক ভিডিও" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">মিউজিক ভিডিও</div><p class="video-meta">YouTube · ভিডিও প্লেয়ার</p></article>
+  </div>
+</section>
+<section class="section" data-category="natok">
+  <div class="section-head"><div><div class="eyebrow">BANGLA STORIES</div><h2>জনপ্রিয় বাংলা নাটক</h2></div><a class="see-all" href="https://www.youtube.com/@CMVentertainment" target="_blank" rel="noopener">CMV-এর সব নাটক ↗</a></div>
+  <div class="video-grid">
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UU9FHe3sU-2xmFyEOOHWGbxA" title="নতুন বাংলা নাটক" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">নতুন বাংলা নাটক</div><p class="video-meta">CMV Entertainment · অফিসিয়াল চ্যানেল</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/n5V0TrY1eQU" title="সে কি আমার হবে? | Se Ki Amar Hobe?" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">সে কি আমার হবে? | Se Ki Amar Hobe?</div><p class="video-meta">G Series Bangla Natok · অফিসিয়াল পূর্ণ নাটক</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUEm3_CDVtH0uMtT5lrM5nTQ" title="G Series বাংলা নাটক" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">G Series বাংলা নাটক</div><p class="video-meta">G Series Bangla Natok · অফিসিয়াল প্লেলিস্ট</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UULnxsptAdA9as2YNPIeJ94A" title="Sultan Entertainment নাটক" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">Sultan Entertainment নাটক</div><p class="video-meta">Sultan Entertainment · অফিসিয়াল প্লেলিস্ট</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/Y5zDAfKWSwM" title="বাড়ির ছোট ছেলে | Barir Choto Chele" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">বাড়ির ছোট ছেলে | Barir Choto Chele</div><p class="video-meta">G Series Bangla Natok · অফিসিয়াল পূর্ণ নাটক · ২০২৬</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/Y9SYw-ju5SY" title="জীবন সাথী | Jibon Sathi" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">জীবন সাথী | Jibon Sathi</div><p class="video-meta">Sultan Entertainment · অফিসিয়াল পূর্ণ নাটক</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/iKrLcqP0c8M" title="আমি শুধু চেয়েছি তোমায় | Ami Sudhu Cheyechi Tomay" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">আমি শুধু চেয়েছি তোমায় | Ami Sudhu Cheyechi Tomay</div><p class="video-meta">Sultan Entertainment · অফিসিয়াল পূর্ণ নাটক</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/83KMuQd8_bY" title="তাহার নামটি মায়া | Tahar Namti Maya" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">তাহার নামটি মায়া | Tahar Namti Maya</div><p class="video-meta">Sultan Entertainment · অফিসিয়াল পূর্ণ নাটক</p></article>
+  </div>
+</section>
+<section class="section" data-category="movies">
+  <div class="section-head"><div><div class="eyebrow">OFFICIAL BANGLA CINEMA</div><h2>বাংলা সিনেমা</h2></div><a class="see-all" href="https://www.youtube.com/@GSeriesBanglaMovies" target="_blank" rel="noopener">G Series-এর সব সিনেমা ↗</a></div>
+  <div class="video-grid">
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/jgbDxAqTvCw" title="তিন বাহাদুর | Tin Bahadur" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">তিন বাহাদুর | Tin Bahadur</div><p class="video-meta">G Series Bangla Movies · পূর্ণদৈর্ঘ্য সিনেমা</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/-vsqfPQUanI" title="সম্রাট | Shomrat" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">সম্রাট | Shomrat</div><p class="video-meta">G Series Bangla Movies · পূর্ণদৈর্ঘ্য সিনেমা</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/CMWXJNoyD-8" title="রাজকন্যা | Rajkonna" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">রাজকন্যা | Rajkonna</div><p class="video-meta">G Series Bangla Movies · পূর্ণদৈর্ঘ্য সিনেমা</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/PsViB1PLnl8" title="নাদিরা | Nadira" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">নাদিরা | Nadira</div><p class="video-meta">G Series Bangla Movies · পূর্ণদৈর্ঘ্য সিনেমা</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/YRBXgDnYD0A" title="বরিশাইল্যা পরী | Borishailla Pori" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">বরিশাইল্যা পরী | Borishailla Pori</div><p class="video-meta">G Series Bangla Movies · পূর্ণদৈর্ঘ্য সিনেমা</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/10WVUmU2IxY" title="স্বপ্নে দেখা রাজকন্যা | Shopne Dekha Rajkonna" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">স্বপ্নে দেখা রাজকন্যা | Shopne Dekha Rajkonna</div><p class="video-meta">G Series Bangla Movies · পূর্ণদৈর্ঘ্য সিনেমা</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUBOmfqgTZi7yDp4-3Lr_3lA" title="হিন্দি সিনেমা — Shemaroo Movies" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">হিন্দি সিনেমা — Shemaroo Movies</div><p class="video-meta">Shemaroo Entertainment · অফিসিয়াল পূর্ণদৈর্ঘ্য সিনেমা</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUGBzBkV-MinlBvHBzZawfLQ" title="ইংরেজি সিনেমা — Movie Central" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">ইংরেজি সিনেমা — Movie Central</div><p class="video-meta">VA Media · লাইসেন্সকৃত পূর্ণদৈর্ঘ্য সিনেমা</p></article>
+  </div>
+</section>
+<section class="section" id="publishedVideos"><div class="section-head"><div><div class="eyebrow">WATCH ON SJP Entertainment</div><h2>সাম্প্রতিক প্রকাশিত ভিডিও</h2></div></div><div id="publishedList" class="content-grid"><p class="poster-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div></section>
+<p class="notice">SJP Entertainment-তে তৃতীয় পক্ষের ভিডিও সংশ্লিষ্ট প্রকাশকের অফিসিয়াল YouTube চ্যানেল থেকে এমবেড করা হয়। ভিডিওর প্রাপ্যতা, অঞ্চলভিত্তিক সীমাবদ্ধতা ও এমবেড অনুমতি মূল প্রকাশকের নিয়ন্ত্রণে; SJP Entertainment-তে ব্যবহারকারীর ভিডিও অ্যাডমিন অনুমোদনের পর প্রকাশিত হয়।</p>
+</main>
+<nav class="bottom-nav" aria-label="Main navigation">
+  <button class="nav-item active" onclick="window.scrollTo({top:0,behavior:'smooth'})"><b>⌂</b>Home</button>
+  <button class="nav-item" onclick="document.querySelector('#live').scrollIntoView({behavior:'smooth'})"><b>◉</b>Live</button>
+  <button class="nav-item" onclick="document.querySelector('[data-category=highlights]').scrollIntoView({behavior:'smooth'})"><b>▷</b>Highlights</button>
+  <button class="nav-item" onclick="document.querySelector('[data-category=natok]').scrollIntoView({behavior:'smooth'})"><b>▣</b>Natok</button>
+  <button class="nav-item" onclick="document.querySelector('[data-category=movies]').scrollIntoView({behavior:'smooth'})"><b>◈</b>Movies</button>
+</nav>
+<script>
+document.querySelectorAll('.chip').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));btn.classList.add('active');const key=btn.dataset.filter;const target=key==='all'?document.querySelector('.hero'):document.querySelector('[data-category="'+key+'"]')||document.querySelector('#discover');target.scrollIntoView({behavior:'smooth',block:'start'});}));
+document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.nav-item').forEach(x=>x.classList.remove('active'));btn.classList.add('active')}));
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(err=>console.warn("Offline mode unavailable",err)));}</script>
+<script>
+(()=>{const toggle=document.getElementById("searchToggle"),panel=document.getElementById("searchPanel"),input=document.getElementById("siteSearch");if(!toggle||!panel||!input)return;toggle.addEventListener("click",()=>{panel.hidden=!panel.hidden;toggle.setAttribute("aria-expanded",String(!panel.hidden));if(!panel.hidden)input.focus();else{input.value="";filter("");}});function filter(q){q=q.trim().toLocaleLowerCase();document.querySelectorAll(".poster").forEach(card=>{const match=!q||card.textContent.toLocaleLowerCase().includes(q);card.hidden=!match;});document.querySelectorAll(".section").forEach(section=>{if(section.querySelector(".poster"))section.hidden=!!q&&!section.querySelector(".poster:not([hidden])");});const live=document.getElementById("live");if(live&&q)live.hidden=!live.textContent.toLocaleLowerCase().includes(q);else if(live)live.hidden=false;}input.addEventListener("input",()=>filter(input.value));input.addEventListener("keydown",e=>{if(e.key==="Escape"){input.value="";filter("");panel.hidden=true;toggle.setAttribute("aria-expanded","false");toggle.focus();}});})();
+</script>
+<script>
+(()=>{const API="https://sjp-play-api.shahjalalpramanik-bpl.workers.dev";const root=document.getElementById("publishedList");if(!root)return;if(API.includes("REPLACE-WITH")){root.textContent="ভিডিও সার্ভার সংযুক্ত হলে এখানে অ্যাডমিন-অনুমোদিত ভিডিও দেখা যাবে।";return;}fetch(API+"/api/videos",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("ভিডিও লোড করা যায়নি");return r.json()}).then(data=>{root.replaceChildren();const items=data.items||[];if(!items.length){root.textContent="এখনো কোনো ভিডিও প্রকাশিত হয়নি।";return;}for(const item of items){const card=document.createElement("a");card.className="poster";card.href="./watch.html?id="+encodeURIComponent(item.id);card.style.textDecoration="none";card.style.color="inherit";const art=document.createElement("div");art.className="poster-art";if(item.thumbnail_url){const img=document.createElement("img");img.src=API+item.thumbnail_url;img.alt="";img.loading="lazy";img.style.cssText="width:100%;height:100%;object-fit:cover;border-radius:14px";art.append(img);}else{const icon=document.createElement("span");icon.textContent="▶";art.append(icon);}const tag=document.createElement("b");tag.className="tag";tag.textContent=item.category||"VIDEO";art.append(tag);const title=document.createElement("div");title.className="poster-title";title.textContent=item.title;const meta=document.createElement("p");meta.className="poster-meta";meta.textContent=(item.language||"বাংলা")+" · 👁 "+(item.view_count||0)+" · SJP Entertainment";card.append(art,title,meta);root.append(card);}}).catch(()=>{root.textContent="এই মুহূর্তে ভিডিও তালিকা পাওয়া যাচ্ছে না।";});})();
+</script>
+
+<div id="cricketScoreModal" aria-hidden="true"><main class="score-page"><header class="score-head"><div><div class="eyebrow">SJP Entertainment · CRICKET CENTRE</div><div class="score-title" id="scoreMatchTitle">ম্যাচের স্কোরকার্ড</div></div><button class="score-back" id="scoreBackBtn" type="button">← ফিরে যান</button></header><div id="scoreMatchMeta" class="score-meta"></div><section id="scoreMatchSummary" class="score-summary"><div class="score-empty">স্কোরকার্ড লোড হচ্ছে…</div></section><div id="scoreInnings"></div><div id="scoreTimeline"></div><div id="scoreUpdated" class="score-updated"></div></main></div>
+<script>
+(()=> {
+ const host=document.getElementById('sportsCategoryContent'),tabs=document.getElementById('sportsCategoryTabs');
+ if(!host||!tabs)return;
+ const feeds=[{sport:'cricket',label:'ক্রিকেট',icon:'🏏'},{sport:'football',label:'ফুটবল',icon:'⚽'}];let all=[];
+ const clean=v=>{if(v===undefined||v===null)return '';if(typeof v==='string'&&/^(undefined|null|n\/a|tbd)$/i.test(v.trim()))return '';return String(v).trim();};
+ const pick=(...a)=>a.map(clean).find(Boolean)||'';
+ const comp=m=>pick(m?.competition?.name,m?.competition_name,m?.league?.name,m?.league_name,m?.tournament?.name,m?.series?.name,typeof m?.competition==='string'?m.competition:'',typeof m?.league==='string'?m.league:'');
+ const team=(m,side)=>{
+   const home=side==='home',idx=home?0:1,word=home?'home':'away',raw=m?.[word],other=m?.['team'+(home?'1':'2')];
+   const direct=pick(typeof raw==='string'?raw:'',raw?.name,raw?.shortName,raw?.short_name,raw?.display_name,raw?.title,raw?.team?.name,raw?.participant?.name,m?.[word+'Team']?.name,m?.[word+'Team']?.short_name,m?.[word+'_team']?.name,m?.[word+'_team']?.short_name,m?.[word]?.team?.name,m?.teams?.[word]?.name,m?.participants?.[word]?.name,other?.name,other?.short_name,typeof other==='string'?other:'',m?.[word+'Name'],m?.[word+'_name']);
+   const list=Array.isArray(m?.teams)?m.teams:Array.isArray(m?.participants)?m.participants:Array.isArray(m?.competitors)?m.competitors:[];
+   const item=list[idx];return direct||pick(item?.name,item?.short_name,item?.shortName,item?.acronym,item?.team?.name,item?.team?.short_name);
+ };
+ const score=(m,side,sport)=>{
+   const word=side==='home'?'home':'away',idx=side==='home'?0:1;
+   const scalar=v=>v!==undefined&&v!==null&&typeof v!=='object'?clean(v):'';
+   const sources=[m,m?._detail,m?._detail?.data,m?._detail?.match,m?.data,m?.match].filter(x=>x&&typeof x==='object');
+   for(const src of sources){
+     const list=Array.isArray(src?.participants)?src.participants:Array.isArray(src?.teams)?src.teams:Array.isArray(src?.competitors)?src.competitors:[];
+     const participant=list.find(p=>Number(p?.counter)===(idx+1)||p?.side===side)||list[idx];
+     const entries=(obj)=>Array.isArray(obj)?obj:Object.values(obj||{});
+     const read=(collection,id,keys=[])=>{
+       const hit=entries(collection).find(x=>Number(x?.id??x?.stat_id??x?.result_id)===id);
+       if(hit!==undefined){const v=typeof hit==='object'?(hit.display??hit.value??hit.score??hit.result??hit.name):hit;if(clean(v))return clean(v);}
+       for(const key of keys){const v=collection?.[key];if(v!==undefined&&v!==null&&typeof v!=='object'&&clean(v))return clean(v);}
+       return '';
+     };
+     const results=participant?.results,stats=participant?.stats;
+     const direct=scalar(src?.[word+'_score'])||scalar(src?.[word+'Score'])||scalar(src?.score?.[side])||scalar(src?.scores?.[side])||scalar(src?.[word]?.score);
+     if(sport==='cricket'){
+       const liveCricket=src?.cricket?.[word]&&typeof src.cricket[word]==='object'?src.cricket[word]:null;
+       const cricketRuns=scalar(liveCricket?.runs??liveCricket?.score),cricketWickets=scalar(liveCricket?.wickets??liveCricket?.wickets_out),cricketOvers=scalar(liveCricket?.overs??liveCricket?.over);
+       if(cricketRuns)return cricketRuns+(cricketWickets?'/'+cricketWickets:'')+(cricketOvers?' ('+cricketOvers+' ov)':'');
+       const runs=read(results,570,['570','first_inning_runs'])||read(stats,569,['runs','569'])||direct;
+       const wickets=read(results,200,['200','wickets'])||read(results,571,['571','first_inning_wickets'])||read(stats,579,['number_of_wickets','wickets','579']);
+       const overs=read(results,201,['201','overs'])||read(stats,576,['number_of_overs','overs','576']);
+       const currentOver=read(results,1220,['1220','current_over']),currentBall=read(results,1213,['1213','current_ball']);
+       const overText=overs||(currentOver?(currentBall?currentOver+'.'+currentBall:currentOver):'');
+       if(runs)return runs+(wickets?'/'+wickets:'')+(overText?' ('+overText+' ov)':'');
+       const innings=typeof scGetInnings==='function'?scGetInnings(src):(Array.isArray(src?.scorecard?.innings)?src.scorecard.innings:Array.isArray(src?.innings)?src.innings:[]);
+       const teamObj=participant||list[idx]||{};
+       const teamId=String(teamObj?.id??teamObj?.team?.id??'');
+       const teamName=clean(teamObj?.name??teamObj?.team?.name??teamObj?.short_name??'').toLowerCase();
+       const inn=innings.find(x=>{const id=String(x?.team?.id??x?.team_id??x?.participant_id??x?.teamId??'');const name=clean(x?.team?.name??x?.team_name??'').toLowerCase();return (teamId&&id===teamId)||(teamName&&name===teamName)})||innings[idx];
+       if(inn&&typeof scInningsTotals==='function'){
+         const totals=scInningsTotals(inn);
+         if(totals.runs)return totals.runs+(totals.wickets?'/'+totals.wickets:'')+(totals.overs?' ('+totals.overs+' ov)':'');
+       }
+       if(direct)return direct+(overText?' ('+overText+' ov)':'');
+     }else{
+       if(direct)return direct;
+       const generic=read(results,2,['2','result']);if(generic)return generic;
+     }
+   }
+   return '';
+ };
+ const detailMerge=(base,detail)=>{
+   // Keep envelope-level scorecard/innings fields when the API wraps the
+   // actual match beside them (for example {data:{match:{...},scorecard:{...}}}).
+   let root=detail;
+   for(let i=0;i<4;i++){
+     const child=root?.data??root?.response??root?.result;
+     if(!child||typeof child!=='object'||child===root)break;
+     root={...root,...child};
+   }
+   const obj=root?.match&&typeof root.match==='object'?{...root,...root.match}:root;
+   return obj&&typeof obj==='object'?{...base,...obj,_detail:obj}:base;
+ };
+ const scoreStoreKey='sjp-play-live-score-cache-v2';
+ const scoreStore=(()=>{try{return JSON.parse(localStorage.getItem(scoreStoreKey)||'{}')}catch{return {}}})();
+ const saveScoreCache=()=>{try{localStorage.setItem(scoreStoreKey,JSON.stringify(scoreStore))}catch{}};
+
+ const scModal=document.getElementById('cricketScoreModal'),scTitle=document.getElementById('scoreMatchTitle'),scMeta=document.getElementById('scoreMatchMeta'),scSummary=document.getElementById('scoreMatchSummary'),scInnings=document.getElementById('scoreInnings'),scTimeline=document.getElementById('scoreTimeline'),scUpdated=document.getElementById('scoreUpdated');let scSelected=null,scTimer=null,scBusy=false;
+ const scRoot=d=>{let x=d;for(let i=0;i<4;i++){const child=x?.data??x?.response??x?.result;if(!child||typeof child!=='object'||child===x)break;x={...x,...child}}return x?.match&&typeof x.match==='object'?{...x,...x.match}:x},scArr=(...a)=>a.find(Array.isArray)||[],scVal=(o,...ks)=>{for(const k of ks){const v=o?.[k];if(v!==undefined&&v!==null&&v!==''&&typeof v!=='object')return String(v)}return ''},scLabel=o=>scVal(o,'name','full_name','short_name','title','player_name')||'—';
+ const scAdd=(p,t,c,v)=>{const n=document.createElement(t);if(c)n.className=c;n.textContent=v??'';p.append(n);return n},scSection=(p,t)=>{const n=scAdd(p,'section','score-block','');scAdd(n,'h3','',t);return n};
+ const scTable=(p,heads,rows)=>{const w=scAdd(p,'div','score-table-wrap',''),t=document.createElement('table');t.className='score-table';const h=document.createElement('thead'),hr=document.createElement('tr');heads.forEach(x=>scAdd(hr,'th','',x));h.append(hr);t.append(h);const b=document.createElement('tbody');rows.forEach(row=>{const tr=document.createElement('tr');row.forEach(x=>scAdd(tr,'td','',x||'—'));b.append(tr)});t.append(b);w.append(t)};
+ const scFindArrays=(root,pattern,depth=0,seen=new Set())=>{if(!root||typeof root!=='object'||depth>7||seen.has(root))return[];seen.add(root);let found=[];for(const [k,v] of Object.entries(root)){if(pattern.test(k)&&Array.isArray(v)&&v.length&&v.some(x=>x&&typeof x==='object'))found.push(v);if(v&&typeof v==='object'&&!Array.isArray(v))found.push(...scFindArrays(v,pattern,depth+1,seen));else if(Array.isArray(v)&&v.length&&typeof v[0]==='object')for(const x of v)found.push(...scFindArrays(x,pattern,depth+1,seen));}return found};
+ const scGetInnings=d=>{const r=scRoot(d),direct=scArr(r?.scorecard?.innings,r?.innings,r?.scorecard?.data?.innings,r?.data?.scorecard?.innings,r?.details?.innings);if(direct.length)return direct;const found=scFindArrays(r,/innings?|currentInnings|inningData/i)[0];if(found?.length)return found;if(r?.cricket&&typeof r.cricket==='object'){const rows=[];for(const side of ['home','away']){const v=r.cricket[side];if(v&&typeof v==='object')rows.push({team:{name:scVal(r,side)||side},runs:v.runs??v.score,wickets:v.wickets??v.wickets_out,overs:v.overs??v.over,_side:side})}if(rows.length)return rows}return []};
+ const scFindPlayers=(inn,kind)=>{const direct=kind==='bat'?scArr(inn?.batting,inn?.batsmen,inn?.batters,inn?.batting_scorecard,inn?.batting_card,inn?.batting_stats,inn?.batter_stats):scArr(inn?.bowling,inn?.bowlers,inn?.bowling_scorecard,inn?.bowling_card,inn?.bowling_stats,inn?.bowler_stats);if(direct.length)return direct;return scFindArrays(inn,kind==='bat'?/(batting|batsmen|batters|batter_stats)/i:/(bowling|bowlers|bowler_stats)/i)[0]||[]};
+ const scTeam=(m,side)=>{const i=side==='home'?0:1,ts=scArr(m?.teams,m?.participants,m?.competitors);return ts.find(x=>x?.side===side||Number(x?.counter)===i+1)||ts[i]||{}};
+ const scInningsTotals=inn=>{
+   const nested=inn?.score&&typeof inn.score==='object'?inn.score:(inn?.total&&typeof inn.total==='object'?inn.total:{});
+   const bat=scFindPlayers(inn,'bat'),ex=inn?.extras&&typeof inn.extras==='object'?inn.extras:{};
+   const exRaw=inn?.extras!==undefined&&inn?.extras!==null&&typeof inn.extras!=='object'?inn.extras:(ex.total??ex.extra_runs??inn?.extra_runs??inn?.extras_total);
+   const batRuns=bat.length?bat.reduce((sum,p)=>sum+(Number(p?.runs??p?.score??p?.individual_batter_score)||0),0):NaN;
+   const explicit=inn?.runs??inn?.total_runs??inn?.total_run??inn?.score_runs??nested.runs??nested.total_runs??(typeof inn?.score!=='object'?inn?.score:undefined)??(typeof inn?.total!=='object'?inn?.total:undefined);
+   const runs=explicit!==undefined&&explicit!==null&&explicit!==''?String(explicit):(Number.isFinite(batRuns)&&exRaw!==undefined&&Number.isFinite(Number(exRaw))?String(batRuns+Number(exRaw)):'');
+   const falls=scArr(inn?.fall_of_wickets,inn?.fallOfWickets,inn?.wickets_fall);
+   const explicitW=inn?.wickets??inn?.total_wickets??inn?.wicket??nested.wickets??nested.total_wickets;
+   const dismissalCount=bat.filter(p=>{const v=p?.dismissal??p?.dismissal_text??p?.how_out??p?.out??p?.is_out;return v!==undefined&&v!==null&&v!==false&&v!==''&&v!=='not out'&&v!=='Not out'&&v!=='not_out'&&v!==0}).length;
+   const wickets=explicitW!==undefined&&explicitW!==null&&explicitW!==''?String(explicitW):(falls.length?String(falls.length):(dismissalCount?String(dismissalCount):''));
+   let overs=scVal(inn,'overs','over','overs_faced','over_text')||scVal(nested,'overs','over');
+   if(!overs){const bowl=scFindPlayers(inn,'bowl');if(bowl.length){let balls=0,valid=true;for(const p of bowl){const raw=scVal(p,'overs','overs_bowled','number_of_overs');if(!raw){valid=false;break}const m=raw.match(/^(\\d+)(?:\\.(\\d))?$/);if(!m){valid=false;break}const extra=Number(m[2]||0);if(extra>5){valid=false;break}balls+=Number(m[1])*6+extra}if(valid&&balls)overs=Math.floor(balls/6)+(balls%6?'.'+(balls%6):'')}} 
+   return {runs,wickets,overs};
+ };
+ function scRender(m,d){const r=scRoot(d),scoreMatch=detailMerge(m,d),home=team(m,'home'),away=team(m,'away'),status=pick(r?.status_name,r?.status?.description,r?.status?.name,r?.status_type,m?.status_name,m?.status_type,'ম্যাচের তথ্য');scTitle.textContent=home+' বনাম '+away;scMeta.textContent=[comp(m),pick(r?.venue?.name,r?.venue_name,r?.ground,r?.stadium),kickoff(m),status].filter(Boolean).join(' · ');scSummary.replaceChildren();[['home',home],['away',away]].forEach(([side,name])=>{const row=scAdd(scSummary,'div','score-summary-row',''),box=scAdd(row,'div','score-team',''),logo=scVal(scTeam(m,side),'logo','image','image_url','crest');if(logo){const im=document.createElement('img');im.src=logo;im.alt='';im.loading='lazy';box.append(im)}scAdd(box,'span','',name);scAdd(row,'strong','score-total',score(scoreMatch,side,'cricket')||'স্কোর পাওয়া যায়নি')});scAdd(scSummary,'div','score-status',status);
+ const inns=scGetInnings(d);scInningsEl();function scInningsEl(){scInnings.replaceChildren()}if(!inns.length){const b=scSection(scInnings,'পূর্ণাঙ্গ ইনিংস স্কোরকার্ড');scAdd(b,'div','score-empty','এই ম্যাচের বিস্তারিত ব্যাটিং-বোলিং ডেটা ফিডে পাওয়া যায়নি। অনুপস্থিত পরিসংখ্যান অনুমান করে দেখানো হচ্ছে না।')}
+ inns.forEach((inn,i)=>{const tn=scVal(inn?.team,'name','short_name')||scVal(inn,'team_name','name')||team(m,i===0?'home':'away')||'ইনিংস '+(i+1),tot=scInningsTotals(inn),runs=tot.runs,wk=tot.wickets,ov=tot.overs,b=scSection(scInnings,tn+' · '+[runs?(runs+(wk?'/'+wk:'')):'',ov?ov+' ওভার':''].filter(Boolean).join(' · '));
+ const bat=scFindPlayers(inn,'bat');if(bat.length){scAdd(b,'h3','','ব্যাটিং');scTable(b,['ব্যাটসম্যান','রান','বল','৪','৬','SR'],bat.map(p=>[scLabel(p),scVal(p,'runs','score','individual_batter_score'),scVal(p,'balls','balls_faced'),scVal(p,'fours','4s','number_of_boundaries_4'),scVal(p,'sixes','6s','number_of_boundaries_6'),scVal(p,'strike_rate','striking_rate','sr')]))}else scAdd(b,'p','score-muted','ব্যাটিং তালিকা ফিডে নেই।');
+ const bowl=scFindPlayers(inn,'bowl');if(bowl.length){scAdd(b,'h3','','বোলিং');scTable(b,['বোলার','ওভার','M','রান','উইকেট','ইকোনমি'],bowl.map(p=>[scLabel(p),scVal(p,'overs','overs_bowled','number_of_overs'),scVal(p,'maidens','maiden_overs','maiden_over','M'),scVal(p,'runs','runs_conceded','runs_conceded_by_the_bowler'),scVal(p,'wickets','wickets_taken','wickets_taken_by_the_bowler'),scVal(p,'economy','economy_rate','econ')]))}else scAdd(b,'p','score-muted','বোলিং তালিকা ফিডে নেই।');
+ const ex=inn?.extras;if(ex&&typeof ex==='object'){const bits=['total','byes','leg_byes','wides','no_balls','penalty'].filter(k=>ex[k]!==undefined).map(k=>k+': '+ex[k]);if(bits.length)scAdd(b,'p','score-muted','অতিরিক্ত: '+bits.join(' · '))}else if(scVal(inn,'extras','extra_runs'))scAdd(b,'p','score-muted','অতিরিক্ত: '+scVal(inn,'extras','extra_runs'));
+ const falls=scArr(inn?.fall_of_wickets,inn?.fallOfWickets,inn?.wickets_fall);if(falls.length)scAdd(b,'p','score-muted','উইকেট পতন: '+falls.map(x=>[scVal(x,'score','runs'),scVal(x,'over','overs'),scVal(x?.batsman,'name')||scVal(x,'player')].filter(Boolean).join(' ')).join(' · '));
+ const ps=scArr(inn?.partnerships,inn?.partnership);if(ps.length){scAdd(b,'h3','','পার্টনারশিপ');scTable(b,['ব্যাটসম্যান','রান','বল'],ps.map(p=>[scVal(p,'players','batsmen','partnership'),scVal(p,'runs','total_runs'),scVal(p,'balls','balls_faced')]))}});
+ scTimeline.replaceChildren();const ev=scArr(r?.timeline,r?.incidents,r?.balls,r?.deliveries,r?.commentary,r?.scorecard?.timeline);if(ev.length){const b=scSection(scTimeline,'ওভারভিত্তিক আপডেট / বল-বাই-বল');scTable(b,['ওভার / বল','ঘটনা','রান'],ev.slice(-80).map(e=>[scVal(e,'over','over_number','ball','delivery'),scVal(e,'description','text','commentary','name','type'),scVal(e,'runs','total_runs','score')]))}scUpdated.textContent='শেষ আপডেট: '+new Date().toLocaleTimeString('bn-BD',{hour:'numeric',minute:'2-digit'});}
+ async function scFetch(refresh=false){
+   if(!scSelected||scBusy)return;
+   scBusy=true;
+   const selected=scSelected;
+   let watchdog=null,finished=false;
+   const showError=(message)=>{if(finished||selected!==scSelected)return;scSummary.innerHTML='<div class="score-empty">'+message+'</div>';scInnings.innerHTML='<div class="score-empty">স্কোরকার্ড লোড করা যায়নি। মূল ম্যাচ কার্ডে ফিরে যান।</div>';};
+   try{
+     const m=selected;
+     const id=matchId(m);
+     const slug=matchSlug(m)||makeMatchSlug(m);
+     if(!id&&!slug){showError('এই ম্যাচের ID বা slug ডেটা ফিডে নেই; বিস্তারিত স্কোরকার্ড পাওয়া যাচ্ছে না।');return;}
+     if(!refresh){scSummary.innerHTML='<div class="score-empty">ম্যাচের তথ্য আনা হচ্ছে…</div>';scInnings.replaceChildren();}
+     // Independent watchdog: the loading UI must never remain indefinitely,
+     // even if the browser/network fetch fails to settle.
+     watchdog=setTimeout(()=>showError('১৫ সেকেন্ডেও স্কোর সার্ভার উত্তর দেয়নি। আবার চেষ্টা করুন।'),15000);
+     const param=id?'id='+encodeURIComponent(id):'slug='+encodeURIComponent(slug);
+     const ctl=new AbortController();
+     const req=fetch('https://sportscore.com/api/widget/match/?sport=cricket&'+param+'&src=sjp-play',{cache:'no-store',signal:ctl.signal,headers:{Accept:'application/json'}});
+     const timeout=new Promise((_,reject)=>setTimeout(()=>{ctl.abort();reject(new Error('scorecard timeout'));},14000));
+     const res=await Promise.race([req,timeout]);
+     if(!res.ok)throw new Error('HTTP '+res.status);
+     const data=await res.json();
+     if(selected!==scSelected)return;
+     scRender(m,data);
+     finished=true;
+   }catch(e){
+     if(!refresh)showError(e?.name==='AbortError'||String(e?.message||'').includes('timeout')?'স্কোর সার্ভার থেকে উত্তর পেতে সময়সীমা শেষ হয়েছে। আবার চেষ্টা করুন।':'এই মুহূর্তে ম্যাচের বিস্তারিত তথ্য পাওয়া যাচ্ছে না।');
+     console.warn('SJP Entertainment cricket scorecard error',e);
+   }finally{
+     finished=true;
+     if(watchdog)clearTimeout(watchdog);
+     scBusy=false;
+   }
+ } function scClose(){scModal.classList.remove('open');scModal.setAttribute('aria-hidden','true');document.body.style.overflow='';scSelected=null;if(scTimer)clearInterval(scTimer);scTimer=null}function scOpen(m){scSelected=m;scModal.classList.add('open');scModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';scFetch();if(scTimer)clearInterval(scTimer);if(isLive(m))scTimer=setInterval(()=>scFetch(true),60000)}
+ document.getElementById('scoreBackBtn').addEventListener('click',scClose);scModal.addEventListener('click',e=>{if(e.target===scModal)scClose()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&scModal.classList.contains('open'))scClose()});
+
+ const matchId=m=>clean(m?.id??m?.match_id??m?.matchId??m?.match?.id??m?.event?.id??m?.fixture?.id??m?.match_info?.id??m?.event_id??m?.fixture_id);
+ const matchSlug=m=>clean(m?.slug??m?.match_slug??m?.matchSlug??m?.url_slug??m?.match?.slug??m?.event?.slug??m?.fixture?.slug??m?.url?.split('/').filter(Boolean).pop()??m?.match_url?.split('/').filter(Boolean).pop());
+ const makeMatchSlug=m=>[team(m,'home'),team(m,'away')].map(x=>clean(x).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')).filter(Boolean).join('-vs-');
+ async function enrichLiveMatches(rows){
+   const targets=rows.filter(x=>x.sport.sport==='cricket'&&(isLive(x.m)||!score(x.m,'home','cricket')||!score(x.m,'away','cricket'))&&(matchId(x.m)||matchSlug(x.m)||makeMatchSlug(x.m)));
+   for(const item of targets){
+     const id=matchId(item.m),slug=matchSlug(item.m)||makeMatchSlug(item.m),key=item.sport.sport+':'+(id||slug),saved=scoreStore[key];
+     if(saved&&Date.now()-saved.at<60*1000)item.m=detailMerge(item.m,saved.data);
+   }
+   let cursor=0;
+   await Promise.all(Array.from({length:Math.min(3,targets.length)},async()=>{
+     while(cursor<targets.length){
+       const item=targets[cursor++],id=matchId(item.m),slug=matchSlug(item.m)||makeMatchSlug(item.m),key=item.sport.sport+':'+(id||slug);
+       try{
+         const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),10000);
+         try{
+           const lookup=id?'id='+encodeURIComponent(id):'slug='+encodeURIComponent(slug);
+           const res=await fetch('https://sportscore.com/api/widget/match/?sport='+encodeURIComponent(item.sport.sport)+'&'+lookup,{cache:'no-store',signal:ctl.signal,headers:{Accept:'application/json'}});
+           if(res.ok){
+             const data=await res.json(),merged=detailMerge(item.m,data);
+             const hasInnings=typeof scGetInnings==='function'&&scGetInnings(data).length>0;
+             const hasCricketTotals=!!(data?.match?.cricket?.home||data?.match?.cricket?.away||data?.data?.match?.cricket?.home||data?.data?.match?.cricket?.away);
+             if(score(merged,'home',item.sport.sport)||score(merged,'away',item.sport.sport)||hasInnings||hasCricketTotals){
+               item.m=merged;scoreStore[key]={at:Date.now(),data};saveScoreCache();
+             }
+           }
+         }finally{clearTimeout(timer);}
+       }catch(err){console.warn('SJP Entertainment match detail unavailable; retaining last score if cached:',id||slug,err);}
+     }
+   }));
+ }
+ const matchStatus=m=>pick(m?.status_type,m?.status?.type,m?.status?.name,m?.status?.description,m?.status?.short,m?.status?.value,typeof m?.status==='string'?m.status:'',m?.match_status,m?.state,m?.statusText,m?.status_name).toLowerCase().replace(/[._-]+/g,' ').replace(/\s+/g,' ').trim();
+ const isLive=m=>/\b(live|in progress|in play|playing|1st half|2nd half|first half|second half|innings|break|halftime|half time|q[1-4]|period [1-4])\b/i.test(matchStatus(m));
+ const isFinished=m=>/\b(finished|complete|completed|ended|full time|ft|final|result)\b/i.test(matchStatus(m));
+ const popular=/(ipl|indian premier league|big bash|bbl|psl|pakistan super league|bpl|bangladesh premier league|lanka premier|lpl|sa20|cpl|caribbean premier|ilt20|the hundred|wpl|wbb|champions league|europa league|conference league|premier league|la liga|serie a|bundesliga|ligue 1|mls|copa|world cup|asia cup)/i;
+ const bd=/(bangladesh|bpl|federation cup|independence cup|championship league)/i;
+ const intl=/(international|world cup|icc|asia cup|euro|copa america|afcon|friendly|qualifier|test|odi|t20i)/i;
+ function category(x){const n=comp(x.m),country=pick(x.m?.competition?.country?.name,x.m?.league?.country?.name,x.m?.country?.name,x.m?.country),teams=[team(x.m,'home'),team(x.m,'away')].join(' ');if(bd.test(n+' '+country+' '+teams))return 'bangladesh';if(popular.test(n))return 'popular';if(x.sport.sport==='cricket'&&intl.test(n))return 'international';if(x.sport.sport==='football'&&intl.test(n+' '+teams))return 'international';return x.sport.sport;}
+ function kickoff(m){const raw=pick(m.time,m.start_date,m.startDate,m.startTime,m.start_time,m.date,m.utcDate,m.dateTime,m.kickoff,m.start_at,m.timestamp);if(!raw){const live=isLive(m);return live?pick(m.status_name,m.status?.name,'লাইভ চলছে'):'সময় পাওয়া যায়নি';}let d;if(typeof raw==='number')d=new Date(raw<1e12?raw*1000:raw);else d=new Date(raw);if(Number.isNaN(d.getTime()))return raw;return new Intl.DateTimeFormat('bn-BD',{timeZone:'Asia/Dhaka',day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true}).format(d);}
+ function card(m,s){
+   const names=[team(m,'home'),team(m,'away')];if(!names[0]||!names[1])return null;
+   const raw=m.status,status=pick(m.status_name,m.status_type,raw?.description,raw?.name,raw?.type,typeof raw==='string'?raw:'',m.state,m.statusText,'SCHEDULED');
+   const live=isLive(m),done=isFinished(m);
+   const el=document.createElement('article');el.className='match'+(s.sport==='cricket'?' cricket-clickable':'');if(s.sport==='cricket'){el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label',names.join(' বনাম ')+' বিস্তারিত স্কোরকার্ড দেখুন');el.addEventListener('click',()=>scOpen(m));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();scOpen(m)}})}
+   const top=document.createElement('div');top.className='match-top';const league=document.createElement('span');league.textContent=comp(m)||s.label;
+   const state=document.createElement('span');state.className=live?'live-dot':'';state.textContent=(live?'● LIVE · ':'')+(live?'চলমান':done?'শেষ':'আসন্ন');top.append(league,state);
+   const teams=document.createElement('div');teams.className='teams';
+   names.forEach((n,i)=>{const t=document.createElement('div');t.className='team';const crest=document.createElement('div');crest.className='crest';crest.textContent=s.icon;const label=document.createElement('span');label.textContent=n;t.append(crest,label);
+     const scv=score(m,i?'away':'home',s.sport);if(scv){const sc=document.createElement('b');sc.style.cssText='display:block;color:var(--lime)';sc.textContent=scv;t.append(sc);}
+     teams.append(t);if(!i){const vs=document.createElement('div');vs.className='vs';vs.textContent='VS';teams.append(vs);}});
+   const foot=document.createElement('div');foot.className='match-foot';const when=document.createElement('span');when.textContent=kickoff(m);const sport=document.createElement('span');sport.textContent=s.label;foot.append(when,sport);el.append(top,teams,foot);return el;
+ }
+ function render(key){tabs.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.sportsCategory===key));let rows=all.filter(x=>category(x)===key);if(!rows.length&&key==='popular')rows=all.filter(x=>x.sport.sport==='cricket'||x.sport.sport==='football');host.replaceChildren();const strip=document.createElement('div');strip.className='live-strip';let shown=0;rows.slice(0,50).forEach(x=>{const el=card(x.m,x.sport);if(el&&shown<30){strip.append(el);shown++;}});
+   if(!shown){const p=document.createElement('p');p.className='match';p.textContent='এই মুহূর্তে নির্ভরযোগ্যভাবে দেখানোর মতো সম্পূর্ণ ম্যাচের তথ্য পাওয়া যায়নি। দল ও সময় নিশ্চিত না হলে অসম্পূর্ণ ম্যাচ দেখানো হবে না।';strip.append(p);}host.append(strip);}
+ tabs.addEventListener('click',e=>{const b=e.target.closest('[data-sports-category]');if(b)render(b.dataset.sportsCategory);});
+ let loadBusy=false;
+ async function load(){if(loadBusy)return;loadBusy=true;try{const results=await Promise.allSettled(feeds.map(async f=>{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);try{const r=await fetch('https://sportscore.com/api/widget/matches/?sport='+f.sport+'&limit=50',{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();const payload=d?.data??d?.response??d?.result??d;const items=Array.isArray(d.matches)?d.matches:Array.isArray(payload?.matches)?payload.matches:Array.isArray(payload?.events)?payload.events:Array.isArray(payload?.fixtures)?payload.fixtures:Array.isArray(payload?.results)?payload.results:Array.isArray(payload)?payload:[];return {feed:f,items};}finally{clearTimeout(timer);}}));const good=results.filter(x=>x.status==='fulfilled').map(x=>x.value);all=good.flatMap(x=>x.items.map(m=>({m,sport:x.feed})));await enrichLiveMatches(all);all.sort((a,b)=>Number(isLive(b.m))-Number(isLive(a.m)));if(good.length){render(tabs.querySelector('.chip.active')?.dataset.sportsCategory||'cricket');if(!all.length)console.warn('SJP Entertainment sports feed: providers returned no matches');}else{host.textContent='লাইভ স্কোর সার্ভার থেকে সাড়া পাওয়া যাচ্ছে না। কিছুক্ষণ পর আবার চেষ্টা করুন।';console.warn('SJP Entertainment sports feeds failed:',results.map(x=>x.reason));}}finally{loadBusy=false;}}
+ load();setInterval(load,180000);
+})();
+</script>
+</body></html>
