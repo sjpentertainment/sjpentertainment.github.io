@@ -221,23 +221,20 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   #live .live-strip{grid-auto-columns:minmax(260px,84%);gap:11px}
 }
 #cricketScoreModal{position:fixed;inset:0;z-index:120;background:#050914ef;display:none;overflow:auto;padding:0}#cricketScoreModal.open{display:block}.score-page{max-width:980px;min-height:100%;margin:auto;background:#0d1728;color:#f4f7fb;padding:18px 16px 50px}.score-head{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;background:#0d1728ed;padding:8px 0 14px;z-index:2}.score-back{background:#1b2a40;border:1px solid #30415b;color:#fff;border-radius:12px;padding:10px 14px;font-weight:800}.score-title{font-size:22px;font-weight:900;margin:10px 0 4px}.score-meta{font-size:12px;color:#9eacc1;line-height:1.6}.score-summary{background:linear-gradient(130deg,#182941,#142235);border:1px solid #2b3d56;border-radius:18px;padding:16px;margin:14px 0}.score-summary-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:7px 0}.score-team{display:flex;align-items:center;gap:9px;font-weight:800}.score-team img{width:30px;height:30px;object-fit:contain;border-radius:50%;background:#fff}.score-total{font-size:23px;font-weight:950;color:var(--lime)}.score-status{font-size:12px;color:var(--lime);font-weight:800}.score-block{background:#111e31;border:1px solid #293b54;border-radius:16px;padding:14px;margin:13px 0;overflow:hidden}.score-block h3{font-size:16px;margin:0 0 12px;color:#dce7f7}.score-table-wrap{overflow-x:auto}.score-table{width:100%;border-collapse:collapse;min-width:560px;font-size:12px}.score-table th,.score-table td{padding:10px 8px;border-bottom:1px solid #26364c;text-align:right;white-space:nowrap}.score-table th:first-child,.score-table td:first-child{text-align:left}.score-table th{color:#91a3bc;font-size:11px;font-weight:700}.score-muted{color:#91a3bc;font-size:12px;line-height:1.6}.score-empty{border:1px dashed #3a4b63;border-radius:13px;padding:15px;color:#a9b8cc;font-size:13px;line-height:1.7}.score-updated{font-size:11px;color:#8193ad;margin-top:16px}.match.cricket-clickable{cursor:pointer}.match.cricket-clickable:focus-visible{outline:2px solid var(--lime);outline-offset:3px}@media(min-width:761px){#cricketScoreModal{padding:20px}.score-page{border:1px solid #293b54;border-radius:22px;min-height:calc(100% - 40px)}}
-/* Final requested hero hierarchy: category headline first, oversized multicolor slogan below */
-.hero-title{margin:0 0 13px!important}
+/* Hero hierarchy: compact category title, dominant blue-yellow-green slogan */
+.hero-title{font-size:clamp(36px,5.2vw,60px)!important;line-height:1.12!important;margin:0 0 9px!important}
 .hero-tagline{
- display:block!important;width:max-content;max-width:100%;
- margin:8px 0 18px!important;padding:0!important;border:0!important;border-radius:0!important;
- background:linear-gradient(100deg,#fff7a8 0%,#ff9bcb 22%,#8eeaff 45%,#fff 61%,#ffc16b 80%,#ff83b5 100%)!important;
+ display:block!important;width:max-content;max-width:100%;margin:7px 0 18px!important;padding:0!important;border:0!important;border-radius:0!important;
+ background:linear-gradient(100deg,#38c7ff 0%,#70e7ff 19%,#fff36a 39%,#ffe000 53%,#7dff83 72%,#16d66b 88%,#b8fff0 100%)!important;
  -webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;
- font-family:"Hind Siliguri",sans-serif;font-size:clamp(27px,4.3vw,47px)!important;
- font-weight:700!important;line-height:1.2;letter-spacing:-.5px;
- -webkit-text-stroke:.55px rgba(255,255,255,.75);
- text-shadow:0 1px 0 #9b2458,0 2px 0 #7e1748,0 4px 0 #57102f,0 7px 12px rgba(0,0,0,.55);
- filter:drop-shadow(0 4px 10px rgba(255,112,170,.35));
- backdrop-filter:none!important;
+ font-family:"Hind Siliguri",sans-serif;font-size:clamp(40px,5.8vw,66px)!important;font-weight:800!important;line-height:1.16;letter-spacing:-.65px;
+ -webkit-text-stroke:.65px rgba(255,255,255,.9);
+ text-shadow:0 1px 0 #123b50,0 2px 0 #102f43,0 4px 0 #0b2638,0 7px 13px rgba(0,0,0,.72);
+ filter:drop-shadow(0 3px 8px rgba(37,205,255,.28));backdrop-filter:none!important;
 }
 @media(max-width:760px){
- .hero-title{font-size:clamp(40px,10vw,54px)!important;margin-bottom:9px!important}
- .hero-tagline{font-size:clamp(25px,6.6vw,34px)!important;line-height:1.22;margin:7px 0 15px!important}
+ .hero-title{font-size:clamp(31px,7.7vw,43px)!important;line-height:1.15!important;margin-bottom:8px!important}
+ .hero-tagline{font-size:clamp(34px,8.2vw,46px)!important;line-height:1.2;margin:6px 0 15px!important}
 }
 
 </style>
