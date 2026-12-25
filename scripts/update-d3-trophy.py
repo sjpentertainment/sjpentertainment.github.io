@@ -2,7 +2,7 @@
 """Refresh the SJP D3 Trophy match list from KhelNow's public tournament page.
 Keeps the last good JSON untouched if the source cannot be parsed.
 """
-import json, re, time
+import json, re, time, html as html_lib
 from html.parser import HTMLParser
 from urllib.request import Request, urlopen
 
@@ -68,6 +68,21 @@ for node in walk(tree.root):
     matches.append({"number":int(num.group(1)) if num else len(matches)+1,
                     "status":status,"summary":summary,"url":href})
 matches.sort(key=lambda x:x["number"])
+# Refresh detailed match titles for live and completed games. The source's
+# individual score pages carry the authoritative current score/result.
+for item in matches:
+    if item["status"] not in {"LIVE","COMPLETED"}:
+        continue
+    try:
+        detail=get(item["url"])
+        title_match=re.search(r"<title[^>]*>(.*?)</title>",detail,re.I|re.S)
+        if title_match:
+            title=html_lib.unescape(re.sub(r"<[^>]+>"," ",title_match.group(1)))
+            title=re.sub(r"\\s+"," ",title).strip()
+            if title and len(title)>12:
+                item["summary"]=str(item["number"])+"তম ম্যাচ · "+title
+    except Exception as exc:
+        print("Detail refresh failed for match",item["number"],str(exc))
 if len(matches)<3:
     raise RuntimeError("Only "+str(len(matches))+" match links parsed; refusing to overwrite last good data")
 payload={"competition":"D3 T20 Trophy 2026-27","source":"KhelNow","source_url":SOURCE,
