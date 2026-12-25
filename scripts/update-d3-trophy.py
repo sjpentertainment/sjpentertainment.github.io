@@ -145,6 +145,8 @@ for item in matches:
         detail=get(item["url"])
         detail_tree=Tree();detail_tree.feed(detail)
         detail_text=re.sub(r"\s+"," ",detail_tree.root.text()).strip()
+        venue_match=re.search(r"D3 T20 Trophy\s*•\s*(.*?)\s*•\s*(?:December|January)",detail_text,re.I)
+        if venue_match:item["venue"]=venue_match.group(1).strip(" •,")
         scorecard=extract_scorecard(detail_tree,detail_text)
         if scorecard:item["scorecard"]=scorecard
         else:
