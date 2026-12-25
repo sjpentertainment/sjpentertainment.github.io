@@ -1,0 +1,32 @@
+{
+  "competition": "D3 T20 Trophy 2026-27",
+  "source": "KhelNow",
+  "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
+  "updated_at": "2026-12-25T12:00:00Z",
+  "matches": [
+    {
+      "number": 1,
+      "status": "COMPLETED",
+      "summary": "১ম ম্যাচ · ACME 154/8 (20 ov) বনাম Seven Rings 155/4 (19 ov) · Seven Rings ৬ উইকেটে জয়ী",
+      "url": "https://khelnow.com/live-cricket-score/acme-vs-seven-rings-d3-t20-trophy-23rd-december-2026-at-12-30-pm-42336"
+    },
+    {
+      "number": 2,
+      "status": "COMPLETED",
+      "summary": "২য় ম্যাচ · Walton 140/9 (20 ov) বনাম Fortune 141/5 (19 ov) · Fortune ৫ উইকেটে জয়ী",
+      "url": "https://khelnow.com/live-cricket-score/walton-vs-fortune-d3-t20-trophy-24th-december-2026-at-6-30-am-42337"
+    },
+    {
+      "number": 3,
+      "status": "COMPLETED",
+      "summary": "৩য় ম্যাচ · ACME 124/8 (20 ov) বনাম Citizens Bank 145/8 (20 ov) · Citizens Bank ২১ রানে জয়ী",
+      "url": "https://khelnow.com/live-cricket-score/acme-vs-citizens-bank-d3-t20-trophy-24th-december-2026-at-12-00-pm-42338"
+    },
+    {
+      "number": 4,
+      "status": "LIVE",
+      "summary": "৪র্থ ম্যাচ · Walton বনাম Blue Star · LIVE: Blue Star 163/7 (19.4 ov) · Shere Bangla National Stadium, Mirpur",
+      "url": "https://khelnow.com/live-cricket-score/walton-vs-blue-star-d3-t20-trophy-25th-december-2026-at-12-00-pm-42339"
+    }
+  ]
+}
