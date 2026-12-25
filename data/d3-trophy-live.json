@@ -2,7 +2,7 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-25T16:24:55Z",
+  "updated_at": "2026-12-25T16:25:33Z",
   "matches": [
     {
       "number": 1,
@@ -192,7 +192,43 @@
           "Rohanat Doullah Borson"
         ],
         "fall_of_wickets": "29-1 (Anisul Islam Emon, 4.6), 80-2 (Saif Hassan, 11.2), 90-3 (Zakir Hasan, 12.3), 99-4 (Mohammad Mithun, 13.5)",
-        "partnerships": []
+        "partnerships": [
+          {
+            "wicket": "1st",
+            "batter_one": "Anisul Islam Emon",
+            "batter_two": "Zakir Hasan",
+            "runs": "29",
+            "balls": "30"
+          },
+          {
+            "wicket": "2nd",
+            "batter_one": "Saif Hassan",
+            "batter_two": "Zakir Hasan",
+            "runs": "51",
+            "balls": "38"
+          },
+          {
+            "wicket": "3rd",
+            "batter_one": "Zakir Hasan",
+            "batter_two": "Mushfiqur Rahim",
+            "runs": "10",
+            "balls": "7"
+          },
+          {
+            "wicket": "4th",
+            "batter_one": "Mohammad Mithun",
+            "batter_two": "Mushfiqur Rahim",
+            "runs": "9",
+            "balls": "8"
+          },
+          {
+            "wicket": "5th (unbroken)",
+            "batter_one": "Shamim Hossain Patwari",
+            "batter_two": "Mushfiqur Rahim",
+            "runs": "56",
+            "balls": "31"
+          }
+        ]
       },
       "first_innings": {
         "team": "Acme",
@@ -445,7 +481,71 @@
             "Mukidul Islam"
           ],
           "fall_of_wickets": "22-1 (Shahadat Hossain Dipu, 1.6), 53-2 (Parvez Hossain Emon, 3.5), 54-3 (Mahidul Islam Ankon, 4.2), 84-4 (Zawad Abrar, 7.3), 86-5 (Mahmudullah, 8.1), 118-6 (Mosaddek Hossain Saikat, 14.4), 141-7 (Abdul Gaffar Saqlain, 16.4), 151-8 (Rakibul Hasan, 18.6)",
-          "partnerships": []
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Shahadat Hossain Dipu",
+              "batter_two": "Zawad Abrar",
+              "runs": "22",
+              "balls": "12"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Parvez Hossain Emon",
+              "batter_two": "Zawad Abrar",
+              "runs": "31",
+              "balls": "11"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Mahidul Islam Ankon",
+              "batter_two": "Zawad Abrar",
+              "runs": "1",
+              "balls": "3"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Zawad Abrar",
+              "batter_two": "Mahmudullah",
+              "runs": "30",
+              "balls": "19"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Mahmudullah",
+              "batter_two": "Mosaddek Hossain Saikat",
+              "runs": "2",
+              "balls": "4"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Mosaddek Hossain Saikat",
+              "batter_two": "Abdul Gaffar Saqlain",
+              "runs": "32",
+              "balls": "39"
+            },
+            {
+              "wicket": "7th",
+              "batter_one": "Abdul Gaffar Saqlain",
+              "batter_two": "Rakibul Hasan",
+              "runs": "23",
+              "balls": "12"
+            },
+            {
+              "wicket": "8th",
+              "batter_one": "Rakibul Hasan",
+              "batter_two": "Ripon Mondol",
+              "runs": "10",
+              "balls": "14"
+            },
+            {
+              "wicket": "9th (unbroken)",
+              "batter_one": "Ripon Mondol",
+              "batter_two": "Md Rubel",
+              "runs": "3",
+              "balls": "6"
+            }
+          ]
         },
         {
           "team": "Seven Rings",
@@ -628,7 +728,43 @@
             "Rohanat Doullah Borson"
           ],
           "fall_of_wickets": "29-1 (Anisul Islam Emon, 4.6), 80-2 (Saif Hassan, 11.2), 90-3 (Zakir Hasan, 12.3), 99-4 (Mohammad Mithun, 13.5)",
-          "partnerships": []
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Anisul Islam Emon",
+              "batter_two": "Zakir Hasan",
+              "runs": "29",
+              "balls": "30"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Saif Hassan",
+              "batter_two": "Zakir Hasan",
+              "runs": "51",
+              "balls": "38"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Zakir Hasan",
+              "batter_two": "Mushfiqur Rahim",
+              "runs": "10",
+              "balls": "7"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Mohammad Mithun",
+              "batter_two": "Mushfiqur Rahim",
+              "runs": "9",
+              "balls": "8"
+            },
+            {
+              "wicket": "5th (unbroken)",
+              "batter_one": "Shamim Hossain Patwari",
+              "batter_two": "Mushfiqur Rahim",
+              "runs": "56",
+              "balls": "31"
+            }
+          ]
         }
       ],
       "scorecard_source": "Crictime"
@@ -847,7 +983,50 @@
           "Mohammad Musfik Hasan"
         ],
         "fall_of_wickets": "19-1 (Tanzid Hasan Tamim, 2.3), 23-2 (Towhid Hridoy, 2.5), 52-3 (Shykat Ali, 6.1), 107-4 (Akbar Ali, 13.2), 139-5 (Najmul Hossain Shanto, 18.1)",
-        "partnerships": []
+        "partnerships": [
+          {
+            "wicket": "1st",
+            "batter_one": "Tanzid Hasan Tamim",
+            "batter_two": "Najmul Hossain Shanto",
+            "runs": "19",
+            "balls": "15"
+          },
+          {
+            "wicket": "2nd",
+            "batter_one": "Towhid Hridoy",
+            "batter_two": "Najmul Hossain Shanto",
+            "runs": "4",
+            "balls": "2"
+          },
+          {
+            "wicket": "3rd",
+            "batter_one": "Shykat Ali",
+            "batter_two": "Najmul Hossain Shanto",
+            "runs": "29",
+            "balls": "20"
+          },
+          {
+            "wicket": "4th",
+            "batter_one": "Akbar Ali",
+            "batter_two": "Najmul Hossain Shanto",
+            "runs": "55",
+            "balls": "43"
+          },
+          {
+            "wicket": "5th",
+            "batter_one": "Najmul Hossain Shanto",
+            "batter_two": "Shabbir Roman",
+            "runs": "32",
+            "balls": "29"
+          },
+          {
+            "wicket": "6th (unbroken)",
+            "batter_one": "Shabbir Roman",
+            "batter_two": "Abdullah Al Mamun",
+            "runs": "2",
+            "balls": "5"
+          }
+        ]
       },
       "first_innings": {
         "team": "Walton",
@@ -1100,7 +1279,71 @@
             "Iqbal Hasan Emon"
           ],
           "fall_of_wickets": "4-1 (Ariful Islam, 1.3), 14-2 (Habibur Rahman Sohan, 2.6), 64-3 (Mehidy Hasan Miraz, 10.3), 82-4 (Litton Das, 12.4), 115-5 (SM Meherob Hasan, 16.1), 119-6 (Samiun Basir Ratul, 17.3), 138-7 (Rizwan Chowdhury, 19.3), 139-8 (Nasum Ahmed, 19.5), 140-9 (Taskin Ahmed, 19.6)",
-          "partnerships": []
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Ariful Islam",
+              "batter_two": "Habibur Rahman Sohan",
+              "runs": "4",
+              "balls": "9"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Habibur Rahman Sohan",
+              "batter_two": "Litton Das",
+              "runs": "10",
+              "balls": "9"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Mehidy Hasan Miraz",
+              "batter_two": "Litton Das",
+              "runs": "50",
+              "balls": "45"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Litton Das",
+              "batter_two": "SM Meherob Hasan",
+              "runs": "18",
+              "balls": "13"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "SM Meherob Hasan",
+              "batter_two": "Rizwan Chowdhury",
+              "runs": "33",
+              "balls": "21"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Samiun Basir Ratul",
+              "batter_two": "Rizwan Chowdhury",
+              "runs": "4",
+              "balls": "8"
+            },
+            {
+              "wicket": "7th",
+              "batter_one": "Rizwan Chowdhury",
+              "batter_two": "Ziaur Rahman",
+              "runs": "19",
+              "balls": "12"
+            },
+            {
+              "wicket": "8th",
+              "batter_one": "Nasum Ahmed",
+              "batter_two": "Ziaur Rahman",
+              "runs": "1",
+              "balls": "2"
+            },
+            {
+              "wicket": "9th",
+              "batter_one": "Taskin Ahmed",
+              "batter_two": "Ziaur Rahman",
+              "runs": "1",
+              "balls": "1"
+            }
+          ]
         },
         {
           "team": "Fortune",
@@ -1309,7 +1552,50 @@
             "Mohammad Musfik Hasan"
           ],
           "fall_of_wickets": "19-1 (Tanzid Hasan Tamim, 2.3), 23-2 (Towhid Hridoy, 2.5), 52-3 (Shykat Ali, 6.1), 107-4 (Akbar Ali, 13.2), 139-5 (Najmul Hossain Shanto, 18.1)",
-          "partnerships": []
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Tanzid Hasan Tamim",
+              "batter_two": "Najmul Hossain Shanto",
+              "runs": "19",
+              "balls": "15"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Towhid Hridoy",
+              "batter_two": "Najmul Hossain Shanto",
+              "runs": "4",
+              "balls": "2"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Shykat Ali",
+              "batter_two": "Najmul Hossain Shanto",
+              "runs": "29",
+              "balls": "20"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Akbar Ali",
+              "batter_two": "Najmul Hossain Shanto",
+              "runs": "55",
+              "balls": "43"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Najmul Hossain Shanto",
+              "batter_two": "Shabbir Roman",
+              "runs": "32",
+              "balls": "29"
+            },
+            {
+              "wicket": "6th (unbroken)",
+              "batter_one": "Shabbir Roman",
+              "batter_two": "Abdullah Al Mamun",
+              "runs": "2",
+              "balls": "5"
+            }
+          ]
         }
       ],
       "scorecard_source": "Crictime"
@@ -1556,7 +1842,71 @@
           "Mukidul Islam"
         ],
         "fall_of_wickets": "13-1 (Zawad Abrar, 1.5), 24-2 (Parvez Hossain Emon, 3.5), 45-3 (Shahadat Hossain Dipu, 8.1), 55-4 (Mosaddek Hossain Saikat, 10.4), 57-5 (Mahidul Islam Ankon, 11.3), 103-6 (Mahmudullah, 17.3), 123-7 (Abdul Gaffar Saqlain, 19.3), 124-8 (Rakibul Hasan, 19.5)",
-        "partnerships": []
+        "partnerships": [
+          {
+            "wicket": "1st",
+            "batter_one": "Zawad Abrar",
+            "batter_two": "Parvez Hossain Emon",
+            "runs": "13",
+            "balls": "11"
+          },
+          {
+            "wicket": "2nd",
+            "batter_one": "Parvez Hossain Emon",
+            "batter_two": "Shahadat Hossain Dipu",
+            "runs": "11",
+            "balls": "12"
+          },
+          {
+            "wicket": "3rd",
+            "batter_one": "Shahadat Hossain Dipu",
+            "batter_two": "Mahidul Islam Ankon",
+            "runs": "21",
+            "balls": "26"
+          },
+          {
+            "wicket": "4th",
+            "batter_one": "Mosaddek Hossain Saikat",
+            "batter_two": "Mahidul Islam Ankon",
+            "runs": "10",
+            "balls": "15"
+          },
+          {
+            "wicket": "5th",
+            "batter_one": "Mahidul Islam Ankon",
+            "batter_two": "Mahmudullah",
+            "runs": "2",
+            "balls": "5"
+          },
+          {
+            "wicket": "6th",
+            "batter_one": "Mahmudullah",
+            "batter_two": "Abdul Gaffar Saqlain",
+            "runs": "46",
+            "balls": "36"
+          },
+          {
+            "wicket": "7th",
+            "batter_one": "Abdul Gaffar Saqlain",
+            "batter_two": "Rakibul Hasan",
+            "runs": "20",
+            "balls": "12"
+          },
+          {
+            "wicket": "8th",
+            "batter_one": "Rakibul Hasan",
+            "batter_two": "Ripon Mondol",
+            "runs": "1",
+            "balls": "2"
+          },
+          {
+            "wicket": "9th (unbroken)",
+            "batter_one": "Md Rubel",
+            "batter_two": "Ripon Mondol",
+            "runs": "0",
+            "balls": "1"
+          }
+        ]
       },
       "first_innings": {
         "team": "Citizens Bank",
@@ -1809,7 +2159,71 @@
             "Leon Islam"
           ],
           "fall_of_wickets": "27-1 (Mohammad Naim Sheikh, 2.1), 62-2 (Jishan Alam, 6.1), 68-3 (Azizul Hakim Tamim, 7.4), 70-4 (Irfan Shukkur, 8.1), 73-5 (Aminul Islam Biplob, 9.2), 94-6 (Tofael Ahmed, 14.2), 116-7 (Sumon Khan, 16.4), 143-8 (Jaker Ali Anik, 19.4)",
-          "partnerships": []
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Mohammad Naim Sheikh",
+              "batter_two": "Jishan Alam",
+              "runs": "27",
+              "balls": "13"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Jishan Alam",
+              "batter_two": "Azizul Hakim Tamim",
+              "runs": "35",
+              "balls": "24"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Azizul Hakim Tamim",
+              "batter_two": "Aminul Islam Biplob",
+              "runs": "6",
+              "balls": "9"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Aminul Islam Biplob",
+              "batter_two": "Irfan Shukkur",
+              "runs": "2",
+              "balls": "3"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Aminul Islam Biplob",
+              "batter_two": "Jaker Ali Anik",
+              "runs": "3",
+              "balls": "7"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Tofael Ahmed",
+              "batter_two": "Jaker Ali Anik",
+              "runs": "21",
+              "balls": "30"
+            },
+            {
+              "wicket": "7th",
+              "batter_one": "Sumon Khan",
+              "batter_two": "Jaker Ali Anik",
+              "runs": "22",
+              "balls": "14"
+            },
+            {
+              "wicket": "8th",
+              "batter_one": "Jaker Ali Anik",
+              "batter_two": "Hasan Murad",
+              "runs": "27",
+              "balls": "18"
+            },
+            {
+              "wicket": "9th (unbroken)",
+              "batter_one": "Hasan Murad",
+              "batter_two": "Shafiqul Islam",
+              "runs": "2",
+              "balls": "2"
+            }
+          ]
         },
         {
           "team": "Acme",
@@ -2046,7 +2460,71 @@
             "Mukidul Islam"
           ],
           "fall_of_wickets": "13-1 (Zawad Abrar, 1.5), 24-2 (Parvez Hossain Emon, 3.5), 45-3 (Shahadat Hossain Dipu, 8.1), 55-4 (Mosaddek Hossain Saikat, 10.4), 57-5 (Mahidul Islam Ankon, 11.3), 103-6 (Mahmudullah, 17.3), 123-7 (Abdul Gaffar Saqlain, 19.3), 124-8 (Rakibul Hasan, 19.5)",
-          "partnerships": []
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Zawad Abrar",
+              "batter_two": "Parvez Hossain Emon",
+              "runs": "13",
+              "balls": "11"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Parvez Hossain Emon",
+              "batter_two": "Shahadat Hossain Dipu",
+              "runs": "11",
+              "balls": "12"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Shahadat Hossain Dipu",
+              "batter_two": "Mahidul Islam Ankon",
+              "runs": "21",
+              "balls": "26"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Mosaddek Hossain Saikat",
+              "batter_two": "Mahidul Islam Ankon",
+              "runs": "10",
+              "balls": "15"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Mahidul Islam Ankon",
+              "batter_two": "Mahmudullah",
+              "runs": "2",
+              "balls": "5"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Mahmudullah",
+              "batter_two": "Abdul Gaffar Saqlain",
+              "runs": "46",
+              "balls": "36"
+            },
+            {
+              "wicket": "7th",
+              "batter_one": "Abdul Gaffar Saqlain",
+              "batter_two": "Rakibul Hasan",
+              "runs": "20",
+              "balls": "12"
+            },
+            {
+              "wicket": "8th",
+              "batter_one": "Rakibul Hasan",
+              "batter_two": "Ripon Mondol",
+              "runs": "1",
+              "balls": "2"
+            },
+            {
+              "wicket": "9th (unbroken)",
+              "batter_one": "Md Rubel",
+              "batter_two": "Ripon Mondol",
+              "runs": "0",
+              "balls": "1"
+            }
+          ]
         }
       ],
       "scorecard_source": "Crictime"
@@ -2328,7 +2806,78 @@
         "extras_detail": "byes 0, leg byes 0, wides 3, no-balls 0",
         "did_not_bat": [],
         "fall_of_wickets": "7-1 (Ariful Islam, 0.3), 16-2 (Habibur Rahman Sohan, 1.2), 30-3 (Mehidy Hasan Miraz, 3.1), 58-4 (SM Meherob Hasan, 5.6), 97-5 (Samiun Basir Ratul, 12.3), 98-6 (Rizwan Chowdhury, 13.1), 110-7 (Litton Das, 14.6), 115-8 (Rejaur Rahman Raja, 16.6), 118-9 (Taskin Ahmed, 17.3), 118-10 (Iqbal Hasan Emon, 17.4)",
-        "partnerships": []
+        "partnerships": [
+          {
+            "wicket": "1st",
+            "batter_one": "Habibur Rahman Sohan",
+            "batter_two": "Ariful Islam",
+            "runs": "7",
+            "balls": "3"
+          },
+          {
+            "wicket": "2nd",
+            "batter_one": "Habibur Rahman Sohan",
+            "batter_two": "Litton Das",
+            "runs": "9",
+            "balls": "5"
+          },
+          {
+            "wicket": "3rd",
+            "batter_one": "Mehidy Hasan Miraz",
+            "batter_two": "Litton Das",
+            "runs": "14",
+            "balls": "11"
+          },
+          {
+            "wicket": "4th",
+            "batter_one": "SM Meherob Hasan",
+            "batter_two": "Litton Das",
+            "runs": "28",
+            "balls": "17"
+          },
+          {
+            "wicket": "5th",
+            "batter_one": "Samiun Basir Ratul",
+            "batter_two": "Litton Das",
+            "runs": "39",
+            "balls": "39"
+          },
+          {
+            "wicket": "6th",
+            "batter_one": "Rizwan Chowdhury",
+            "batter_two": "Litton Das",
+            "runs": "1",
+            "balls": "4"
+          },
+          {
+            "wicket": "7th",
+            "batter_one": "Litton Das",
+            "batter_two": "Nasum Ahmed",
+            "runs": "12",
+            "balls": "11"
+          },
+          {
+            "wicket": "8th",
+            "batter_one": "Rejaur Rahman Raja",
+            "batter_two": "Nasum Ahmed",
+            "runs": "5",
+            "balls": "12"
+          },
+          {
+            "wicket": "9th",
+            "batter_one": "Taskin Ahmed",
+            "batter_two": "Nasum Ahmed",
+            "runs": "3",
+            "balls": "3"
+          },
+          {
+            "wicket": "10th",
+            "batter_one": "Iqbal Hasan Emon",
+            "batter_two": "Nasum Ahmed",
+            "runs": "0",
+            "balls": "1"
+          }
+        ]
       },
       "first_innings": {
         "team": "Blue Star",
@@ -2565,7 +3114,64 @@
             "Easin Hossain"
           ],
           "fall_of_wickets": "39-1 (Anamul Haque Bijoy, 4.2), 55-2 (Mahmudul Hasan Joy, 6.2), 71-3 (Mahfijul Islam, 9.3), 99-4 (Nurul Hasan, 13.2), 121-5 (Mahedi Hasan, 16.2), 130-6 (Abu Hider, 17.2), 148-7 (Abdur Rahim, 18.4)",
-          "partnerships": []
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Anamul Haque Bijoy",
+              "batter_two": "Mahfijul Islam",
+              "runs": "39",
+              "balls": "26"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Mahmudul Hasan Joy",
+              "batter_two": "Mahfijul Islam",
+              "runs": "16",
+              "balls": "12"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Mahfijul Islam",
+              "batter_two": "Nurul Hasan",
+              "runs": "16",
+              "balls": "19"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Nurul Hasan",
+              "batter_two": "Afif Hossain",
+              "runs": "28",
+              "balls": "23"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Mahedi Hasan",
+              "batter_two": "Afif Hossain",
+              "runs": "22",
+              "balls": "18"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Abu Hider",
+              "batter_two": "Afif Hossain",
+              "runs": "9",
+              "balls": "6"
+            },
+            {
+              "wicket": "7th",
+              "batter_one": "Afif Hossain",
+              "batter_two": "Afif Hossain",
+              "runs": "18",
+              "balls": "8"
+            },
+            {
+              "wicket": "8th (unbroken)",
+              "batter_one": "Afif Hossain",
+              "batter_two": "Abu Hasim",
+              "runs": "17",
+              "balls": "8"
+            }
+          ]
         },
         {
           "team": "Walton",
@@ -2837,7 +3443,78 @@
           "extras_detail": "byes 0, leg byes 0, wides 3, no-balls 0",
           "did_not_bat": [],
           "fall_of_wickets": "7-1 (Ariful Islam, 0.3), 16-2 (Habibur Rahman Sohan, 1.2), 30-3 (Mehidy Hasan Miraz, 3.1), 58-4 (SM Meherob Hasan, 5.6), 97-5 (Samiun Basir Ratul, 12.3), 98-6 (Rizwan Chowdhury, 13.1), 110-7 (Litton Das, 14.6), 115-8 (Rejaur Rahman Raja, 16.6), 118-9 (Taskin Ahmed, 17.3), 118-10 (Iqbal Hasan Emon, 17.4)",
-          "partnerships": []
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Habibur Rahman Sohan",
+              "batter_two": "Ariful Islam",
+              "runs": "7",
+              "balls": "3"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Habibur Rahman Sohan",
+              "batter_two": "Litton Das",
+              "runs": "9",
+              "balls": "5"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Mehidy Hasan Miraz",
+              "batter_two": "Litton Das",
+              "runs": "14",
+              "balls": "11"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "SM Meherob Hasan",
+              "batter_two": "Litton Das",
+              "runs": "28",
+              "balls": "17"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Samiun Basir Ratul",
+              "batter_two": "Litton Das",
+              "runs": "39",
+              "balls": "39"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Rizwan Chowdhury",
+              "batter_two": "Litton Das",
+              "runs": "1",
+              "balls": "4"
+            },
+            {
+              "wicket": "7th",
+              "batter_one": "Litton Das",
+              "batter_two": "Nasum Ahmed",
+              "runs": "12",
+              "balls": "11"
+            },
+            {
+              "wicket": "8th",
+              "batter_one": "Rejaur Rahman Raja",
+              "batter_two": "Nasum Ahmed",
+              "runs": "5",
+              "balls": "12"
+            },
+            {
+              "wicket": "9th",
+              "batter_one": "Taskin Ahmed",
+              "batter_two": "Nasum Ahmed",
+              "runs": "3",
+              "balls": "3"
+            },
+            {
+              "wicket": "10th",
+              "batter_one": "Iqbal Hasan Emon",
+              "batter_two": "Nasum Ahmed",
+              "runs": "0",
+              "balls": "1"
+            }
+          ]
         }
       ],
       "scorecard_source": "Crictime"
