@@ -2,7 +2,7 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-25T16:02:45Z",
+  "updated_at": "2026-12-25T16:11:41Z",
   "matches": [
     {
       "number": 1,
@@ -147,6 +147,11 @@
         ],
         "fall_of_wickets": "15 - 1 ( Anisul Islam Emon 4.6) , 14 - 2 ( Saif Hassan 11.2) , 47 - 3 ( Zakir Hasan 12.3) , 2 - 4 ( Mohammad Mithun 13.5)",
         "partnership": null
+      },
+      "first_innings": {
+        "team": "Acme",
+        "score": "154/8",
+        "overs": "20"
       }
     },
     {
@@ -311,6 +316,11 @@
         ],
         "fall_of_wickets": "10 - 1 ( Tanzid Hasan Tamim 2.3) , 4 - 2 ( Towhid Hridoy 2.5) , 13 - 3 ( Shykat Ali 6.1) , 29 - 4 ( Akbar Ali 13.2) , 63 - 5 ( Najmul Hossain Shanto 18.1)",
         "partnership": null
+      },
+      "first_innings": {
+        "team": "Walton",
+        "score": "140/9",
+        "overs": "20"
       }
     },
     {
@@ -482,13 +492,18 @@
         ],
         "fall_of_wickets": "11 - 1 ( Zawad Abrar 1.5) , 11 - 2 ( Parvez Hossain Emon 3.5) , 13 - 3 ( Shahadat Hossain Dipu 8.1) , 2 - 4 ( Mosaddek Hossain Saikat 10.4) , 15 - 5 ( Mahidul Islam Ankon 11.3) , 21 - 6 ( Mahmudullah 17.3) , 35 - 7 ( Abdul Gaffar Saqlain 19.3) , 8 - 8 ( Rakibul Hasan 19.5)",
         "partnership": null
+      },
+      "first_innings": {
+        "team": "Citizens Bank",
+        "score": "145/8",
+        "overs": "20"
       }
     },
     {
       "number": 4,
-      "status": "LIVE",
+      "status": "COMPLETED",
       "matchup": "Walton vs Blue Star",
-      "summary": "4th Match • Shere Bangla National Stadium, Mirpur , Dhaka LIVE Walton *118/10 (17.4 ov) Blue Star 165/7 (20 ov)",
+      "summary": "Walton 118/10 (17.4 ov) vs Blue Star 165/7 (20 ov) Result - Blue Star won by 47 runs - WAL vs BLS 2026",
       "url": "https://khelnow.com/live-cricket-score/walton-vs-blue-star-d3-t20-trophy-25th-december-2026-at-12-00-pm-42339",
       "venue": "Shere Bangla National Stadium, Mirpur , Dhaka",
       "scorecard": {
@@ -501,7 +516,7 @@
             "fours": "2",
             "sixes": "1",
             "strike_rate": "214.29",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Ariful Islam",
@@ -511,7 +526,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "0.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Litton Das",
@@ -521,7 +536,7 @@
             "fours": "5",
             "sixes": "1",
             "strike_rate": "125.71",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Mehidy Hasan Miraz",
@@ -531,7 +546,7 @@
             "fours": "1",
             "sixes": "0",
             "strike_rate": "100.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "SM Meherob Hasan",
@@ -541,7 +556,7 @@
             "fours": "2",
             "sixes": "0",
             "strike_rate": "140.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Samiun Basir Ratul",
@@ -551,7 +566,7 @@
             "fours": "1",
             "sixes": "1",
             "strike_rate": "100.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Rizwan Chowdhury",
@@ -561,7 +576,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "33.33",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Nasum Ahmed",
@@ -571,7 +586,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "57.14",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Rejaur Rahman Raja",
@@ -581,7 +596,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "50.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Taskin Ahmed",
@@ -591,7 +606,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "50.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Iqbal Hasan Emon",
@@ -601,7 +616,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "0.00",
-            "not_out": true
+            "not_out": false
           }
         ],
         "bowling": [
@@ -681,6 +696,11 @@
         "did_not_bat": [],
         "fall_of_wickets": "0 - 1 ( Ariful Islam 0.3) , 15 - 2 ( Habibur Rahman Sohan 1.2) , 6 - 3 ( Mehidy Hasan Miraz 3.1) , 14 - 4 ( SM Meherob Hasan 5.6) , 24 - 5 ( Samiun Basir Ratul 12.3) , 1 - 6 ( Rizwan Chowdhury 13.1) , 44 - 7 ( Litton Das 14.6) , 2 - 8 ( Rejaur Rahman Raja 16.6) , 1 - 9 ( Taskin Ahmed 17.3) , 0 - 10 ( Iqbal Hasan Emon 17.4)",
         "partnership": null
+      },
+      "first_innings": {
+        "team": "Blue Star",
+        "score": "165/7",
+        "overs": "20"
       }
     },
     {
