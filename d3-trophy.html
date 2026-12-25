@@ -35,7 +35,17 @@ h2{font-size:21px;margin:26px 0 12px}.card{background:#fff;border:1px solid var(
 .d3-score-modal{display:none;position:fixed;inset:0;z-index:100;background:#300719dd;overflow:auto;padding:14px;backdrop-filter:blur(7px)}
 .d3-score-modal.open{display:block}.d3-score-page{max-width:850px;min-height:95vh;margin:auto;padding:20px;background:#fff8fb;border:1px solid #f0cbd9;border-radius:22px;color:#281522}
 .d3-score-page .eyebrow{color:#d6004d}.d3-score-summary{margin:16px 0;padding:20px;border-radius:18px;color:white;background:linear-gradient(120deg,#5a1232,#e60046 70%,#f12b83);font-weight:850;font-size:20px;line-height:1.7}
-.d3-score-section{margin:12px 0;padding:16px;border:1px solid #f0d3df;border-radius:16px;background:#fff;box-shadow:0 6px 18px #65132c0b}
+.d3-score-section{margin:16px 0;padding:18px;border:1px solid #f0d3df;border-radius:18px;background:linear-gradient(180deg,#fff 0%,#fffafd 100%);box-shadow:0 8px 24px #65132c10}
+.d3-score-summary{position:relative;overflow:hidden;border:1px solid #ffffff30;box-shadow:0 12px 30px #8e16452b}
+.d3-score-summary:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-55px;top:-85px;background:#ffffff18;pointer-events:none}
+.d3-score-section h3{box-shadow:0 4px 12px #e6004630;letter-spacing:.2px}
+.d3-score-livepulse{display:inline-flex;align-items:center;gap:7px;background:#fff;color:#d6004d;border-radius:30px;padding:5px 10px;font-size:11px;font-weight:950}
+.d3-score-livepulse:before{content:"";width:8px;height:8px;border-radius:50%;background:#e60046;box-shadow:0 0 0 4px #e6004620;animation:d3pulse 1.4s infinite}
+@keyframes d3pulse{50%{box-shadow:0 0 0 8px #e6004600;opacity:.55}}
+.d3-dismissal{color:#9a3159;font-weight:750}
+.d3-bowl-table tbody tr:nth-child(odd),.d3-bat-table tbody tr:nth-child(odd){background:#fff8fb}
+.d3-bat-table tbody tr:hover,.d3-bowl-table tbody tr:hover{background:#ffeaf2}
+.d3-bat-table td b,.d3-bowl-table td b{color:#b5003c;font-size:14px}
 .d3-score-section h3{display:inline-flex;margin:0 0 10px;padding:8px 15px;border-radius:999px;background:linear-gradient(105deg,#e60046,#f12b83);color:white;font-size:13px}
 .d3-score-section p{line-height:1.6;font-weight:700;color:#382638}.d3-score-section{font-weight:750}.d3-score-section h3{font-weight:950;font-size:14px}.d3-bat-table th,.d3-bowl-table th{font-weight:950;color:#842044;font-size:12px}.d3-bat-table td,.d3-bowl-table td{font-weight:750;color:#281522}.d3-bat-table td b,.d3-bowl-table td b{font-weight:950}.d3-innings-total{font-weight:950;font-size:15px}.d3-score-page h2{font-weight:950}.d3-score-page .muted{font-weight:650}
 .d3-bat-table,.d3-bowl-table{width:100%;border-collapse:collapse;min-width:540px;font-size:13px}
@@ -67,13 +77,33 @@ const score=m.live_score?'<div style="font-size:23px;font-weight:950;color:#d600
 const summary=status==='LIVE'&&m.live_score?'':('<div class="summary">'+esc(m.summary)+'</div>');
 const target=m.target_text?'<div class="muted" style="font-weight:800;margin:6px 0 12px">'+esc(m.target_text)+'</div>':'';
 return '<article class="card '+cls+'"><div class="row"><span class="badge '+b+'">'+badge+'</span><span class="muted">'+(m.number?'ম্যাচ '+m.number:'D3 T20')+'</span></div>'+matchup+score+target+summary+'<button class="btn d3-open-score" data-match="'+esc(m.number)+'" type="button">SJP-তে সম্পূর্ণ স্কোরকার্ড দেখুন →</button></article>';}
+function rosterNames(){
+ const out=[];
+ for(const m of matches){const sc=m.scorecard||{};for(const p of [...(sc.batting||[]),...(sc.bowling||[])]){const n=playerName(p);if(n&&!out.includes(n))out.push(n);}}
+ return out;
+}
+function expandShortName(short){
+ const bits=String(short||'').trim().split(/\\s+/);if(bits.length<2)return short;
+ const surname=bits[bits.length-1].toLowerCase(),initial=bits[0][0].toLowerCase();
+ const found=rosterNames().filter(n=>{const w=n.trim().split(/\\s+/);return w.length>1&&w[w.length-1].toLowerCase()===surname&&w[0][0].toLowerCase()===initial;});
+ return found.length===1?found[0]:short;
+}
+function dismissalText(raw){
+ const d=String(raw||'').trim();if(!d||d==='—'||/^not out$/i.test(d))return d;
+ let m=d.match(/^c\\s*&\\s*b\\s+(.+)$/i);if(m)return 'Caught & bowled by '+expandShortName(m[1]);
+ m=d.match(/^c\\s+(.+?)\\s+b\\s+(.+)$/i);if(m)return 'Caught by '+expandShortName(m[1])+' · Bowled by '+expandShortName(m[2]);
+ m=d.match(/^lbw\\s+b\\s+(.+)$/i);if(m)return 'LBW · Bowled by '+expandShortName(m[1]);
+ m=d.match(/^b\\s+(.+)$/i);if(m)return 'Bowled by '+expandShortName(m[1]);
+ m=d.match(/^st\\s+(.+?)\\s+b\\s+(.+)$/i);if(m)return 'Stumped by '+expandShortName(m[1])+' · Bowled by '+expandShortName(m[2]);
+ return d;
+}
 function openScore(m){
 $('d3ScoreTitle').textContent=m.matchup||'D3 T20 ম্যাচ';
 $('d3ScoreMeta').textContent=[m.status,m.match_state,m.venue].filter(Boolean).join(' · ');
-$('d3ScoreSummary').textContent=[m.matchup,m.live_score,m.target_text,m.summary].filter(Boolean).join(' — ')||'স্কোরের তথ্য পাওয়া যায়নি';
-const s=m.scorecard||{},bat=s.batting||[],bowl=s.bowling||[];
-const batting=bat.length?'<div class="d3-score-section"><h3>ব্যাটিং</h3><div class="d3-innings-total"><span>মোট: '+esc(s.total||m.live_score||'—')+'</span><span>এক্সট্রা: '+esc(s.extras??'—')+'</span></div><div class="d3-score-table-wrap"><table class="d3-bat-table"><thead><tr><th>ব্যাটসম্যান</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead><tbody>'+bat.map((x)=>'<tr><td class="d3-batter">'+esc(playerName(x))+(x.not_out?'<span class="d3-notout">NOT OUT</span>':'')+'<span class="d3-dismissal">'+esc(x.dismissal||'—')+'</span></td><td><b>'+esc(x.runs)+'</b></td><td>'+esc(x.balls)+'</td><td>'+esc(x.fours)+'</td><td>'+esc(x.sixes)+'</td><td>'+esc(x.strike_rate)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ম্যাচের ব্যাটিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
-const bowling=bowl.length?'<div class="d3-score-section"><h3>বোলিং</h3><div class="d3-score-table-wrap"><table class="d3-bowl-table"><thead><tr><th>বোলার</th><th>O</th><th>M</th><th>R</th><th>W</th><th>EX</th><th>ECO</th></tr></thead><tbody>'+bowl.map(x=>'<tr><td class="d3-batter">'+esc(playerName(x))+'</td><td>'+esc(x.overs)+'</td><td>'+esc(x.maidens)+'</td><td>'+esc(x.runs)+'</td><td><b>'+esc(x.wickets)+'</b></td><td>'+esc(x.extras)+'</td><td>'+esc(x.economy)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>বোলিং</h3><p class="muted">এই ম্যাচের বোলিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
+$('d3ScoreSummary').innerHTML=(m.status==='LIVE'?'<span class="d3-score-livepulse">LIVE · চলমান</span><br>':'')+esc([m.matchup,m.live_score,m.target_text,m.summary].filter(Boolean).join(' — ')||'স্কোরের তথ্য পাওয়া যায়নি');
+const s=m.scorecard||{},bat=s.batting||[],bowl=(s.bowling||[]).filter(x=>playerName(x));
+const batting=bat.length?'<div class="d3-score-section"><h3>ব্যাটিং</h3><div class="d3-innings-total"><span>মোট: '+esc(s.total||m.live_score||'—')+'</span><span>এক্সট্রা: '+esc(s.extras??'—')+'</span></div><div class="d3-score-table-wrap"><table class="d3-bat-table"><thead><tr><th>ব্যাটসম্যান</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead><tbody>'+bat.map((x)=>'<tr><td class="d3-batter">'+esc(playerName(x))+(x.not_out?'<span class="d3-notout">NOT OUT</span>':'')+'<span class="d3-dismissal">'+esc(dismissalText(x.dismissal||'—'))+'</span></td><td><b>'+esc(x.runs)+'</b></td><td>'+esc(x.balls)+'</td><td>'+esc(x.fours)+'</td><td>'+esc(x.sixes)+'</td><td>'+esc(x.strike_rate)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ম্যাচের ব্যাটিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
+const bowling=bowl.length?'<div class="d3-score-section"><h3>বোলিং</h3><div class="d3-score-table-wrap"><table class="d3-bowl-table"><thead><tr><th>বোলার</th><th>O</th><th>M</th><th>R</th><th>W</th><th>EX</th><th>ECO</th></tr></thead><tbody>'+bowl.map(x=>'<tr><td class="d3-batter">'+esc(playerName(x)||'তথ্য অনুপস্থিত')+'</td><td>'+esc(x.overs)+'</td><td>'+esc(x.maidens)+'</td><td>'+esc(x.runs)+'</td><td><b>'+esc(x.wickets)+'</b></td><td>'+esc(x.extras)+'</td><td>'+esc(x.economy)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>বোলিং</h3><p class="muted">এই ম্যাচের বোলিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
 const extras='<div class="d3-score-section"><h3>এক্সট্রা</h3><p class="muted">'+(s.extras!==undefined&&s.extras!==null?'মোট এক্সট্রা: <b>'+esc(s.extras)+'</b>':'এই ম্যাচের প্রকাশিত লাইভ ফিডে এক্সট্রার মোট সংখ্যা এখনো দেওয়া হয়নি।')+'</p></div>';
 const fow='<div class="d3-score-section"><h3>উইকেট পতন</h3><p class="muted">'+esc(s.fall_of_wickets||'এই ম্যাচের প্রকাশিত লাইভ ফিডে উইকেট পতনের তালিকা এখনো দেওয়া হয়নি।')+'</p></div>';
 const dnb=s.did_not_bat?.length?'<p class="muted"><b>ব্যাট করেননি:</b> '+s.did_not_bat.map(esc).join(', ')+'</p>':'';
