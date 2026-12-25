@@ -2,28 +2,466 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-25T14:42:38Z",
+  "updated_at": "2026-12-25T15:08:14Z",
   "matches": [
     {
       "number": 1,
       "status": "COMPLETED",
       "matchup": "Acme vs Seven Rings",
       "summary": "Acme 154/8 (20 ov) vs Seven Rings 155/4 (19 ov) Result - Seven Rings won by 6 wickets - ACM vs SER 2026",
-      "url": "https://khelnow.com/live-cricket-score/acme-vs-seven-rings-d3-t20-trophy-23rd-december-2026-at-12-30-pm-42336"
+      "url": "https://khelnow.com/live-cricket-score/acme-vs-seven-rings-d3-t20-trophy-23rd-december-2026-at-12-30-pm-42336",
+      "scorecard": {
+        "batting": [
+          {
+            "name": "Anisul Islam Emon",
+            "dismissal": "c Md Rubel b R Mondol",
+            "runs": "15",
+            "balls": "18",
+            "fours": "2",
+            "sixes": "0",
+            "strike_rate": "83.33",
+            "not_out": false
+          },
+          {
+            "name": "Zakir Hasan",
+            "dismissal": "c M Hossain b Rakibul Hasan",
+            "runs": "47",
+            "balls": "33",
+            "fours": "3",
+            "sixes": "3",
+            "strike_rate": "142.42",
+            "not_out": false
+          },
+          {
+            "name": "Saif Hassan",
+            "dismissal": "c Z Abrar b Mukidul Islam",
+            "runs": "14",
+            "balls": "19",
+            "fours": "1",
+            "sixes": "0",
+            "strike_rate": "73.68",
+            "not_out": false
+          },
+          {
+            "name": "Mushfiqur Rahim",
+            "dismissal": "Not out",
+            "runs": "42",
+            "balls": "23",
+            "fours": "3",
+            "sixes": "3",
+            "strike_rate": "182.61",
+            "not_out": true
+          },
+          {
+            "name": "Mohammad Mithun",
+            "dismissal": "c MI Ankon b Mukidul Islam",
+            "runs": "2",
+            "balls": "4",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "50.00",
+            "not_out": false
+          },
+          {
+            "name": "Shamim Hossain Patwari",
+            "dismissal": "Not out",
+            "runs": "27",
+            "balls": "17",
+            "fours": "4",
+            "sixes": "0",
+            "strike_rate": "158.82",
+            "not_out": true
+          }
+        ],
+        "bowling": [
+          {
+            "name": "Ripon Mondol",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "40",
+            "wickets": "1",
+            "extras": "3",
+            "economy": "10.00"
+          },
+          {
+            "name": "Md Rubel",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "34",
+            "wickets": "0",
+            "extras": "1",
+            "economy": "8.50"
+          },
+          {
+            "name": "Mukidul Islam",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "31",
+            "wickets": "2",
+            "extras": "1",
+            "economy": "7.75"
+          },
+          {
+            "name": "Abdul Gaffar Saqlain",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "23",
+            "wickets": "0",
+            "extras": "1",
+            "economy": "11.50"
+          },
+          {
+            "name": "Rakibul Hasan",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "19",
+            "wickets": "1",
+            "extras": "0",
+            "economy": "4.75"
+          },
+          {
+            "name": "Mosaddek Hossain Saikat",
+            "overs": "1",
+            "maidens": "0",
+            "runs": "6",
+            "wickets": "0",
+            "extras": "0",
+            "economy": "6.00"
+          }
+        ],
+        "extras": "8",
+        "total": "155/4",
+        "did_not_bat": [
+          "Khaled Ahmed",
+          "Sheikh Paevez Jibon",
+          "Mahfuzur Rahman Rabby",
+          "Tafsir Arafat Tasib",
+          "Rohanat Doullah Borson"
+        ],
+        "fall_of_wickets": "15 - 1 ( Anisul Islam Emon 4.6) , 14 - 2 ( Saif Hassan 11.2) , 47 - 3 ( Zakir Hasan 12.3) , 2 - 4 ( Mohammad Mithun 13.5)",
+        "partnership": null
+      }
     },
     {
       "number": 2,
       "status": "COMPLETED",
       "matchup": "Walton vs Fortune",
       "summary": "Walton 140/9 (20 ov) vs Fortune 141/5 (19 ov) Result - Fortune won by 5 wickets - WAL vs FRT 2026",
-      "url": "https://khelnow.com/live-cricket-score/walton-vs-fortune-d3-t20-trophy-24th-december-2026-at-6-30-am-42337"
+      "url": "https://khelnow.com/live-cricket-score/walton-vs-fortune-d3-t20-trophy-24th-december-2026-at-6-30-am-42337",
+      "scorecard": {
+        "batting": [
+          {
+            "name": "Tanzid Hasan Tamim",
+            "dismissal": "c L Das b T Ahmed",
+            "runs": "10",
+            "balls": "9",
+            "fours": "1",
+            "sixes": "1",
+            "strike_rate": "111.11",
+            "not_out": false
+          },
+          {
+            "name": "Najmul Hossain Shanto",
+            "dismissal": "b N Ahmed",
+            "runs": "63",
+            "balls": "58",
+            "fours": "7",
+            "sixes": "0",
+            "strike_rate": "108.62",
+            "not_out": false
+          },
+          {
+            "name": "Towhid Hridoy",
+            "dismissal": "c A Islam b T Ahmed",
+            "runs": "4",
+            "balls": "2",
+            "fours": "1",
+            "sixes": "0",
+            "strike_rate": "200.00",
+            "not_out": false
+          },
+          {
+            "name": "Shykat Ali",
+            "dismissal": "c Ziaur Rahman b N Ahmed",
+            "runs": "13",
+            "balls": "7",
+            "fours": "1",
+            "sixes": "1",
+            "strike_rate": "185.71",
+            "not_out": false
+          },
+          {
+            "name": "Akbar Ali",
+            "dismissal": "c A Islam b SM Hasan",
+            "runs": "29",
+            "balls": "24",
+            "fours": "1",
+            "sixes": "2",
+            "strike_rate": "120.83",
+            "not_out": false
+          },
+          {
+            "name": "Shabbir Roman",
+            "dismissal": "Not out",
+            "runs": "12",
+            "balls": "10",
+            "fours": "0",
+            "sixes": "1",
+            "strike_rate": "120.00",
+            "not_out": true
+          },
+          {
+            "name": "Abdullah Al Mamun",
+            "dismissal": "Not out",
+            "runs": "1",
+            "balls": "4",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "25.00",
+            "not_out": true
+          }
+        ],
+        "bowling": [
+          {
+            "name": "Taskin Ahmed",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "33",
+            "wickets": "2",
+            "extras": "1",
+            "economy": "8.25"
+          },
+          {
+            "name": "Iqbal Hasan Emon",
+            "overs": "3",
+            "maidens": "0",
+            "runs": "27",
+            "wickets": "0",
+            "extras": "1",
+            "economy": "9.00"
+          },
+          {
+            "name": "Mehidy Hasan Miraz",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "19",
+            "wickets": "0",
+            "extras": "0",
+            "economy": "9.50"
+          },
+          {
+            "name": "Nasum Ahmed",
+            "overs": "3",
+            "maidens": "0",
+            "runs": "10",
+            "wickets": "2",
+            "extras": "0",
+            "economy": "3.33"
+          },
+          {
+            "name": "Rizwan Chowdhury",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "15",
+            "wickets": "0",
+            "extras": "0",
+            "economy": "7.50"
+          },
+          {
+            "name": "Samiun Basir Ratul",
+            "overs": "3",
+            "maidens": "0",
+            "runs": "16",
+            "wickets": "0",
+            "extras": "0",
+            "economy": "5.33"
+          },
+          {
+            "name": "SM Meherob Hasan",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "16",
+            "wickets": "1",
+            "extras": "0",
+            "economy": "8.00"
+          }
+        ],
+        "extras": "9",
+        "total": "141/5",
+        "did_not_bat": [
+          "Tanvir Islam",
+          "Ebadot Hossain",
+          "Shadhin Islam",
+          "Mohammad Musfik Hasan"
+        ],
+        "fall_of_wickets": "10 - 1 ( Tanzid Hasan Tamim 2.3) , 4 - 2 ( Towhid Hridoy 2.5) , 13 - 3 ( Shykat Ali 6.1) , 29 - 4 ( Akbar Ali 13.2) , 63 - 5 ( Najmul Hossain Shanto 18.1)",
+        "partnership": null
+      }
     },
     {
       "number": 3,
       "status": "COMPLETED",
       "matchup": "Acme vs Citizens Bank",
       "summary": "Acme 124/8 (20 ov) vs Citizens Bank 145/8 (20 ov) Result - Citizens Bank won by 21 runs - ACM vs CIB 2026",
-      "url": "https://khelnow.com/live-cricket-score/acme-vs-citizens-bank-d3-t20-trophy-24th-december-2026-at-12-00-pm-42338"
+      "url": "https://khelnow.com/live-cricket-score/acme-vs-citizens-bank-d3-t20-trophy-24th-december-2026-at-12-00-pm-42338",
+      "scorecard": {
+        "batting": [
+          {
+            "name": "Zawad Abrar",
+            "dismissal": "c S Islam b Tofael Ahmed",
+            "runs": "11",
+            "balls": "9",
+            "fours": "0",
+            "sixes": "1",
+            "strike_rate": "122.22",
+            "not_out": false
+          },
+          {
+            "name": "Parvez Hossain Emon",
+            "dismissal": "c Leon Islam b S Islam",
+            "runs": "11",
+            "balls": "10",
+            "fours": "1",
+            "sixes": "0",
+            "strike_rate": "110.00",
+            "not_out": false
+          },
+          {
+            "name": "Shahadat Hossain Dipu",
+            "dismissal": "lbw b H Murad",
+            "runs": "13",
+            "balls": "18",
+            "fours": "2",
+            "sixes": "0",
+            "strike_rate": "72.22",
+            "not_out": false
+          },
+          {
+            "name": "Mahidul Islam Ankon",
+            "dismissal": "c & b H Murad",
+            "runs": "15",
+            "balls": "25",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "60.00",
+            "not_out": false
+          },
+          {
+            "name": "Mosaddek Hossain Saikat",
+            "dismissal": "c J Alam b Tofael Ahmed",
+            "runs": "2",
+            "balls": "4",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "50.00",
+            "not_out": false
+          },
+          {
+            "name": "Mahmudullah",
+            "dismissal": "c I Shukkur b S Islam",
+            "runs": "21",
+            "balls": "20",
+            "fours": "2",
+            "sixes": "1",
+            "strike_rate": "105.00",
+            "not_out": false
+          },
+          {
+            "name": "Abdul Gaffar Saqlain",
+            "dismissal": "c A Islam b Leon Islam",
+            "runs": "35",
+            "balls": "25",
+            "fours": "4",
+            "sixes": "1",
+            "strike_rate": "140.00",
+            "not_out": false
+          },
+          {
+            "name": "Rakibul Hasan",
+            "dismissal": "c & b Leon Islam",
+            "runs": "8",
+            "balls": "7",
+            "fours": "1",
+            "sixes": "0",
+            "strike_rate": "114.29",
+            "not_out": false
+          },
+          {
+            "name": "Ripon Mondol",
+            "dismissal": "Not out",
+            "runs": "1",
+            "balls": "1",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "100.00",
+            "not_out": true
+          },
+          {
+            "name": "Md Rubel",
+            "dismissal": "Not out",
+            "runs": "0",
+            "balls": "1",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "0.00",
+            "not_out": true
+          }
+        ],
+        "bowling": [
+          {
+            "name": "Leon Islam",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "23",
+            "wickets": "2",
+            "extras": "0",
+            "economy": "5.75"
+          },
+          {
+            "name": "Tofael Ahmed",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "22",
+            "wickets": "2",
+            "extras": "1",
+            "economy": "5.50"
+          },
+          {
+            "name": "Shafiqul Islam",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "31",
+            "wickets": "2",
+            "extras": "1",
+            "economy": "7.75"
+          },
+          {
+            "name": "Hasan Murad",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "19",
+            "wickets": "2",
+            "extras": "1",
+            "economy": "4.75"
+          },
+          {
+            "name": "Sumon Khan",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "25",
+            "wickets": "0",
+            "extras": "0",
+            "economy": "6.25"
+          }
+        ],
+        "extras": "7",
+        "total": "124/8",
+        "did_not_bat": [
+          "Mukidul Islam"
+        ],
+        "fall_of_wickets": "11 - 1 ( Zawad Abrar 1.5) , 11 - 2 ( Parvez Hossain Emon 3.5) , 13 - 3 ( Shahadat Hossain Dipu 8.1) , 2 - 4 ( Mosaddek Hossain Saikat 10.4) , 15 - 5 ( Mahidul Islam Ankon 11.3) , 21 - 6 ( Mahmudullah 17.3) , 35 - 7 ( Abdul Gaffar Saqlain 19.3) , 8 - 8 ( Rakibul Hasan 19.5)",
+        "partnership": null
+      }
     },
     {
       "number": 4,
@@ -31,8 +469,77 @@
       "matchup": "Walton vs Blue Star",
       "summary": "4th Match • Shere Bangla National Stadium, Mirpur , Dhaka LIVE Walton *52/3 (5 ov) Blue Star 165/7 (20 ov)",
       "url": "https://khelnow.com/live-cricket-score/walton-vs-blue-star-d3-t20-trophy-25th-december-2026-at-12-00-pm-42339",
-      "live_score": "WAL 55/3* (5.2 ov)",
-      "target_text": "WAL need 111 runs in 88 balls"
+      "scorecard": {
+        "batting": [
+          {
+            "name": "Samiun Basir Ratul *",
+            "dismissal": "—",
+            "runs": "16",
+            "balls": "19",
+            "fours": "0",
+            "sixes": "1",
+            "strike_rate": "84.21",
+            "not_out": false
+          },
+          {
+            "name": "Litton Das",
+            "dismissal": "35 27 5 0 129.63 Bowlers O M R W EX ECO",
+            "runs": "35",
+            "balls": "27",
+            "fours": "5",
+            "sixes": "0",
+            "strike_rate": "129.63",
+            "not_out": false
+          },
+          {
+            "name": "Abdur Rahim *",
+            "dismissal": "0.3",
+            "runs": "0",
+            "balls": "3",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "6.00",
+            "not_out": false
+          },
+          {
+            "name": "Abu Hider",
+            "dismissal": "2 0 8 0 0 4.00 Blue Star Inning Walton Inning 11 . 3 0 Abdur Rahim to Samiun Basir Ratul, no run, 11 . 2 2 Abdur Rahim to Samiun Basir Ratul, 2 runs, 11 . 1 1 Abdur Rahim to Litton Das, 1 run, 11 Overs 85/4 Score L Das 34(26) SB Ratul 14(17) This Over 1 1 1 1 1 1 6 run(s) A Hider 2 - 0 - 8 - 0 10 . 6 1 Abu Hider to Litton Das, 1 run, 10 . 5 1 Abu Hider to Samiun Basir Ratul, 1 run, 10 . 4 1 Abu Hider to Litton Das, 1 run, 10 . 3 1 Abu Hider to Samiun Basir Ratul, 1 run, 10 . 2 1 Abu Hider to Litton Das, 1 run, 10 . 1 1 Abu Hider to Samiun Basir Ratul, 1 run, 10 Overs 79/4 Score L Das 31(23) SB Ratul 11(14) This Over 0 1 0 6 1 0 8 run(s) A Hasim 1 - 0 - 8 - 0 9 . 6 0 Abu Hasim to Litton Das, no run, 9 . 5 1 Abu Hasim to Samiun Basir Ratul, 1 run, 9 . 4 6 Abu Hasim to Samiun Basir Ratul, Six, 9 . 3 0 Abu Hasim to Samiun Basir Ratul, no run, 9 . 2 1 Abu Hasim to Litton Das, 1 run, 9 . 1 0 Abu Hasim to Litton Das, no run, 9 Overs 71/4 Score SB Ratul 4(11) L Das 30(20) This Over 0 0 1 1 0 0 2 run(s) A Hider 1 - 0 - 2 - 0 8 . 6 0 Abu Hider to Samiun Basir Ratul, no run, 8 . 5 0 Abu Hider to Samiun Basir Ratul, no run, 8 . 4 1 Abu Hider to Litton Das, 1 run, 8 . 3 1 Abu Hider to Samiun Basir Ratul, 1 run, 8 . 2 0 Abu Hider to Samiun Basir Ratul, no run, 8 . 1 0 Abu Hider to Samiun Basir Ratul, no run, 8 Overs 69/4 Score SB Ratul 3(6) L Das 29(19) This Over 0 4 1 0 0 1 6 run(s) E Hossain 3 - 0 - 17 - 1 7 . 6 1 Easin Hossain to Samiun Basir Ratul, 1 run, 7 . 5 0 Easin Hossain to Samiun Basir Ratul, no run, 7 . 4 0 Easin Hossain to Samiun Basir Ratul, no run, 7 . 3 1 Easin Hossain to Litton Das, 1 run, 7 . 2 4 Easin Hossain to Litton Das, Four, 7 . 1 0 Easin Hossain to Litton Das, no run, 7 Overs 63/4 Score L Das 24(16) SB Ratul 2(3) This Over 1 0 1 1 1 1 5 run(s) M Hasan 2 - 0 - 20 - 0 6 . 6 1 Mahedi Hasan to Litton Das, 1 run, 6 . 5 1 Mahedi Hasan to Samiun Basir Ratul, 1 run, 6 . 4 1 Mahedi Hasan to Litton Das, 1 run, 6 . 3 1 Mahedi Hasan to Samiun Basir Ratul, 1 run, 6 . 2 0 Mahedi Hasan to Samiun Basir Ratul, no run, 6 . 1 1 Mahedi Hasan to Litton Das, 1 run, 6 Overs 58/4 Score SM Hasan 14(10) L Das 21(13) This Over 0 3 1 1 1 6 run(s) E Hossain 2 - 0 - 11 - 1 5 . 6 W Easin Hossain to SM Meherob Hasan, no run, c N Hasan b E Hossain, 5 . 5 1 Easin Hossain to Litton Das, 1 run, 5 . 4 1 Easin Hossain to SM Meherob Hasan, 1 run, 5 . 3 1 Easin Hossain to Litton Das, 1 run, 5 . 2 3 Easin Hossain to SM Meherob Hasan, 3 runs, 5 . 1 0 Easin Hossain to SM Meherob Hasan, no run, 5 Overs 52/3 Score L Das 19(11) SM Hasan 10(6) This Over 1 4 1 0 1 1 4 4 16 run(s) R Ahmed 1 - 0 - 16 - 0 4 . 6 4 Rahim Ahmed to Litton Das, Four, 4 . 5 4 Rahim Ahmed to Litton Das, Four, 4 . 4 0 Rahim Ahmed to Litton Das, no run, 4 . 4 1 Rahim Ahmed to Litton Das, 1 wide, 4 . 4 1 Rahim Ahmed to Litton Das, 1 wide, 4 . 3 1 Rahim Ahmed to SM Meherob Hasan, 1 run, 4 . 2 4 Rahim Ahmed to SM Meherob Hasan, Four, 4 . 1 1 Rahim Ahmed to Litton Das, 1 run, 4 Overs 36/3 Score L Das 10(7) SM Hasan 5(4) This Over 0 0 4 1 1 6 run(s) Sofor Ali 2 - 0 - 16 - 2 3 . 6 1 Sofor Ali to Litton Das, 1 run, 3 . 5 1 Sofor Ali to SM Meherob Hasan, 1 run, 3 . 4 4 Sofor Ali to SM Meherob Hasan, Four, 3 . 3 0 Sofor Ali to SM Meherob Hasan, no run, 3 . 2 0 Sofor Ali to SM Meherob Hasan, no run, 3 . 1 W Sofor Ali to Mehidy Hasan Miraz, no run, c AF Hossain b Sofor Ali, 3 Overs 30/2 Score L Das 9(6) MH Miraz 6(5) This Over 0 0 1 4 0 0 5 run(s) E Hossain 1 - 0 - 5 - 0 2 . 6 0 Easin Hossain to Litton Das, no run, 2 . 5 0 Easin Hossain to Litton Das, no run, 2 . 4 4 Easin Hossain to Litton Das, Four, 2 . 3 1 Easin Hossain to Mehidy Hasan Miraz, 1 run, 2 . 2 0 Easin Hossain to Mehidy Hasan Miraz, no run, 2 . 1 0 Easin Hossain to Mehidy Hasan Miraz, no run, 2 Overs 25/2 Score L Das 4(2) MH Miraz 5(2) This Over 1 4 1 0 4 10 run(s) Sofor Ali 1 - 0 - 10 - 1 1 . 6 4 Sofor Ali to Litton Das, Four, 1 . 5 0 Sofor Ali to Litton Das, no run, 1 . 4 1 Sofor Ali to Mehidy Hasan Miraz, 1 run, 1 . 3 4 Sofor Ali to Mehidy Hasan Miraz, Four, 1 . 2 W Sofor Ali to Habibur Rahman Sohan, no run, c AH Bijoy b Sofor Ali, 1 . 1 1 Sofor Ali to Habibur Rahman Sohan, 1 run, 1 Overs 15/1 Score L Das 8(3) Habibur Rahman Sohan 7(3) This Over 0 6 4 0 4 15 run(s) M Hasan 1 - 0 - 15 - 0 0 . 6 4 Mahedi Hasan to Litton Das, Four, 0 . 5 0 Mahedi Hasan to Litton Das, no run, 0 . 4 4 Mahedi Hasan to Litton Das, Four, 0 . 3 W Mahedi Hasan to Habibur Rahman Sohan, 1 run, runout (), 0 . 2 6 Mahedi Hasan to Habibur Rahman Sohan, Six, 0 . 1 0 Mahedi Hasan to Habibur Rahman Sohan, no run, Join Live Discussion Latest News",
+            "runs": "2",
+            "balls": "6",
+            "fours": "0",
+            "sixes": "1",
+            "strike_rate": "0",
+            "not_out": false
+          }
+        ],
+        "bowling": [
+          {
+            "name": "Abdur Rahim *",
+            "overs": "0.3",
+            "maidens": "0",
+            "runs": "3",
+            "wickets": "0",
+            "extras": "0",
+            "economy": "6.00"
+          },
+          {
+            "name": "Abu Hider",
+            "overs": "0",
+            "maidens": "2",
+            "runs": "6",
+            "wickets": "0",
+            "extras": "1",
+            "economy": "0"
+          }
+        ],
+        "extras": null,
+        "total": "",
+        "did_not_bat": [],
+        "fall_of_wickets": "",
+        "partnership": null
+      },
+      "live_score": "WAL 88/4* (11.3 ov)",
+      "target_text": "WAL need 78 runs in 51 balls"
     },
     {
       "number": 5,
