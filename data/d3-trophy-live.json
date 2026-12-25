@@ -2,7 +2,7 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-25T16:25:33Z",
+  "updated_at": "2026-12-25T19:47:28Z",
   "matches": [
     {
       "number": 1,
@@ -2762,14 +2762,14 @@
             "economy": "5.00"
           },
           {
-            "name": "Rahim Ahmed",
-            "profile_url": "/players/rahim-ahmed-63126",
-            "overs": "1",
+            "name": "Abdur Rahim",
+            "profile_url": "/players/abdur-rahim-126031",
+            "overs": "2",
             "maidens": "0",
-            "runs": "16",
+            "runs": "26",
             "wickets": "0",
-            "dots": "1",
-            "economy": "16.00"
+            "dots": "2",
+            "economy": "13.00"
           },
           {
             "name": "Abu Hider",
@@ -2790,16 +2790,6 @@
             "wickets": "0",
             "dots": "3",
             "economy": "8.00"
-          },
-          {
-            "name": "Abdur Rahim",
-            "profile_url": "/players/abdur-rahim-126031",
-            "overs": "1",
-            "maidens": "0",
-            "runs": "10",
-            "wickets": "0",
-            "dots": "1",
-            "economy": "10.00"
           }
         ],
         "extras": "3",
@@ -3011,23 +3001,6 @@
               "not_out": false
             },
             {
-              "name": "Abu Hasim",
-              "profile_url": "/players/abu-hasim-120513",
-              "dismissal": "not out",
-              "runs": "13",
-              "balls": "6",
-              "fours": "1",
-              "sixes": "1",
-              "strike_rate": "216.66",
-              "overs": null,
-              "maidens": null,
-              "bowling_runs": null,
-              "wickets": null,
-              "dots": null,
-              "economy": null,
-              "not_out": true
-            },
-            {
               "name": "Abdur Rahim",
               "profile_url": "/players/abdur-rahim-126031",
               "dismissal": "run out (N Ahmed)",
@@ -3043,6 +3016,23 @@
               "dots": null,
               "economy": null,
               "not_out": false
+            },
+            {
+              "name": "Abu Hasim",
+              "profile_url": "/players/abu-hasim-120513",
+              "dismissal": "not out",
+              "runs": "13",
+              "balls": "6",
+              "fours": "1",
+              "sixes": "1",
+              "strike_rate": "216.66",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
             }
           ],
           "bowling": [
@@ -3399,14 +3389,14 @@
               "economy": "5.00"
             },
             {
-              "name": "Rahim Ahmed",
-              "profile_url": "/players/rahim-ahmed-63126",
-              "overs": "1",
+              "name": "Abdur Rahim",
+              "profile_url": "/players/abdur-rahim-126031",
+              "overs": "2",
               "maidens": "0",
-              "runs": "16",
+              "runs": "26",
               "wickets": "0",
-              "dots": "1",
-              "economy": "16.00"
+              "dots": "2",
+              "economy": "13.00"
             },
             {
               "name": "Abu Hider",
@@ -3427,16 +3417,6 @@
               "wickets": "0",
               "dots": "3",
               "economy": "8.00"
-            },
-            {
-              "name": "Abdur Rahim",
-              "profile_url": "/players/abdur-rahim-126031",
-              "overs": "1",
-              "maidens": "0",
-              "runs": "10",
-              "wickets": "0",
-              "dots": "1",
-              "economy": "10.00"
             }
           ],
           "extras": "3",
@@ -3537,7 +3517,7 @@
       "number": 7,
       "status": "UPCOMING",
       "matchup": "Acme vs Walton",
-      "summary": "7th Match • Kobi Jibanananda Das Stadium , Barisal SCHEDULED Acme Walton",
+      "summary": "7th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Acme Walton",
       "url": "https://khelnow.com/live-cricket-score/acme-vs-walton-d3-t20-trophy-28th-december-2026-at-6-30-am-42342"
     },
     {
