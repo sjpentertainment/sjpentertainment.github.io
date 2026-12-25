@@ -2,7 +2,7 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-25T15:08:14Z",
+  "updated_at": "2026-12-25T15:08:55Z",
   "matches": [
     {
       "number": 1,
@@ -467,69 +467,49 @@
       "number": 4,
       "status": "LIVE",
       "matchup": "Walton vs Blue Star",
-      "summary": "4th Match • Shere Bangla National Stadium, Mirpur , Dhaka LIVE Walton *52/3 (5 ov) Blue Star 165/7 (20 ov)",
+      "summary": "4th Match • Shere Bangla National Stadium, Mirpur , Dhaka LIVE Walton *86/4 (11.1 ov) Blue Star 165/7 (20 ov)",
       "url": "https://khelnow.com/live-cricket-score/walton-vs-blue-star-d3-t20-trophy-25th-december-2026-at-12-00-pm-42339",
       "scorecard": {
         "batting": [
           {
-            "name": "Samiun Basir Ratul *",
+            "name": "Samiun Basir Ratul",
             "dismissal": "—",
-            "runs": "16",
-            "balls": "19",
-            "fours": "0",
+            "runs": "22",
+            "balls": "21",
+            "fours": "1",
             "sixes": "1",
-            "strike_rate": "84.21",
-            "not_out": false
+            "strike_rate": "104.76",
+            "not_out": true
           },
           {
             "name": "Litton Das",
-            "dismissal": "35 27 5 0 129.63 Bowlers O M R W EX ECO",
+            "dismissal": "—",
             "runs": "35",
             "balls": "27",
             "fours": "5",
             "sixes": "0",
             "strike_rate": "129.63",
             "not_out": false
-          },
-          {
-            "name": "Abdur Rahim *",
-            "dismissal": "0.3",
-            "runs": "0",
-            "balls": "3",
-            "fours": "0",
-            "sixes": "0",
-            "strike_rate": "6.00",
-            "not_out": false
-          },
-          {
-            "name": "Abu Hider",
-            "dismissal": "2 0 8 0 0 4.00 Blue Star Inning Walton Inning 11 . 3 0 Abdur Rahim to Samiun Basir Ratul, no run, 11 . 2 2 Abdur Rahim to Samiun Basir Ratul, 2 runs, 11 . 1 1 Abdur Rahim to Litton Das, 1 run, 11 Overs 85/4 Score L Das 34(26) SB Ratul 14(17) This Over 1 1 1 1 1 1 6 run(s) A Hider 2 - 0 - 8 - 0 10 . 6 1 Abu Hider to Litton Das, 1 run, 10 . 5 1 Abu Hider to Samiun Basir Ratul, 1 run, 10 . 4 1 Abu Hider to Litton Das, 1 run, 10 . 3 1 Abu Hider to Samiun Basir Ratul, 1 run, 10 . 2 1 Abu Hider to Litton Das, 1 run, 10 . 1 1 Abu Hider to Samiun Basir Ratul, 1 run, 10 Overs 79/4 Score L Das 31(23) SB Ratul 11(14) This Over 0 1 0 6 1 0 8 run(s) A Hasim 1 - 0 - 8 - 0 9 . 6 0 Abu Hasim to Litton Das, no run, 9 . 5 1 Abu Hasim to Samiun Basir Ratul, 1 run, 9 . 4 6 Abu Hasim to Samiun Basir Ratul, Six, 9 . 3 0 Abu Hasim to Samiun Basir Ratul, no run, 9 . 2 1 Abu Hasim to Litton Das, 1 run, 9 . 1 0 Abu Hasim to Litton Das, no run, 9 Overs 71/4 Score SB Ratul 4(11) L Das 30(20) This Over 0 0 1 1 0 0 2 run(s) A Hider 1 - 0 - 2 - 0 8 . 6 0 Abu Hider to Samiun Basir Ratul, no run, 8 . 5 0 Abu Hider to Samiun Basir Ratul, no run, 8 . 4 1 Abu Hider to Litton Das, 1 run, 8 . 3 1 Abu Hider to Samiun Basir Ratul, 1 run, 8 . 2 0 Abu Hider to Samiun Basir Ratul, no run, 8 . 1 0 Abu Hider to Samiun Basir Ratul, no run, 8 Overs 69/4 Score SB Ratul 3(6) L Das 29(19) This Over 0 4 1 0 0 1 6 run(s) E Hossain 3 - 0 - 17 - 1 7 . 6 1 Easin Hossain to Samiun Basir Ratul, 1 run, 7 . 5 0 Easin Hossain to Samiun Basir Ratul, no run, 7 . 4 0 Easin Hossain to Samiun Basir Ratul, no run, 7 . 3 1 Easin Hossain to Litton Das, 1 run, 7 . 2 4 Easin Hossain to Litton Das, Four, 7 . 1 0 Easin Hossain to Litton Das, no run, 7 Overs 63/4 Score L Das 24(16) SB Ratul 2(3) This Over 1 0 1 1 1 1 5 run(s) M Hasan 2 - 0 - 20 - 0 6 . 6 1 Mahedi Hasan to Litton Das, 1 run, 6 . 5 1 Mahedi Hasan to Samiun Basir Ratul, 1 run, 6 . 4 1 Mahedi Hasan to Litton Das, 1 run, 6 . 3 1 Mahedi Hasan to Samiun Basir Ratul, 1 run, 6 . 2 0 Mahedi Hasan to Samiun Basir Ratul, no run, 6 . 1 1 Mahedi Hasan to Litton Das, 1 run, 6 Overs 58/4 Score SM Hasan 14(10) L Das 21(13) This Over 0 3 1 1 1 6 run(s) E Hossain 2 - 0 - 11 - 1 5 . 6 W Easin Hossain to SM Meherob Hasan, no run, c N Hasan b E Hossain, 5 . 5 1 Easin Hossain to Litton Das, 1 run, 5 . 4 1 Easin Hossain to SM Meherob Hasan, 1 run, 5 . 3 1 Easin Hossain to Litton Das, 1 run, 5 . 2 3 Easin Hossain to SM Meherob Hasan, 3 runs, 5 . 1 0 Easin Hossain to SM Meherob Hasan, no run, 5 Overs 52/3 Score L Das 19(11) SM Hasan 10(6) This Over 1 4 1 0 1 1 4 4 16 run(s) R Ahmed 1 - 0 - 16 - 0 4 . 6 4 Rahim Ahmed to Litton Das, Four, 4 . 5 4 Rahim Ahmed to Litton Das, Four, 4 . 4 0 Rahim Ahmed to Litton Das, no run, 4 . 4 1 Rahim Ahmed to Litton Das, 1 wide, 4 . 4 1 Rahim Ahmed to Litton Das, 1 wide, 4 . 3 1 Rahim Ahmed to SM Meherob Hasan, 1 run, 4 . 2 4 Rahim Ahmed to SM Meherob Hasan, Four, 4 . 1 1 Rahim Ahmed to Litton Das, 1 run, 4 Overs 36/3 Score L Das 10(7) SM Hasan 5(4) This Over 0 0 4 1 1 6 run(s) Sofor Ali 2 - 0 - 16 - 2 3 . 6 1 Sofor Ali to Litton Das, 1 run, 3 . 5 1 Sofor Ali to SM Meherob Hasan, 1 run, 3 . 4 4 Sofor Ali to SM Meherob Hasan, Four, 3 . 3 0 Sofor Ali to SM Meherob Hasan, no run, 3 . 2 0 Sofor Ali to SM Meherob Hasan, no run, 3 . 1 W Sofor Ali to Mehidy Hasan Miraz, no run, c AF Hossain b Sofor Ali, 3 Overs 30/2 Score L Das 9(6) MH Miraz 6(5) This Over 0 0 1 4 0 0 5 run(s) E Hossain 1 - 0 - 5 - 0 2 . 6 0 Easin Hossain to Litton Das, no run, 2 . 5 0 Easin Hossain to Litton Das, no run, 2 . 4 4 Easin Hossain to Litton Das, Four, 2 . 3 1 Easin Hossain to Mehidy Hasan Miraz, 1 run, 2 . 2 0 Easin Hossain to Mehidy Hasan Miraz, no run, 2 . 1 0 Easin Hossain to Mehidy Hasan Miraz, no run, 2 Overs 25/2 Score L Das 4(2) MH Miraz 5(2) This Over 1 4 1 0 4 10 run(s) Sofor Ali 1 - 0 - 10 - 1 1 . 6 4 Sofor Ali to Litton Das, Four, 1 . 5 0 Sofor Ali to Litton Das, no run, 1 . 4 1 Sofor Ali to Mehidy Hasan Miraz, 1 run, 1 . 3 4 Sofor Ali to Mehidy Hasan Miraz, Four, 1 . 2 W Sofor Ali to Habibur Rahman Sohan, no run, c AH Bijoy b Sofor Ali, 1 . 1 1 Sofor Ali to Habibur Rahman Sohan, 1 run, 1 Overs 15/1 Score L Das 8(3) Habibur Rahman Sohan 7(3) This Over 0 6 4 0 4 15 run(s) M Hasan 1 - 0 - 15 - 0 0 . 6 4 Mahedi Hasan to Litton Das, Four, 0 . 5 0 Mahedi Hasan to Litton Das, no run, 0 . 4 4 Mahedi Hasan to Litton Das, Four, 0 . 3 W Mahedi Hasan to Habibur Rahman Sohan, 1 run, runout (), 0 . 2 6 Mahedi Hasan to Habibur Rahman Sohan, Six, 0 . 1 0 Mahedi Hasan to Habibur Rahman Sohan, no run, Join Live Discussion Latest News",
-            "runs": "2",
-            "balls": "6",
-            "fours": "0",
-            "sixes": "1",
-            "strike_rate": "0",
-            "not_out": false
           }
         ],
         "bowling": [
           {
             "name": "Abdur Rahim *",
-            "overs": "0.3",
+            "overs": "0.5",
             "maidens": "0",
-            "runs": "3",
+            "runs": "9",
             "wickets": "0",
             "extras": "0",
-            "economy": "6.00"
+            "economy": "10.80"
           },
           {
             "name": "Abu Hider",
-            "overs": "0",
-            "maidens": "2",
-            "runs": "6",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "8",
             "wickets": "0",
-            "extras": "1",
-            "economy": "0"
+            "extras": "0",
+            "economy": "4.00"
           }
         ],
         "extras": null,
@@ -538,8 +518,8 @@
         "fall_of_wickets": "",
         "partnership": null
       },
-      "live_score": "WAL 88/4* (11.3 ov)",
-      "target_text": "WAL need 78 runs in 51 balls"
+      "live_score": "WAL 94/4* (11.5 ov)",
+      "target_text": "WAL need 72 runs in 49 balls"
     },
     {
       "number": 5,
