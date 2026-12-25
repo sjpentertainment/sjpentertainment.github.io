@@ -445,9 +445,9 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
    const head=document.createElement('thead'),hr=document.createElement('tr');
    ['ব্যাটসম্যান','রান','বল','৪','৬','SR'].forEach(x=>scAdd(hr,'th','',x));head.append(hr);t.append(head);
    const body=document.createElement('tbody');
-   players.forEach((x,i)=>{
+   players.forEach((x)=>{
      const tr=document.createElement('tr'),name=scLabel(x),dismissal=scVal(x,'dismissal','dismissal_text','how_out','how_out_text','out_description','status_text')||((x?.not_out===true||x?.is_not_out===true)?'Not out':'');
-     const td=scAdd(tr,'td','score-batter-cell',''),nm=scAdd(td,'strong','score-batter-name',(i+1)+'. '+name);
+     const td=scAdd(tr,'td','score-batter-cell',''),nm=scAdd(td,'strong','score-batter-name',name);
      if(dismissal)scAdd(td,'span','score-dismissal'+(dismissal.toLowerCase().includes('not out')?' score-notout':''),dismissal);
      else if(x?.not_out===true||x?.is_not_out===true)scAdd(td,'span','score-dismissal score-notout','Not out');
      [['runs','score','individual_batter_score'],['balls','balls_faced'],['fours','4s','number_of_boundaries_4'],['sixes','6s','number_of_boundaries_6'],['strike_rate','striking_rate','sr']].forEach(keys=>scAdd(tr,'td','',scVal(x,...keys)||'—'));
