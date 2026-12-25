@@ -28,10 +28,10 @@ jobs:
           import fs from "node:fs";
           import vm from "node:vm";
           const html = fs.readFileSync("index.html", "utf8");
-          const blocks = [...html.matchAll(/<script\\b([^>]*)>([\\s\\S]*?)<\\/script>/gi)];
+          const blocks = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
           let checked = 0;
           for (const [, attrs, code] of blocks) {
-            if (/application\\/ld\\+json/i.test(attrs) || !code.trim()) continue;
+            if (/application\/ld\+json/i.test(attrs) || !code.trim()) continue;
             new vm.Script(code, { filename: "index-inline-" + (++checked) + ".js" });
           }
           if (!checked) throw new Error("No inline JavaScript blocks were validated");
