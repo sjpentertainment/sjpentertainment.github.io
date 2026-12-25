@@ -27,7 +27,7 @@ async function resolveChannelId() {
   return candidates[0];
 }
 function parseFeed(xml, category, source) {
-  const entries = [...xml.matchAll(/<entry>([\s\S]*?)</entry>/gi)].map(m => m[1]);
+  const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/gi)].map(m => m[1]);
   return entries.map(entry => {
     const id = tag(entry, "yt:videoId");
     const title = tag(entry, "title");
