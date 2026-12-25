@@ -52,6 +52,14 @@ h2{font-size:21px;margin:26px 0 12px}.card{background:#fff;border:1px solid var(
 const dataUrl='./data/d3-trophy-live.json';let matches=[],filter='ALL',busy=false;
 const $=id=>document.getElementById(id);
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function playerName(p){
+ const bad=v=>!v||/^(unknown|undefined|null|n\/?a|tbd|none|-)$/i.test(String(v).trim());
+ if(typeof p==='string')return bad(p)?'':p.trim();
+ if(!p||typeof p!=='object')return '';
+ for(const k of ['full_name','player_name','display_name','known_as','short_name','name','title']){const v=p[k];if(typeof v==='string'&&!bad(v.trim()))return v.trim();}
+ for(const k of ['player','batsman','batter','bowler','athlete','person','participant','profile']){const v=p[k];if(typeof v==='string'&&!bad(v.trim()))return v.trim();if(v&&typeof v==='object'){const n=playerName(v);if(n)return n;}}
+ return '';
+}
 function card(m){const status=m.status||'UPCOMING',badge=status==='LIVE'?'🔴 LIVE'+(m.match_state==='INNINGS BREAK'?' · INNINGS BREAK':''):status==='COMPLETED'?'ফলাফল':status==='INTERRUPTED'?'স্থগিত/বাতিল':'আসন্ন';
 const cls=status==='LIVE'?'live':'',b=status==='COMPLETED'?'done':status==='UPCOMING'?'upcoming':'';
 const matchup=m.matchup?'<div style="font-size:18px;font-weight:900;margin:12px 0 4px">'+esc(m.matchup)+'</div>':'';
@@ -64,8 +72,8 @@ $('d3ScoreTitle').textContent=m.matchup||'D3 T20 ম্যাচ';
 $('d3ScoreMeta').textContent=[m.status,m.match_state].filter(Boolean).join(' · ');
 $('d3ScoreSummary').textContent=[m.matchup,m.live_score,m.target_text,m.summary].filter(Boolean).join(' — ')||'স্কোরের তথ্য পাওয়া যায়নি';
 const s=m.scorecard||{},bat=s.batting||[],bowl=s.bowling||[];
-const batting=bat.length?'<div class="d3-score-section"><h3>ব্যাটিং</h3><div class="d3-innings-total"><span>মোট: '+esc(s.total||m.live_score||'—')+'</span><span>এক্সট্রা: '+esc(s.extras??'—')+'</span></div><div class="d3-score-table-wrap"><table class="d3-bat-table"><thead><tr><th>ব্যাটসম্যান</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead><tbody>'+bat.map((x)=>'<tr><td class="d3-batter">'+esc(x.name)+(x.not_out?'<span class="d3-notout">NOT OUT</span>':'')+'<span class="d3-dismissal">'+esc(x.dismissal||'—')+'</span></td><td><b>'+esc(x.runs)+'</b></td><td>'+esc(x.balls)+'</td><td>'+esc(x.fours)+'</td><td>'+esc(x.sixes)+'</td><td>'+esc(x.strike_rate)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ম্যাচের ব্যাটিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
-const bowling=bowl.length?'<div class="d3-score-section"><h3>বোলিং</h3><div class="d3-score-table-wrap"><table class="d3-bowl-table"><thead><tr><th>বোলার</th><th>O</th><th>M</th><th>R</th><th>W</th><th>EX</th><th>ECO</th></tr></thead><tbody>'+bowl.map(x=>'<tr><td class="d3-batter">'+esc(x.name)+'</td><td>'+esc(x.overs)+'</td><td>'+esc(x.maidens)+'</td><td>'+esc(x.runs)+'</td><td><b>'+esc(x.wickets)+'</b></td><td>'+esc(x.extras)+'</td><td>'+esc(x.economy)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>বোলিং</h3><p class="muted">এই ম্যাচের বোলিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
+const batting=bat.length?'<div class="d3-score-section"><h3>ব্যাটিং</h3><div class="d3-innings-total"><span>মোট: '+esc(s.total||m.live_score||'—')+'</span><span>এক্সট্রা: '+esc(s.extras??'—')+'</span></div><div class="d3-score-table-wrap"><table class="d3-bat-table"><thead><tr><th>ব্যাটসম্যান</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead><tbody>'+bat.map((x)=>'<tr><td class="d3-batter">'+esc(playerName(x))+(x.not_out?'<span class="d3-notout">NOT OUT</span>':'')+'<span class="d3-dismissal">'+esc(x.dismissal||'—')+'</span></td><td><b>'+esc(x.runs)+'</b></td><td>'+esc(x.balls)+'</td><td>'+esc(x.fours)+'</td><td>'+esc(x.sixes)+'</td><td>'+esc(x.strike_rate)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ম্যাচের ব্যাটিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
+const bowling=bowl.length?'<div class="d3-score-section"><h3>বোলিং</h3><div class="d3-score-table-wrap"><table class="d3-bowl-table"><thead><tr><th>বোলার</th><th>O</th><th>M</th><th>R</th><th>W</th><th>EX</th><th>ECO</th></tr></thead><tbody>'+bowl.map(x=>'<tr><td class="d3-batter">'+esc(playerName(x))+'</td><td>'+esc(x.overs)+'</td><td>'+esc(x.maidens)+'</td><td>'+esc(x.runs)+'</td><td><b>'+esc(x.wickets)+'</b></td><td>'+esc(x.extras)+'</td><td>'+esc(x.economy)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>বোলিং</h3><p class="muted">এই ম্যাচের বোলিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
 const extras='<div class="d3-score-section"><h3>এক্সট্রা</h3><p class="muted">মোট এক্সট্রা: <b>'+esc(s.extras??'—')+'</b></p></div>';
 const fow='<div class="d3-score-section"><h3>উইকেট পতন</h3><p class="muted">'+esc(s.fall_of_wickets||'তথ্য পাওয়া যায়নি')+'</p></div>';
 const dnb=s.did_not_bat?.length?'<p class="muted"><b>ব্যাট করেননি:</b> '+s.did_not_bat.map(esc).join(', ')+'</p>':'';
