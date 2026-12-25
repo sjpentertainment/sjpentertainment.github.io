@@ -507,9 +507,9 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
  const matchSlug=m=>clean(m?.slug??m?.match_slug??m?.matchSlug??m?.url_slug??m?.match?.slug??m?.event?.slug??m?.fixture?.slug??m?.url?.split('/').filter(Boolean).pop()??m?.match_url?.split('/').filter(Boolean).pop());
  const makeMatchSlug=m=>[team(m,'home'),team(m,'away')].map(x=>clean(x).toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')).filter(Boolean).join('-vs-');
  async function enrichLiveMatches(rows){
-   // Only enrich genuinely live cricket matches; do not stall the whole list
-   // while requesting details for dozens of upcoming/finished fixtures.
-   const targets=rows.filter(x=>x.sport.sport==='cricket'&&isLive(x.m)&&(!score(x.m,'home','cricket')||!score(x.m,'away','cricket'))&&(matchId(x.m)||matchSlug(x.m)||makeMatchSlug(x.m))).slice(0,8);
+   // Restore the proven SJP PLAY behavior: enrich every cricket fixture
+   // missing either side's score, not only live matches and not just 8.
+   const targets=rows.filter(x=>x.sport.sport==='cricket'&&(isLive(x.m)||!score(x.m,'home','cricket')||!score(x.m,'away','cricket'))&&(matchId(x.m)||matchSlug(x.m)||makeMatchSlug(x.m)));
    for(const item of targets){
      const id=matchId(item.m),slug=matchSlug(item.m)||makeMatchSlug(item.m),key=item.sport.sport+':'+(id||slug),saved=scoreStore[key];
      if(saved&&Date.now()-saved.at<60*1000)item.m=detailMerge(item.m,saved.data);
@@ -534,7 +534,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
          }finally{clearTimeout(timer);}
        }catch(err){console.warn('SJP Entertainment match detail unavailable; retaining last score if cached:',id||slug,err);}
      }
-   }));
+   }
  }
  const matchStatus=m=>pick(m?.status_type,m?.status?.type,m?.status?.name,m?.status?.description,m?.status?.short,m?.status?.value,typeof m?.status==='string'?m.status:'',m?.match_status,m?.state,m?.statusText,m?.status_name).toLowerCase().replace(/[._-]+/g,' ').replace(/\s+/g,' ').trim();
  const isLive=m=>/\b(live|in progress|in play|playing|1st half|2nd half|first half|second half|innings?|break|halftime|half time|q[1-4]|period [1-4])\b|\b(?:1st|2nd|3rd|4th|first|second|third|fourth)\s+inn(?:ing)?s?\b/i.test(matchStatus(m));
