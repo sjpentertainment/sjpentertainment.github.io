@@ -531,7 +531,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
        return await res.json();
      })();
      const timeout=new Promise((_,reject)=>{
-       timeoutId=setTimeout(()=>{ctl.abort();reject(new Error('SCORECARD_TIMEOUT'));},12000);
+       timeoutId=setTimeout(()=>{ctl.abort();reject(new Error('SCORECARD_TIMEOUT'));},5000);
      });
      const data=await Promise.race([request,timeout]);
      if(selected!==scSelected)return;
@@ -548,7 +548,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
    }catch(e){
      console.warn('SJP Entertainment scorecard request failed:',e);
      if(!refresh){
-       const msg=e?.message==='SCORECARD_TIMEOUT'?'১২ সেকেন্ডেও স্কোর সার্ভার উত্তর দেয়নি। সংযোগ বা ডেটা উৎসে সমস্যা হচ্ছে।':'স্কোর সার্ভারে সংযোগ করা যায়নি ('+(e?.message||'network error')+')।';
+       const msg=e?.message==='SCORECARD_TIMEOUT'?'৫ সেকেন্ডের মধ্যে স্কোর সার্ভার উত্তর দেয়নি। সংযোগ বা ডেটা উৎসে সমস্যা হচ্ছে।':'স্কোর সার্ভারে সংযোগ করা যায়নি ('+(e?.message||'network error')+')।';
        showError(msg);
      }
    }finally{
@@ -646,7 +646,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
  async function load(){
    if(loadBusy)return;
    loadBusy=true;
-   const deadline=Date.now()+15000;
+   const deadline=Date.now()+5000;
    const fetchFeed=async f=>{
      const ctl=new AbortController();let timer;
      try{
@@ -655,7 +655,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
          if(!res.ok)throw Error('HTTP '+res.status);
          return await res.json();
        })();
-       const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>{ctl.abort();reject(Error('FEED_TIMEOUT'));},9000)});
+       const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>{ctl.abort();reject(Error('FEED_TIMEOUT'));},5000)});
        const d=await Promise.race([req,timeout]);
        const payload=d?.data??d?.response??d?.result??d;
        const items=Array.isArray(d?.matches)?d.matches:Array.isArray(payload?.matches)?payload.matches:Array.isArray(payload?.events)?payload.events:Array.isArray(payload?.fixtures)?payload.fixtures:Array.isArray(payload?.results)?payload.results:Array.isArray(payload)?payload:[];
@@ -665,7 +665,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
    try{
      const results=await Promise.race([
        Promise.allSettled(feeds.map(fetchFeed)),
-       new Promise((_,reject)=>setTimeout(()=>reject(Error('ALL_FEEDS_TIMEOUT')),15000))
+       new Promise((_,reject)=>setTimeout(()=>reject(Error('ALL_FEEDS_TIMEOUT')),5000))
      ]);
      const good=results.filter(x=>x.status==='fulfilled').map(x=>x.value);
      all=good.flatMap(x=>x.items.map(m=>({m,sport:x.feed})));
