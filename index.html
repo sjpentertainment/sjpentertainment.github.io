@@ -471,36 +471,56 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
    if(!scSelected||scBusy)return;
    scBusy=true;
    const selected=scSelected;
-   let watchdog=null,finished=false;
-   const showError=(message)=>{if(finished||selected!==scSelected)return;scSummary.innerHTML='<div class="score-empty">'+message+'</div>';scInnings.innerHTML='<div class="score-empty">স্কোরকার্ড লোড করা যায়নি। মূল ম্যাচ কার্ডে ফিরে যান।</div>';};
-   try{
-     const m=selected;
-     const id=matchId(m);
-     const slug=matchSlug(m)||makeMatchSlug(m);
-     if(!id&&!slug){showError('এই ম্যাচের ID বা slug ডেটা ফিডে নেই; বিস্তারিত স্কোরকার্ড পাওয়া যাচ্ছে না।');return;}
-     if(!refresh){scSummary.innerHTML='<div class="score-empty">ম্যাচের তথ্য আনা হচ্ছে…</div>';scInnings.replaceChildren();}
-     // Independent watchdog: the loading UI must never remain indefinitely,
-     // even if the browser/network fetch fails to settle.
-     watchdog=setTimeout(()=>showError('১৫ সেকেন্ডেও স্কোর সার্ভার উত্তর দেয়নি। আবার চেষ্টা করুন।'),15000);
-     const param=id?'id='+encodeURIComponent(id):'slug='+encodeURIComponent(slug);
-     const ctl=new AbortController();
-     const req=fetch('https://sportscore.com/api/widget/match/?sport=cricket&'+param+'&src=sjp-play',{cache:'no-store',signal:ctl.signal,headers:{Accept:'application/json'}});
-     const timeout=new Promise((_,reject)=>setTimeout(()=>{ctl.abort();reject(new Error('scorecard timeout'));},14000));
-     const res=await Promise.race([req,timeout]);
-     if(!res.ok)throw new Error('HTTP '+res.status);
-     const data=await res.json();
+   let ctl=null,timeoutId=null;
+   const showError=(message)=>{
      if(selected!==scSelected)return;
-     scRender(m,data);
-     finished=true;
+     scSummary.replaceChildren();
+     const box=document.createElement('div');box.className='score-empty';box.textContent=message;scSummary.append(box);
+     scInnings.replaceChildren();
+     const detail=document.createElement('div');detail.className='score-empty';detail.textContent='এই ম্যাচের পূর্ণাঙ্গ স্কোরকার্ড এখন পাওয়া যাচ্ছে না। আবার চেষ্টা করুন।';scInnings.append(detail);
+   };
+   try{
+     const m=selected,id=matchId(m),slug=matchSlug(m)||makeMatchSlug(m);
+     if(!id&&!slug){showError('ম্যাচের ID বা slug পাওয়া যায়নি; স্কোরকার্ডের উৎস ম্যাচটি শনাক্ত করতে পারেনি।');return;}
+     if(!refresh){
+       scTitle.textContent=team(m,'home')+' বনাম '+team(m,'away');
+       scSummary.replaceChildren();const loading=document.createElement('div');loading.className='score-empty';loading.textContent='স্কোর সার্ভারে সংযোগ করা হচ্ছে…';scSummary.append(loading);
+       scInnings.replaceChildren();
+     }
+     ctl=new AbortController();
+     const lookup=id?'id='+encodeURIComponent(id):'slug='+encodeURIComponent(slug);
+     const request=(async()=>{
+       const res=await fetch('https://sportscore.com/api/widget/match/?sport=cricket&'+lookup,{cache:'no-store',signal:ctl.signal,headers:{Accept:'application/json'}});
+       if(!res.ok)throw new Error('HTTP '+res.status);
+       return await res.json();
+     })();
+     const timeout=new Promise((_,reject)=>{
+       timeoutId=setTimeout(()=>{ctl.abort();reject(new Error('SCORECARD_TIMEOUT'));},12000);
+     });
+     const data=await Promise.race([request,timeout]);
+     if(selected!==scSelected)return;
+     const root=scRoot(data);
+     const innings=scGetInnings(data);
+     const hasAnyScore=score(detailMerge(m,data),'home','cricket')||score(detailMerge(m,data),'away','cricket')||innings.length;
+     if(!hasAnyScore){
+       scRender(m,data);
+       const note=document.createElement('div');note.className='score-empty';note.textContent='ডেটা উৎস ম্যাচটি শনাক্ত করেছে, কিন্তু এখনো স্কোর/ইনিংসের তথ্য দেয়নি।';scInnings.append(note);
+     }else{
+       scRender(m,data);
+     }
+     scoreStore['cricket:'+(id||slug)]={at:Date.now(),data};saveScoreCache();
    }catch(e){
-     if(!refresh)showError(e?.name==='AbortError'||String(e?.message||'').includes('timeout')?'স্কোর সার্ভার থেকে উত্তর পেতে সময়সীমা শেষ হয়েছে। আবার চেষ্টা করুন।':'এই মুহূর্তে ম্যাচের বিস্তারিত তথ্য পাওয়া যাচ্ছে না।');
-     console.warn('SJP Entertainment cricket scorecard error',e);
+     console.warn('SJP Entertainment scorecard request failed:',e);
+     if(!refresh){
+       const msg=e?.message==='SCORECARD_TIMEOUT'?'১২ সেকেন্ডেও স্কোর সার্ভার উত্তর দেয়নি। সংযোগ বা ডেটা উৎসে সমস্যা হচ্ছে।':'স্কোর সার্ভারে সংযোগ করা যায়নি ('+(e?.message||'network error')+')।';
+       showError(msg);
+     }
    }finally{
-     finished=true;
-     if(watchdog)clearTimeout(watchdog);
+     if(timeoutId)clearTimeout(timeoutId);
      scBusy=false;
    }
- } function scClose(){scModal.classList.remove('open');scModal.setAttribute('aria-hidden','true');document.body.style.overflow='';scSelected=null;if(scTimer)clearInterval(scTimer);scTimer=null}function scOpen(m){scSelected=m;scModal.classList.add('open');scModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';scFetch();if(scTimer)clearInterval(scTimer);if(isLive(m))scTimer=setInterval(()=>scFetch(true),60000)}
+ }
+ function scClose(){scModal.classList.remove('open');scModal.setAttribute('aria-hidden','true');document.body.style.overflow='';scSelected=null;if(scTimer)clearInterval(scTimer);scTimer=null}function scOpen(m){scSelected=m;scModal.classList.add('open');scModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';scFetch();if(scTimer)clearInterval(scTimer);if(isLive(m))scTimer=setInterval(()=>scFetch(true),60000)}
  document.getElementById('scoreBackBtn').addEventListener('click',scClose);scModal.addEventListener('click',e=>{if(e.target===scModal)scClose()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&scModal.classList.contains('open'))scClose()});
 
  const matchId=m=>clean(m?.id??m?.match_id??m?.matchId??m?.match?.id??m?.event?.id??m?.fixture?.id??m?.match_info?.id??m?.event_id??m?.fixture_id);
