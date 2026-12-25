@@ -79,9 +79,17 @@ for item in matches:
         detail=get(item["url"])
         detail_tree=Tree();detail_tree.feed(detail)
         detail_text=re.sub(r"\s+"," ",detail_tree.root.text()).strip()
-        live_score=re.search(r"\bLIVE\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\\*?)\s*\\((\d{1,2}(?:\\.\d)?)\\)",detail_text,re.I)
-        if live_score:
-            item["live_score"]=live_score.group(1).upper()+" "+live_score.group(2)+" ("+live_score.group(3)+" ov)"
+        pair_score=re.search(r"\bLIVE\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s*\(\s*(\d{1,2}(?:\.\d)?)\s*\)",detail_text,re.I)
+        one_score=re.search(r"\bLIVE\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s*\(\s*(\d{1,2}(?:\.\d)?)\s*\)",detail_text,re.I)
+        target=re.search(r"([A-Z]{2,4})\s+need\s+(\d+)\s+runs\s+in\s+(\d+)\s+balls",detail_text,re.I)
+        if pair_score:
+            item["live_score"]=pair_score.group(1).upper()+" "+pair_score.group(2)+" · "+pair_score.group(3).upper()+" "+pair_score.group(4)+" ("+pair_score.group(5)+" ov)"
+        elif one_score:
+            item["live_score"]=one_score.group(1).upper()+" "+one_score.group(2)+" ("+one_score.group(3)+" ov)"
+        if "innings break" in detail_text.lower():
+            item["match_state"]="INNINGS BREAK"
+        if target:
+            item["target_text"]=target.group(1).upper()+" need "+target.group(2)+" runs in "+target.group(3)+" balls"
         title_match=re.search(r"<title[^>]*>(.*?)</title>",detail,re.I|re.S)
         if title_match:
             title=html_lib.unescape(re.sub(r"<[^>]+>"," ",title_match.group(1)))
