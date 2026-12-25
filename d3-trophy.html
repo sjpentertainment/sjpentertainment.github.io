@@ -37,6 +37,7 @@ h2{font-size:21px;margin:26px 0 12px}.card{background:#fff;border:1px solid var(
 .d3-score-page .eyebrow{color:#d6004d}.d3-score-summary{margin:16px 0;padding:20px;border-radius:18px;color:white;background:linear-gradient(120deg,#5a1232,#e60046 70%,#f12b83);font-weight:850;font-size:20px;line-height:1.7}
 .d3-score-section{margin:16px 0;padding:18px;border:1px solid #f0d3df;border-radius:18px;background:linear-gradient(180deg,#fff 0%,#fffafd 100%);box-shadow:0 8px 24px #65132c10}
 .d3-first-innings{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0;padding:15px 18px;border:1px solid #f3bfd1;border-radius:16px;background:linear-gradient(110deg,#fff0f5,#fff 72%);box-shadow:0 7px 20px #a8174510}.d3-first-innings-label{font-size:12px;font-weight:900;letter-spacing:.5px;color:#b5003c}.d3-first-innings-team{font-weight:850;color:#321b29}.d3-first-innings-score{font-size:24px;font-weight:950;color:#d6004d}.d3-first-innings-overs{font-size:13px;color:#756a78;font-weight:750}
+.d3-innings-card{margin:14px 0;border:1px solid #efc5d5;border-radius:18px;background:#fff;overflow:hidden;box-shadow:0 8px 22px #65132c10}.d3-innings-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 17px;border:0;background:linear-gradient(110deg,#fff0f5,#fff 72%);text-align:left;color:#321426;cursor:pointer}.d3-innings-toggle-label{display:flex;flex-direction:column;gap:4px}.d3-innings-toggle-label small{font-size:11px;color:#b5003c;font-weight:950;letter-spacing:.5px}.d3-innings-toggle-label b{font-size:15px;font-weight:950}.d3-innings-toggle-score{display:flex;align-items:baseline;gap:7px;margin-left:auto}.d3-innings-toggle-score strong{font-size:23px;color:#d6004d;font-weight:950}.d3-innings-toggle-score small{font-size:12px;color:#806777;font-weight:800}.d3-innings-chevron{font-size:23px;color:#d6004d;font-weight:950;transition:transform .18s}.d3-innings-toggle.expanded .d3-innings-chevron{transform:rotate(180deg)}.d3-innings-panel{padding:0 12px 12px}.d3-innings-panel[hidden]{display:none!important}.d3-innings-panel-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 8px 4px;color:#5b3044;font-weight:900}
 .d3-score-summary{position:relative;overflow:hidden;border:1px solid #ffffff30;box-shadow:0 12px 30px #8e16452b}
 .d3-score-summary:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-55px;top:-85px;background:#ffffff18;pointer-events:none}
 .d3-score-section h3{box-shadow:0 4px 12px #e6004630;letter-spacing:.2px}
@@ -80,7 +81,11 @@ const target=m.target_text?'<div class="muted" style="font-weight:800;margin:6px
 return '<article class="card '+cls+'"><div class="row"><span class="badge '+b+'">'+badge+'</span><span class="muted">'+(m.number?'ম্যাচ '+m.number:'D3 T20')+'</span></div>'+matchup+score+target+summary+'<button class="btn d3-open-score" data-match="'+esc(m.number)+'" type="button">SJP-তে সম্পূর্ণ স্কোরকার্ড দেখুন →</button></article>';}
 function rosterNames(){
  const out=[];
- for(const m of matches){const sc=m.scorecard||{};for(const p of [...(sc.batting||[]),...(sc.bowling||[])]){const n=playerName(p);if(n&&!out.includes(n))out.push(n);}}
+ for(const m of matches){
+  const all=[...(m.scorecard?.batting||[]),...(m.scorecard?.bowling||[])];
+  for(const inn of (m.innings||[]))all.push(...(inn.batting||[]),...(inn.bowling||[]));
+  for(const p of all){const n=playerName(p);if(n&&!out.includes(n))out.push(n);}
+ }
  return out;
 }
 function expandShortName(short){
@@ -98,23 +103,36 @@ function dismissalText(raw){
  m=d.match(/^st\\s+(.+?)\\s+b\\s+(.+)$/i);if(m)return 'Stumped by '+expandShortName(m[1])+' · Bowled by '+expandShortName(m[2]);
  return d;
 }
+function renderInningsPanel(s,index){
+ const bat=s.batting||[],bowl=s.bowling||[],tag=index===0?'১ম ইনিংস':index===1?'২য় ইনিংস':(index+1)+'য় ইনিংস';
+ const panelId='d3InningsPanel'+index;
+ const score=s.score||s.total||'স্কোর নেই';
+ const overs=s.overs?'('+s.overs+' ov)':'';
+ const batting=bat.length?'<div class="d3-score-section"><h3>ব্যাটিং</h3><div class="d3-innings-total"><span>মোট: '+esc(s.total||score)+'</span><span>এক্সট্রা: '+esc(s.extras??'—')+'</span></div><div class="d3-score-table-wrap"><table class="d3-bat-table"><thead><tr><th>ব্যাটসম্যান</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead><tbody>'+bat.map(x=>'<tr><td class="d3-batter">'+esc(playerName(x)||'নাম সংগ্রহ করা যায়নি')+(x.not_out?'<span class="d3-notout">NOT OUT</span>':'')+'<span class="d3-dismissal">'+esc(dismissalText(x.dismissal||'—'))+'</span></td><td><b>'+esc(x.runs)+'</b></td><td>'+esc(x.balls)+'</td><td>'+esc(x.fours)+'</td><td>'+esc(x.sixes)+'</td><td>'+esc(x.strike_rate)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ইনিংসের পূর্ণ ব্যাটিং তথ্য পাওয়া যায়নি।</p></div>';
+ const bowling=bowl.length?'<div class="d3-score-section"><h3>বোলিং</h3><div class="d3-score-table-wrap"><table class="d3-bowl-table"><thead><tr><th>বোলার</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Dots</th><th>ECO</th></tr></thead><tbody>'+bowl.map(x=>'<tr><td class="d3-batter">'+esc(playerName(x)||'নাম সংগ্রহ করা যায়নি')+'</td><td>'+esc(x.overs)+'</td><td>'+esc(x.maidens)+'</td><td>'+esc(x.runs??x.bowling_runs)+'</td><td><b>'+esc(x.wickets)+'</b></td><td>'+esc(x.dots??'—')+'</td><td>'+esc(x.economy)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>বোলিং</h3><p class="muted">এই ইনিংসের পূর্ণ বোলিং তথ্য পাওয়া যায়নি।</p></div>';
+ const extras='<div class="d3-score-section"><h3>এক্সট্রা</h3><p class="muted">'+(s.extras!==undefined&&s.extras!==null?'মোট এক্সট্রা: <b>'+esc(s.extras)+'</b>':'এই ইনিংসের এক্সট্রা তথ্য পাওয়া যায়নি.')+(s.extras_detail?' · '+esc(s.extras_detail):'')+'</p></div>';
+ const fow='<div class="d3-score-section"><h3>উইকেট পতন</h3><p class="muted">'+esc(s.fall_of_wickets||'প্রকাশিত তথ্য পাওয়া যায়নি')+'</p></div>';
+ const dnb=s.did_not_bat?.length?'<div class="d3-score-section"><h3>ব্যাট করেননি</h3><p class="muted">'+s.did_not_bat.map(esc).join(', ')+'</p></div>':'';
+ const part=s.partnership?'<div class="d3-score-section"><h3>পার্টনারশিপ</h3><p>'+esc(s.partnership.runs)+' রান ('+esc(s.partnership.balls)+' বল)</p></div>':'';
+ return '<section class="d3-innings-card"><button type="button" class="d3-innings-toggle" data-innings-toggle="'+panelId+'" aria-expanded="false"><span class="d3-innings-toggle-label"><small>'+tag+'</small><b>'+esc(s.team||'ইনিংস')+'</b></span><span class="d3-innings-toggle-score"><strong>'+esc(score)+'</strong><small>'+esc(overs)+'</small></span><span class="d3-innings-chevron">⌄</span></button><div class="d3-innings-panel" id="'+panelId+'" hidden><div class="d3-innings-panel-head"><b>'+esc(s.team||'ইনিংস')+' · '+esc(tag)+'</b><span>'+esc(score)+' '+esc(overs)+'</span></div>'+batting+extras+fow+bowling+dnb+part+'</div></section>';
+}
 function openScore(m){
-$('d3ScoreTitle').textContent=m.matchup||'D3 T20 ম্যাচ';
-$('d3ScoreMeta').textContent=[m.status,m.match_state,m.venue].filter(Boolean).join(' · ');
-$('d3ScoreSummary').innerHTML=(m.status==='LIVE'?'<span class="d3-score-livepulse">LIVE · চলমান</span><br>':'')+esc([m.matchup,m.live_score,m.target_text,m.summary].filter(Boolean).join(' — ')||'স্কোরের তথ্য পাওয়া যায়নি');
-const s=m.scorecard||{},bat=s.batting||[],bowl=(s.bowling||[]);
-const fi=m.first_innings;const firstInnings=fi?'<div class="d3-first-innings"><div><div class="d3-first-innings-label">১ম ইনিংস</div><div class="d3-first-innings-team">'+esc(fi.team)+'</div></div><div><strong class="d3-first-innings-score">'+esc(fi.score)+'</strong> <span class="d3-first-innings-overs">('+esc(fi.overs)+' ov)</span></div></div>':'';
-const batting=bat.length?'<div class="d3-score-section"><h3>ব্যাটিং</h3><div class="d3-innings-total"><span>মোট: '+esc(s.total||m.live_score||'—')+'</span><span>এক্সট্রা: '+esc(s.extras??'—')+'</span></div><div class="d3-score-table-wrap"><table class="d3-bat-table"><thead><tr><th>ব্যাটসম্যান</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead><tbody>'+bat.map((x)=>'<tr><td class="d3-batter">'+esc(playerName(x))+(x.not_out?'<span class="d3-notout">NOT OUT</span>':'')+'<span class="d3-dismissal">'+esc(dismissalText(x.dismissal||'—'))+'</span></td><td><b>'+esc(x.runs)+'</b></td><td>'+esc(x.balls)+'</td><td>'+esc(x.fours)+'</td><td>'+esc(x.sixes)+'</td><td>'+esc(x.strike_rate)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ম্যাচের ব্যাটিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
-const bowling=bowl.length?'<div class="d3-score-section"><h3>বোলিং</h3><div class="d3-score-table-wrap"><table class="d3-bowl-table"><thead><tr><th>বোলার</th><th>O</th><th>M</th><th>R</th><th>W</th><th>EX</th><th>ECO</th></tr></thead><tbody>'+bowl.map(x=>'<tr><td class="d3-batter">'+esc(playerName(x)||'নাম সংগ্রহ করা যায়নি')+'</td><td>'+esc(x.overs)+'</td><td>'+esc(x.maidens)+'</td><td>'+esc(x.runs)+'</td><td><b>'+esc(x.wickets)+'</b></td><td>'+esc(x.extras)+'</td><td>'+esc(x.economy)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>বোলিং</h3><p class="muted">এই ম্যাচের বোলিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
-const extras='<div class="d3-score-section"><h3>এক্সট্রা</h3><p class="muted">'+(s.extras!==undefined&&s.extras!==null?'মোট এক্সট্রা: <b>'+esc(s.extras)+'</b>':'এই ম্যাচের প্রকাশিত লাইভ ফিডে এক্সট্রার মোট সংখ্যা এখনো দেওয়া হয়নি।')+'</p></div>';
-const fow='<div class="d3-score-section"><h3>উইকেট পতন</h3><p class="muted">'+esc(s.fall_of_wickets||'এই ম্যাচের প্রকাশিত লাইভ ফিডে উইকেট পতনের তালিকা এখনো দেওয়া হয়নি।')+'</p></div>';
-const dnb=s.did_not_bat?.length?'<p class="muted"><b>ব্যাট করেননি:</b> '+s.did_not_bat.map(esc).join(', ')+'</p>':'';
-const part=s.partnership?'<div class="d3-score-section"><h3>পার্টনারশিপ</h3><p>'+esc(s.partnership.runs)+' রান ('+esc(s.partnership.balls)+' বল)</p></div>':'';
-$('d3ScoreDetails').innerHTML=firstInnings+batting+extras+fow+bowling+dnb+part;
-$('d3ScoreModal').classList.add('open');$('d3ScoreModal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+ $('d3ScoreTitle').textContent=m.matchup||'D3 T20 ম্যাচ';
+ $('d3ScoreMeta').textContent=[m.status,m.match_state,m.venue].filter(Boolean).join(' · ');
+ $('d3ScoreSummary').innerHTML=(m.status==='LIVE'?'<span class="d3-score-livepulse">LIVE · চলমান</span><br>':'')+esc([m.matchup,m.live_score,m.target_text,m.summary].filter(Boolean).join(' — ')||'স্কোরের তথ্য পাওয়া যায়নি');
+ let innings=Array.isArray(m.innings)?m.innings.slice():[];
+ if(!innings.length){
+  const teams=(m.matchup||'').split(' vs ').map(x=>x.trim());
+  if(m.first_innings)innings.push({team:m.first_innings.team,score:m.first_innings.score,overs:m.first_innings.overs,total:m.first_innings.score,batting:[],bowling:[],fall_of_wickets:''});
+  if(m.scorecard)innings.push({...m.scorecard,team:m.scorecard.team||teams.find(t=>t!==m.first_innings?.team)||teams[1]||'২য় দল'});
+ }
+ $('d3ScoreDetails').innerHTML=innings.length?innings.map(renderInningsPanel).join(''):'<div class="d3-score-section">এই ম্যাচের স্কোরকার্ড তথ্য এখনো পাওয়া যায়নি।</div>';
+ $('d3ScoreModal').classList.add('open');$('d3ScoreModal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
 }
 function closeScore(){$('d3ScoreModal').classList.remove('open');$('d3ScoreModal').setAttribute('aria-hidden','true');document.body.style.overflow='';}
 $('d3ScoreClose').addEventListener('click',closeScore);$('d3ScoreModal').addEventListener('click',e=>{if(e.target===$('d3ScoreModal'))closeScore();});
+$('d3ScoreDetails').addEventListener('click',e=>{const b=e.target.closest('[data-innings-toggle]');if(!b)return;const panel=$(b.dataset.inningsToggle);if(!panel)return;const opening=panel.hidden;panel.hidden=!opening;b.setAttribute('aria-expanded',opening?'true':'false');b.classList.toggle('expanded',opening);});
+
 document.addEventListener('click',e=>{const b=e.target.closest('.d3-open-score');if(b){const m=matches.find(x=>String(x.number)===b.dataset.match);if(m)openScore(m);}});
 function render(){const live=matches.filter(m=>m.status==='LIVE');$('liveList').innerHTML=live.length?live.map(card).join(''):'<div class="empty">এই মুহূর্তে কোনো ম্যাচ লাইভ নেই। পরবর্তী সূচি নিচে দেখুন।</div>';
 const shown=matches.filter(m=>filter==='ALL'||m.status===filter);$('matchList').innerHTML=shown.length?shown.map(card).join(''):'<div class="empty">এই বিভাগে এখন কোনো ম্যাচ নেই।</div>';
