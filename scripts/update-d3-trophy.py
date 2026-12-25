@@ -53,17 +53,17 @@ for node in walk(tree.root):
     if href.startswith("/"):href="https://khelnow.com"+href
     if href in seen:continue
     seen.add(href)
-    own=re.sub(r"\\s+"," ",node.text()).strip()
+    own=re.sub(r"\s+"," ",node.text()).strip()
     parent=node.parent
-    context=re.sub(r"\\s+"," ",parent.text()).strip() if parent else own
+    context=re.sub(r"\s+"," ",parent.text()).strip() if parent else own
     # Prefer the nearest useful match-card context, not an entire page section.
     summary=context if 12 <= len(context) <= 900 else own
     if len(summary)<8:continue
     status="UPCOMING"
-    if re.search(r"\\bLIVE\\b",summary,re.I):status="LIVE"
-    elif re.search(r"\\b(COMPLETED|RESULT)\\b",summary,re.I):status="COMPLETED"
-    elif re.search(r"\\b(POSTPONED|ABANDONED|CANCELLED|CANCELED)\\b",summary,re.I):status="INTERRUPTED"
-    num=re.search(r"(\\d+)(?:st|nd|rd|th)\\s+(?:T20|Match)",summary,re.I)
+    if re.search(r"\bLIVE\b",summary,re.I):status="LIVE"
+    elif re.search(r"\b(COMPLETED|RESULT)\b",summary,re.I):status="COMPLETED"
+    elif re.search(r"\b(POSTPONED|ABANDONED|CANCELLED|CANCELED)\b",summary,re.I):status="INTERRUPTED"
+    num=re.search(r"(\d+)(?:st|nd|rd|th)\s+(?:T20|Match)",summary,re.I)
     matches.append({"number":int(num.group(1)) if num else len(matches)+1,
                     "status":status,"summary":summary,"url":href})
 matches.sort(key=lambda x:x["number"])
