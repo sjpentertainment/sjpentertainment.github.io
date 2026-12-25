@@ -43,7 +43,7 @@ def get(url):
 def score_tokens(node, out):
     if not isinstance(node, Node): return
     if node.tag == "a":
-        label=re.sub(r"\\s+"," ",node.text()).strip()
+        label=re.sub(r"\s+"," ",node.text()).strip()
         if label: out.append({"a":label})
         return
     for child in node.children:
@@ -68,7 +68,7 @@ def extract_section_rows(tokens, start_label, end_label, numeric_count):
     for n,pos in enumerate(anchors):
         stop=anchors[n+1] if n+1<len(anchors) else len(section)
         part=section[pos+1:stop]
-        nums=[str(t) for t in part if isinstance(t,str) and re.fullmatch(r"\\d+(?:\\.\\d+)?",t)]
+        nums=[str(t) for t in part if isinstance(t,str) and re.fullmatch(r"\d+(?:\.\d+)?",t)]
         if len(nums)<numeric_count:continue
         vals=nums[-numeric_count:]
         dismissal=" ".join(str(t) for t in part if isinstance(t,str))
@@ -91,11 +91,11 @@ def extract_scorecard(tree, detail_text):
     total=label_range("Total","DID NOT BAT")
     dnb=label_range("DID NOT BAT","FALL OF WICKETS")
     fow=label_range("FALL OF WICKETS","Bowlers")
-    extras_num=next((t for t in ex if isinstance(t,str) and re.fullmatch(r"\\d+",t)),None)
+    extras_num=next((t for t in ex if isinstance(t,str) and re.fullmatch(r"\d+",t)),None)
     total_text=" ".join(str(t) for t in total if isinstance(t,str) or isinstance(t,dict))
     fow_text=" ".join(t["a"] if isinstance(t,dict) else str(t) for t in fow)
     dnb_names=[t["a"] for t in dnb if isinstance(t,dict)]
-    partnership=re.search(r"Partnership:\\s*(\\d+)\\s*\\((\\d+)\\)",detail_text,re.I)
+    partnership=re.search(r"Partnership:\s*(\d+)\s*\((\d+)\)",detail_text,re.I)
     # Values are kept as published; no synthetic or estimated figures are added.
     innings={"batting":[{"name":r["name"],"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":"not out" in r["dismissal"].lower()} for r in batting],
              "bowling":[{"name":r["name"],"overs":r["values"][0],"maidens":r["values"][1],"runs":r["values"][2],"wickets":r["values"][3],"extras":r["values"][4],"economy":r["values"][5]} for r in bowling],
