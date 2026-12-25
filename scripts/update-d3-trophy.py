@@ -60,8 +60,9 @@ def find_phrase(tokens, phrase, start=0):
 def extract_section_rows(tokens, start_label, end_label, numeric_count):
     start=find_phrase(tokens,start_label)
     if start<0:return []
-    end=find_phrase(tokens,end_label,start+1) if end_label else -1
-    if end<0:end=len(tokens)
+    ends=end_label if isinstance(end_label,(list,tuple)) else ([end_label] if end_label else [])
+    positions=[p for label in ends if (p:=find_phrase(tokens,label,start+1))>=0]
+    end=min(positions) if positions else len(tokens)
     section=tokens[start+len(start_label.split()):end]
     anchors=[i for i,t in enumerate(section) if isinstance(t,dict) and "a" in t]
     rows=[]
@@ -74,13 +75,13 @@ def extract_section_rows(tokens, start_label, end_label, numeric_count):
         dismissal=" ".join(str(t) for t in part if isinstance(t,str))
         tail=" ".join(vals)
         if tail and dismissal.endswith(tail):dismissal=dismissal[:-len(tail)].strip()
-        rows.append({"name":section[pos]["a"],"dismissal":dismissal or "—","values":vals})
+        rows.append({"name":section[pos]["a"],"dismissal":dismissal or "—","values":vals,"not_out":"*" in section[pos]["a"] or "not out" in dismissal.lower()})
     return rows
 
 def extract_scorecard(tree, detail_text):
     tokens=[];score_tokens(tree.root,tokens)
-    batting=extract_section_rows(tokens,"Batters","Extras",5)
-    bowling=extract_section_rows(tokens,"Bowlers","Latest News",6)
+    batting=extract_section_rows(tokens,"Batters",["Extras","Bowlers","Latest News"],5)
+    bowling=extract_section_rows(tokens,"Bowlers",["Blue Star Inning","Walton Inning","Recent","Latest News"],6)
     def label_range(a,b):
         i=find_phrase(tokens,a)
         if i<0:return []
@@ -97,7 +98,7 @@ def extract_scorecard(tree, detail_text):
     dnb_names=[t["a"] for t in dnb if isinstance(t,dict)]
     partnership=re.search(r"Partnership:\s*(\d+)\s*\((\d+)\)",detail_text,re.I)
     # Values are kept as published; no synthetic or estimated figures are added.
-    innings={"batting":[{"name":r["name"],"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":"not out" in r["dismissal"].lower()} for r in batting],
+    innings={"batting":[{"name":r["name"].rstrip(" *"),"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":r["not_out"] or "*" in r["name"] or "not out" in r["dismissal"].lower()} for r in batting],
              "bowling":[{"name":r["name"],"overs":r["values"][0],"maidens":r["values"][1],"runs":r["values"][2],"wickets":r["values"][3],"extras":r["values"][4],"economy":r["values"][5]} for r in bowling],
              "extras":extras_num,"total":total_text,"did_not_bat":dnb_names,"fall_of_wickets":fow_text,
              "partnership":({"runs":partnership.group(1),"balls":partnership.group(2)} if partnership else None)}
