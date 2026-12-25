@@ -297,6 +297,14 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   text-shadow:0 2px 0 #8b164d,0 4px 9px #28001499;
 }
 
+
+/* Admin-published video cards: native player and horizontal shelves */
+#myUploadedVideos .video-grid,.section[data-category="highlights"] .video-grid,.section[data-category="natok"] .video-grid,.section[data-category="movies"] .video-grid,.section[data-category="music"] .video-grid{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);grid-template-columns:none;gap:16px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 16px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+#myUploadedVideos .video-card,.admin-published-video{scroll-snap-align:start;min-width:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:0 6px 22px #6a173010}
+.admin-published-video video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#160d17;border-radius:12px}
+.admin-published-video .video-title{font-weight:850;font-size:15px;margin:12px 4px 3px;color:var(--text)}
+.admin-published-video .video-meta{font-size:12px;color:var(--muted);margin:0 4px 4px}
+@media(max-width:760px){#myUploadedVideos .video-grid,.section[data-category="highlights"] .video-grid,.section[data-category="natok"] .video-grid,.section[data-category="movies"] .video-grid,.section[data-category="music"] .video-grid{grid-auto-columns:82%;gap:13px}}
 </style>
 <link rel="stylesheet" href="./cricket-scorecard.css?v=1">
 <link rel="stylesheet" href="./mobile-responsive.css?v=1">
@@ -340,6 +348,10 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   <div class="actions" style="margin:0 0 14px"><a class="primary" href="./d3-trophy.html" style="text-decoration:none;display:inline-block">🇧🇩 D3 Trophy Match Centre ↗</a></div>
   <div id="sportsCategoryContent" aria-live="polite"><div class="live-strip" id="sportsMatches"><article class="match"><p style="color:var(--muted)">ম্যাচের তথ্য আনা হচ্ছে…</p></article></div></div>
   <div class="notice" style="text-align:left"><a href="https://sportscore.com/" rel="dofollow" target="_blank" style="color:var(--lime);text-decoration:none;font-weight:700">Powered by SportScore</a> · এখানে কেবল ডেটা ফিডে পাওয়া ম্যাচ দেখানো হবে। কোনো প্রতিযোগিতার কভারেজ নিশ্চিত না হলে সেটিকে সমর্থিত বলা হবে না।</div>
+</section>
+<section class="section" id="myUploadedVideos" data-category="admin-uploads">
+  <div class="section-head"><div><div class="eyebrow">YOUR VIDEOS · ADMIN PUBLISHED</div><h2>🎬 আমাদের আপলোড করা ভিডিও</h2></div><a class="see-all" href="./admin.html">ভিডিও পরিচালনা ↗</a></div>
+  <div class="video-grid" id="myUploadedVideoGrid"><p class="video-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div>
 </section>
 <section class="section" id="discover" data-category="highlights">
   <div class="section-head"><div><div class="eyebrow">OFFICIAL SPORTS VIDEOS</div><h2>সেরা হাইলাইটস</h2></div><a class="see-all" href="https://www.icc-cricket.com/videos/categories/match-highlights" target="_blank" rel="noopener">ICC-এর সব হাইলাইটস ↗</a></div>
@@ -388,6 +400,50 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
 </section>
 <section class="section" id="publishedVideos"><div class="section-head"><div><div class="eyebrow">WATCH ON SJP Entertainment</div><h2>সাম্প্রতিক প্রকাশিত ভিডিও</h2></div></div><div id="publishedList" class="content-grid"><p class="poster-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div></section>
 <p class="notice">SJP Entertainment-তে তৃতীয় পক্ষের ভিডিও সংশ্লিষ্ট প্রকাশকের অফিসিয়াল YouTube চ্যানেল থেকে এমবেড করা হয়। ভিডিওর প্রাপ্যতা, অঞ্চলভিত্তিক সীমাবদ্ধতা ও এমবেড অনুমতি মূল প্রকাশকের নিয়ন্ত্রণে; SJP Entertainment-তে ব্যবহারকারীর ভিডিও অ্যাডমিন অনুমোদনের পর প্রকাশিত হয়।</p>
+
+<script>
+(()=>{
+ const API='https://sjp-play-api.shahjalalpramanik-bpl.workers.dev';
+ const grids=[...document.querySelectorAll('.section[data-category] .video-grid')];
+ const shelf=document.getElementById('myUploadedVideoGrid');
+ const norm=v=>String(v||'').trim().toLowerCase().replace(/\\s+/g,' ');
+ const categoryTargets={
+  'highlights':['highlights','highlight','sports highlights'],
+  'natok':['বাংলা নাটক','natok','drama','bangla drama'],
+  'movies':['movies','movie','সিনেমা'],
+  'music':['music','মিউজিক'],
+  'sports':['sports','sport','খেলাধুলা'],
+  'events':['live events','events','ইভেন্ট']
+ };
+ const makeCard=item=>{
+  const card=document.createElement('article');card.className='admin-published-video video-card';
+  const frame=document.createElement('div');frame.className='video-frame';
+  const video=document.createElement('video');video.controls=true;video.playsInline=true;video.preload='metadata';video.src=API+'/media/'+encodeURIComponent(item.id);if(item.thumbnail_url)video.poster=API+item.thumbnail_url;
+  frame.append(video);
+  const title=document.createElement('div');title.className='video-title';title.textContent=item.title||'SJP Entertainment ভিডিও';
+  const meta=document.createElement('p');meta.className='video-meta';meta.textContent=(item.language||'বাংলা')+' · অ্যাডমিন প্রকাশিত';
+  card.append(frame,title,meta);return card;
+ };
+ const belongs=(item,key)=>{
+  const c=norm(item.category);return (categoryTargets[key]||[]).some(x=>norm(x)===c);
+ };
+ async function load(){
+  const response=await fetch(API+'/api/videos?ts='+Date.now(),{cache:'no-store',headers:{Accept:'application/json'}});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const data=await response.json();const items=Array.isArray(data.items)?data.items:[];
+  if(shelf){shelf.replaceChildren();const featured=items.filter(x=>['বাংলাদেশের ৪ গোল','ফারহান আলী ওয়াহিদের অসাধারণ ড্রিবলিং'].includes(x.title));
+   const ordered=[...featured,...items.filter(x=>!featured.some(f=>f.id===x.id))];
+   if(!ordered.length)shelf.textContent='অ্যাডমিন অনুমোদন করে ভিডিও প্রকাশ করলে এখানে দেখা যাবে।';else ordered.forEach(x=>shelf.append(makeCard(x)));
+  }
+  for(const section of grids){
+   const key=norm(section.closest('.section')?.dataset.category);const itemsForCategory=items.filter(x=>belongs(x,key));
+   if(itemsForCategory.length){const cards=itemsForCategory.map(makeCard);for(let i=cards.length-1;i>=0;i--)section.prepend(cards[i]);}
+  }
+  const published=document.getElementById('publishedList');if(published){published.replaceChildren();for(const item of items){const a=document.createElement('a');a.className='poster';a.href='./watch.html?id='+encodeURIComponent(item.id);a.style.textDecoration='none';a.style.color='inherit';const art=document.createElement('div');art.className='poster-art';if(item.thumbnail_url){const img=document.createElement('img');img.src=API+item.thumbnail_url;img.alt='';img.loading='lazy';img.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:14px';art.append(img);}else{const icon=document.createElement('span');icon.textContent='▶';art.append(icon);}const tag=document.createElement('b');tag.className='tag';tag.textContent=item.category||'VIDEO';art.append(tag);const title=document.createElement('div');title.className='poster-title';title.textContent=item.title;const meta=document.createElement('p');meta.className='poster-meta';meta.textContent=(item.language||'বাংলা')+' · 👁 '+(item.view_count||0);a.append(art,title,meta);published.append(a);}}
+ }
+ load().catch(error=>{console.warn('Admin-published category feed unavailable:',error);if(shelf)shelf.textContent='প্রকাশিত ভিডিও ফিড এখন পাওয়া যাচ্ছে না।';});
+})();
+</script>
 </main>
 <nav class="bottom-nav" aria-label="Main navigation">
   <button class="nav-item active" onclick="window.scrollTo({top:0,behavior:'smooth'})"><b>⌂</b>Home</button>
@@ -405,7 +461,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
 (()=>{const toggle=document.getElementById("searchToggle"),panel=document.getElementById("searchPanel"),input=document.getElementById("siteSearch");if(!toggle||!panel||!input)return;toggle.addEventListener("click",()=>{panel.hidden=!panel.hidden;toggle.setAttribute("aria-expanded",String(!panel.hidden));if(!panel.hidden)input.focus();else{input.value="";filter("");}});function filter(q){q=q.trim().toLocaleLowerCase();document.querySelectorAll(".poster").forEach(card=>{const match=!q||card.textContent.toLocaleLowerCase().includes(q);card.hidden=!match;});document.querySelectorAll(".section").forEach(section=>{if(section.querySelector(".poster"))section.hidden=!!q&&!section.querySelector(".poster:not([hidden])");});const live=document.getElementById("live");if(live&&q)live.hidden=!live.textContent.toLocaleLowerCase().includes(q);else if(live)live.hidden=false;}input.addEventListener("input",()=>filter(input.value));input.addEventListener("keydown",e=>{if(e.key==="Escape"){input.value="";filter("");panel.hidden=true;toggle.setAttribute("aria-expanded","false");toggle.focus();}});})();
 </script>
 <script>
-(()=>{const API="https://sjp-play-api.shahjalalpramanik-bpl.workers.dev";const root=document.getElementById("publishedList");if(!root)return;const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),10000);fetch("./data/published-videos.json?ts="+Date.now(),{cache:"no-store",signal:ctl.signal,headers:{Accept:"application/json"}}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{root.replaceChildren();const items=Array.isArray(data.items)?data.items:[];if(!items.length){root.textContent="এখনো কোনো অনুমোদিত ভিডিও প্রকাশিত নেই। নতুন ভিডিও প্রকাশিত হলে এখানে স্বয়ংক্রিয়ভাবে যুক্ত হবে।";return;}for(const item of items){const card=document.createElement("a");card.className="poster";card.href="./watch.html?id="+encodeURIComponent(item.id);card.style.textDecoration="none";card.style.color="inherit";const art=document.createElement("div");art.className="poster-art";if(item.thumbnail_url){const img=document.createElement("img");img.src=String(item.thumbnail_url).startsWith("http")?item.thumbnail_url:API+item.thumbnail_url;img.alt="";img.loading="lazy";img.style.cssText="width:100%;height:100%;object-fit:cover;border-radius:14px";art.append(img);}else{const icon=document.createElement("span");icon.textContent="▶";art.append(icon);}const tag=document.createElement("b");tag.className="tag";tag.textContent=item.category||"VIDEO";art.append(tag);const title=document.createElement("div");title.className="poster-title";title.textContent=item.title;const meta=document.createElement("p");meta.className="poster-meta";meta.textContent=(item.language||"বাংলা")+" · 👁 "+(item.view_count||0)+" · SJP Entertainment";card.append(art,title,meta);root.append(card);}}).catch(e=>{root.textContent=e.name==="AbortError"?"ভিডিও তালিকা লোড হতে সময় লাগছে। কিছুক্ষণ পরে আবার চেষ্টা করুন।":"প্রকাশিত ভিডিওর তালিকা সাময়িকভাবে পাওয়া যাচ্ছে না।";}).finally(()=>clearTimeout(timer));})();
+(()=>{const API="https://sjp-play-api.shahjalalpramanik-bpl.workers.dev";const root=document.getElementById("publishedList");if(!root)return;const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),10000);fetch("https://sjp-play-api.shahjalalpramanik-bpl.workers.dev/api/videos?ts="+Date.now(),{cache:"no-store",signal:ctl.signal,headers:{Accept:"application/json"}}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{root.replaceChildren();const items=Array.isArray(data.items)?data.items:[];if(!items.length){root.textContent="এখনো কোনো অনুমোদিত ভিডিও প্রকাশিত নেই। নতুন ভিডিও প্রকাশিত হলে এখানে স্বয়ংক্রিয়ভাবে যুক্ত হবে।";return;}for(const item of items){const card=document.createElement("a");card.className="poster";card.href="./watch.html?id="+encodeURIComponent(item.id);card.style.textDecoration="none";card.style.color="inherit";const art=document.createElement("div");art.className="poster-art";if(item.thumbnail_url){const img=document.createElement("img");img.src=String(item.thumbnail_url).startsWith("http")?item.thumbnail_url:API+item.thumbnail_url;img.alt="";img.loading="lazy";img.style.cssText="width:100%;height:100%;object-fit:cover;border-radius:14px";art.append(img);}else{const icon=document.createElement("span");icon.textContent="▶";art.append(icon);}const tag=document.createElement("b");tag.className="tag";tag.textContent=item.category||"VIDEO";art.append(tag);const title=document.createElement("div");title.className="poster-title";title.textContent=item.title;const meta=document.createElement("p");meta.className="poster-meta";meta.textContent=(item.language||"বাংলা")+" · 👁 "+(item.view_count||0)+" · SJP Entertainment";card.append(art,title,meta);root.append(card);}}).catch(e=>{root.textContent=e.name==="AbortError"?"ভিডিও তালিকা লোড হতে সময় লাগছে। কিছুক্ষণ পরে আবার চেষ্টা করুন।":"প্রকাশিত ভিডিওর তালিকা সাময়িকভাবে পাওয়া যাচ্ছে না।";}).finally(()=>clearTimeout(timer));})();
 </script>
 
 <div id="cricketScoreModal" aria-hidden="true"><main class="score-page"><header class="score-head"><div><div class="eyebrow">SJP Entertainment · CRICKET CENTRE</div><div class="score-title" id="scoreMatchTitle">ম্যাচের স্কোরকার্ড</div></div><button class="score-back" id="scoreBackBtn" type="button">← ফিরে যান</button></header><div id="scoreMatchMeta" class="score-meta"></div><section id="scoreMatchSummary" class="score-summary"><div class="score-empty">স্কোরকার্ড লোড হচ্ছে…</div></section><div id="scoreInnings"></div><div id="scoreTimeline"></div><div id="scoreUpdated" class="score-updated"></div></main></div>
