@@ -16,3 +16,9 @@
 #cricketScoreModal .score-table td{color:#382638;border-color:#f2e1e8}
 #cricketScoreModal .score-muted,#cricketScoreModal .score-updated{color:#806777}
 #cricketScoreModal .score-empty{border-color:#e9b9cb;color:#79586a;background:#fff8fb}
+
+#cricketScoreModal .score-batter-cell{min-width:165px!important;white-space:normal!important}
+#cricketScoreModal .score-batter-name{display:block;color:#321426;font-size:13px;font-weight:900;line-height:1.35}
+#cricketScoreModal .score-dismissal{display:block;margin-top:3px;color:#876b79;font-size:11px;font-weight:500;line-height:1.35;white-space:normal}
+#cricketScoreModal .score-notout{color:#07834a;font-weight:800}
+#cricketScoreModal .score-table td{vertical-align:middle}
