@@ -284,8 +284,8 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
 <section class="section" id="live" data-category="sports">
   <div class="section-head"><div><div class="eyebrow">HAPPENING NOW</div><h2>🔴 লাইভ ম্যাচ</h2></div><a class="see-all" href="#live">সব লাইভ ম্যাচ ↗</a></div>
   <div class="chips" id="sportsCategoryTabs" aria-label="Sports categories" style="padding:4px 0 14px">
-    <button class="chip" data-sports-category="popular">⭐ জনপ্রিয় প্রতিযোগিতা</button>
-    <button class="chip active" data-sports-category="cricket">🏏 ক্রিকেট</button>
+    <button class="chip active" data-sports-category="popular">⭐ সব খেলা</button>
+    <button class="chip" data-sports-category="cricket">🏏 ক্রিকেট</button>
     <button class="chip" data-sports-category="football">⚽ ফুটবল</button>
     <button class="chip" data-sports-category="international">🌍 আন্তর্জাতিক</button>
     <button class="chip" data-sports-category="bangladesh">🇧🇩 বাংলাদেশ</button>
@@ -557,7 +557,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
    }));
  }
  const matchStatus=m=>pick(m?.status_type,m?.status?.type,m?.status?.name,m?.status?.description,m?.status?.short,m?.status?.value,typeof m?.status==='string'?m.status:'',m?.match_status,m?.state,m?.statusText,m?.status_name).toLowerCase().replace(/[._-]+/g,' ').replace(/\s+/g,' ').trim();
- const isLive=m=>/\b(live|in progress|in play|playing|1st half|2nd half|first half|second half|innings?|break|halftime|half time|q[1-4]|period [1-4])\b|\b(?:1st|2nd|3rd|4th|first|second|third|fourth)\s+inn(?:ing)?s?\b/i.test(matchStatus(m));
+ const isLive=m=>/\b(live|in progress|in play|playing|1h|2h|ht|et|pen|1st half|2nd half|first half|second half|innings?|break|halftime|half time|q[1-4]|period [1-4]|1st period|2nd period|3rd period)\b|\b(?:1st|2nd|3rd|4th|first|second|third|fourth)\s+inn(?:ing)?s?\b/i.test(matchStatus(m));
  const isFinished=m=>/\b(finished|complete|completed|ended|full time|ft|final|result)\b/i.test(matchStatus(m));
  const popular=/(ipl|indian premier league|big bash|bbl|psl|pakistan super league|bpl|bangladesh premier league|lanka premier|lpl|sa20|cpl|caribbean premier|ilt20|the hundred|wpl|wbb|champions league|europa league|conference league|premier league|la liga|serie a|bundesliga|ligue 1|mls|copa|world cup|asia cup)/i;
  const bd=/(bangladesh|bpl|federation cup|independence cup|championship league)/i;
@@ -608,7 +608,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
      const good=results.filter(x=>x.status==='fulfilled').map(x=>x.value);
      all=good.flatMap(x=>x.items.map(m=>({m,sport:x.feed})));
      all.sort((a,b)=>Number(isLive(b.m))-Number(isLive(a.m)));
-     const selected=tabs.querySelector('.chip.active')?.dataset.sportsCategory||'cricket';
+     const selected=tabs.querySelector('.chip.active')?.dataset.sportsCategory||'popular';
      if(good.length){
        render(selected);
        if(!all.length){
@@ -627,7 +627,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
      console.warn('SJP Entertainment sports feed timeout/error:',e);
    }finally{loadBusy=false;loadStarted=true;}
  }
- load();setInterval(load,60000);
+ load();setInterval(load,30000);
 })();
 </script>
 </body></html>
