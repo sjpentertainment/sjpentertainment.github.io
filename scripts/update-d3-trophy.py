@@ -56,8 +56,8 @@ for node in walk(tree.root):
     own=re.sub(r"\s+"," ",node.text()).strip()
     parent=node.parent
     context=re.sub(r"\s+"," ",parent.text()).strip() if parent else own
-    # Prefer the nearest useful match-card context, not an entire page section.
-    summary=context if 12 <= len(context) <= 900 else own
+    # The anchor itself is the match card; parent containers may include adjacent fixtures and CSS.
+    summary=own if len(own)>=12 else context
     if len(summary)<8:continue
     status="UPCOMING"
     if re.search(r"\bLIVE\b",summary,re.I):status="LIVE"
