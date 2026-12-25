@@ -1,0 +1,35 @@
+name: Refresh D3 Trophy live results
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/update-d3-trophy.py"
+      - ".github/workflows/update-d3-trophy.yml"
+permissions:
+  contents: write
+concurrency:
+  group: d3-trophy-refresh
+  cancel-in-progress: true
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Fetch latest public match list
+        run: python scripts/update-d3-trophy.py
+      - name: Publish updated match data
+        run: |
+          if git diff --quiet -- data/d3-trophy-live.json; then
+            echo "No match changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/d3-trophy-live.json
+            git commit -m "Refresh D3 Trophy live results"
+            git push
+          fi
