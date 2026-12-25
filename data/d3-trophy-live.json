@@ -2,7 +2,7 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-25T15:08:55Z",
+  "updated_at": "2026-12-25T15:09:47Z",
   "matches": [
     {
       "number": 1,
@@ -10,6 +10,7 @@
       "matchup": "Acme vs Seven Rings",
       "summary": "Acme 154/8 (20 ov) vs Seven Rings 155/4 (19 ov) Result - Seven Rings won by 6 wickets - ACM vs SER 2026",
       "url": "https://khelnow.com/live-cricket-score/acme-vs-seven-rings-d3-t20-trophy-23rd-december-2026-at-12-30-pm-42336",
+      "venue": "Kobi Jibanananda Das Stadium , Barisal",
       "scorecard": {
         "batting": [
           {
@@ -148,6 +149,7 @@
       "matchup": "Walton vs Fortune",
       "summary": "Walton 140/9 (20 ov) vs Fortune 141/5 (19 ov) Result - Fortune won by 5 wickets - WAL vs FRT 2026",
       "url": "https://khelnow.com/live-cricket-score/walton-vs-fortune-d3-t20-trophy-24th-december-2026-at-6-30-am-42337",
+      "venue": "Shere Bangla National Stadium, Mirpur , Dhaka",
       "scorecard": {
         "batting": [
           {
@@ -304,6 +306,7 @@
       "matchup": "Acme vs Citizens Bank",
       "summary": "Acme 124/8 (20 ov) vs Citizens Bank 145/8 (20 ov) Result - Citizens Bank won by 21 runs - ACM vs CIB 2026",
       "url": "https://khelnow.com/live-cricket-score/acme-vs-citizens-bank-d3-t20-trophy-24th-december-2026-at-12-00-pm-42338",
+      "venue": "Shere Bangla National Stadium, Mirpur , Dhaka",
       "scorecard": {
         "batting": [
           {
@@ -469,16 +472,17 @@
       "matchup": "Walton vs Blue Star",
       "summary": "4th Match • Shere Bangla National Stadium, Mirpur , Dhaka LIVE Walton *86/4 (11.1 ov) Blue Star 165/7 (20 ov)",
       "url": "https://khelnow.com/live-cricket-score/walton-vs-blue-star-d3-t20-trophy-25th-december-2026-at-12-00-pm-42339",
+      "venue": "Shere Bangla National Stadium, Mirpur , Dhaka",
       "scorecard": {
         "batting": [
           {
             "name": "Samiun Basir Ratul",
             "dismissal": "—",
-            "runs": "22",
-            "balls": "21",
+            "runs": "23",
+            "balls": "22",
             "fours": "1",
             "sixes": "1",
-            "strike_rate": "104.76",
+            "strike_rate": "104.55",
             "not_out": true
           },
           {
@@ -495,12 +499,12 @@
         "bowling": [
           {
             "name": "Abdur Rahim *",
-            "overs": "0.5",
+            "overs": "1",
             "maidens": "0",
-            "runs": "9",
+            "runs": "10",
             "wickets": "0",
             "extras": "0",
-            "economy": "10.80"
+            "economy": "10.00"
           },
           {
             "name": "Abu Hider",
@@ -518,8 +522,8 @@
         "fall_of_wickets": "",
         "partnership": null
       },
-      "live_score": "WAL 94/4* (11.5 ov)",
-      "target_text": "WAL need 72 runs in 49 balls"
+      "live_score": "WAL 95/4* (12 ov)",
+      "target_text": "WAL need 71 runs in 48 balls"
     },
     {
       "number": 5,
