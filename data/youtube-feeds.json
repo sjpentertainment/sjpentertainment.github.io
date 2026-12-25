@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T18:30:55.578Z",
+  "updated_at": "2026-12-25T18:31:47.347Z",
   "source": "Public YouTube RSS feeds",
   "categories": {
     "highlights": {
-      "updated_at": "2026-12-25T18:30:54.613Z",
+      "updated_at": "2026-12-25T18:31:46.014Z",
       "sources": [
         "UCt2JXOLNxqry7B_4rRZME3Q",
         "UCpcTrCXblq78GZrTUTLWeBw",
@@ -285,7 +285,7 @@
       ]
     },
     "natok": {
-      "updated_at": "2026-12-25T18:30:54.723Z",
+      "updated_at": "2026-12-25T18:31:46.193Z",
       "sources": [
         "UC9FHe3sU-2xmFyEOOHWGbxA",
         "UCEm3_CDVtH0uMtT5lrM5nTQ",
@@ -565,7 +565,7 @@
       ]
     },
     "movies": {
-      "updated_at": "2026-12-25T18:30:54.988Z",
+      "updated_at": "2026-12-25T18:31:46.361Z",
       "sources": [
         "UCBOmfqgTZi7yDp4-3Lr_3lA",
         "UCGBzBkV-MinlBvHBzZawfLQ"
@@ -842,12 +842,578 @@
           "video_url": "https://www.youtube.com/watch?v=_ciXBPpOnUM"
         }
       ]
+    },
+    "music": {
+      "updated_at": "2026-12-25T18:31:46.577Z",
+      "sources": [
+        "UCID-e04-H5Luw7tKq25QS-w",
+        "UC-OoFRlDgrTF44uqlwA3Bow",
+        "UCA4xQWxn2v9FaYgHDmt4giw"
+      ],
+      "items": [
+        {
+          "id": "eWft-jn7EEM",
+          "title": "শরীরের গন্ধে অজ্ঞান । Shiter Gosol 2 | Eagle Team | Sajal, Mawa । Bangla Natok 2026",
+          "published_at": "2026-12-25T10:00:02+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/eWft-jn7EEM/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=eWft-jn7EEM"
+        },
+        {
+          "id": "iiAnW90rddw",
+          "title": "এতিমের কপালে সুখের অভাব | Ondho Bissash | Eagle Team | Even, Kotha | Bangla Natok 2026",
+          "published_at": "2026-12-25T08:00:12+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/iiAnW90rddw/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=iiAnW90rddw"
+        },
+        {
+          "id": "boiU7MK1B1g",
+          "title": "Amar Bhenge Gelo Ghor | আমার ভেঙে গেল ঘর | Imon Khan | Music Video 2026 | Bangla New Song 2026",
+          "published_at": "2026-12-24T13:00:25+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/boiU7MK1B1g/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=boiU7MK1B1g"
+        },
+        {
+          "id": "anoUvHLODac",
+          "title": "লটারি দিয়ে মেয়েদের সততার পরিক্ষা | Biyete Gondogol | Eagle Team | New Bangla Natok 2026",
+          "published_at": "2026-12-24T10:00:07+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/anoUvHLODac/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=anoUvHLODac"
+        },
+        {
+          "id": "LGvorhh7ya0",
+          "title": "পরিবারের মাঝেই শত্রুর বসবাস  | Apon Ghorer Shotru | Eagle Team | Kiron, Rowshni | Natok 2026",
+          "published_at": "2026-12-24T08:00:17+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/LGvorhh7ya0/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=LGvorhh7ya0"
+        },
+        {
+          "id": "4WB0e6y7c8Y",
+          "title": "উপহারে অখুশি নতুন ওসি | Shot Daroga | Eagle Team | Ayon, Zara | Bangla Natok 2026",
+          "published_at": "2026-12-23T10:00:21+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/4WB0e6y7c8Y/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=4WB0e6y7c8Y"
+        },
+        {
+          "id": "LpZTZcExWrA",
+          "title": "বউয়ের লোভে স্বামী অসৎ | Ghush Banijjo 2 | Eagle Team | Shahin, Afrin | Natok 2026",
+          "published_at": "2026-12-23T08:00:09+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/LpZTZcExWrA/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=LpZTZcExWrA"
+        },
+        {
+          "id": "7PCEFU39OOE",
+          "title": "Porodeshi Re | পরদেশী রে | Amit Kar | New Bangla Song 2026",
+          "published_at": "2026-12-22T13:00:33+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/7PCEFU39OOE/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=7PCEFU39OOE"
+        },
+        {
+          "id": "sMwTIYmmCCw",
+          "title": "ছেঁড়া প্যান্ট সেলাই করে পড়া | Kipta Jamai 2 | Bangla Natok | Iftekhar Ifti | Zara Noor | Natok 2026",
+          "published_at": "2026-12-22T10:00:07+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/sMwTIYmmCCw/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=sMwTIYmmCCw"
+        },
+        {
+          "id": "-J6vhbqJV9c",
+          "title": "বক্সার বউ | Boxer Bou | Farhan Even, Jannat Rowshni | Bangla Natok 2026",
+          "published_at": "2026-12-22T08:00:10+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/-J6vhbqJV9c/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=-J6vhbqJV9c"
+        },
+        {
+          "id": "_NLhEspCZio",
+          "title": "বিয়ে খেতে এসে বিয়ে করা | Jor Kore Biye | জোর করে বিয়ে | Sabuj Ahmed | Ontora | New Natok 2026",
+          "published_at": "2026-12-21T10:00:11+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/_NLhEspCZio/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=_NLhEspCZio"
+        },
+        {
+          "id": "p01fWM9mW_k",
+          "title": "ভাড়া করা বয়ফ্রেন্ডের প্রতি দুর্বলতা | Chuktir Bhalobasha | Eagle Team | Ayon, Afrin | Natok 2026",
+          "published_at": "2026-12-21T08:00:10+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/p01fWM9mW_k/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=p01fWM9mW_k"
+        },
+        {
+          "id": "KWyqZtwJr1E",
+          "title": "Ami Tomar Ke | আমি তোমার কে | Bappa Mazumder | Bangla New Song 2026",
+          "published_at": "2026-12-20T13:00:30+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/KWyqZtwJr1E/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=KWyqZtwJr1E"
+        },
+        {
+          "id": "upU0pvhp1Ps",
+          "title": "বক্সার গার্লের সাথে টক্কর | Boxer Bou | Farhan Even, Jannat Rowshni | Bangla Natok 2026",
+          "published_at": "2026-12-20T10:00:07+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/upU0pvhp1Ps/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=upU0pvhp1Ps"
+        },
+        {
+          "id": "UEPs9xKs89s",
+          "title": "খাদক জামাই | Jamai Appayon | Sujon, Sajal, Shawon, Ontora, Subha | Natok 2026",
+          "published_at": "2026-12-20T08:00:11+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/UEPs9xKs89s/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=UEPs9xKs89s"
+        },
+        {
+          "id": "IdH3z4U5U40",
+          "title": "পালক মেয়েকে বিয়ে | Baburchi Jokhon Kotipoti | Eagle Team | New Bangla Natok 2026",
+          "published_at": "2026-12-19T10:00:11+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/IdH3z4U5U40/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=IdH3z4U5U40"
+        },
+        {
+          "id": "Os5WwbgMbFI",
+          "title": "চুক্তির প্রেম যখন বাস্তবে রুপ নেয় | Chuktir Bhalobasha | Eagle Team | Ayon, Afrin | B Natok 2026",
+          "published_at": "2026-12-19T08:00:07+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/Os5WwbgMbFI/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=Os5WwbgMbFI"
+        },
+        {
+          "id": "KNCnNbPcYOg",
+          "title": "শীতকাতুরে স্বামীকে রেখে বাপের ঘরে । Shiter Gosol 2 | Eagle Team | Sajal, Mawa । Bangla Natok 2026",
+          "published_at": "2026-12-18T10:00:05+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/KNCnNbPcYOg/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=KNCnNbPcYOg"
+        },
+        {
+          "id": "w-ze0b_IAko",
+          "title": "Sunday - Zarif Kabir | Moin G | Din Islam Sharuk | Official Music Video",
+          "published_at": "2026-12-17T13:00:07+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/w-ze0b_IAko/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=w-ze0b_IAko"
+        },
+        {
+          "id": "Z8H7KtFU8pA",
+          "title": "Bangladesh | বাংলাদেশ | Tahsan | Nei | New Bangla Song 2026",
+          "published_at": "2026-12-15T13:00:05+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/Z8H7KtFU8pA/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=Z8H7KtFU8pA"
+        },
+        {
+          "id": "VZQ5tMaIHhE",
+          "title": "Lal Sobuj | লাল সবুজ | Towfiquee | Faisal Roddy | Mufi | New Bangla Song 2026",
+          "published_at": "2026-12-14T13:00:03+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/VZQ5tMaIHhE/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=VZQ5tMaIHhE"
+        },
+        {
+          "id": "gGU7fBauL1c",
+          "title": "Bangla Amar | বাংলা আমার | Hawk | Jimi Shah | Bangla New Song 2026",
+          "published_at": "2026-12-13T13:00:38+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/gGU7fBauL1c/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=gGU7fBauL1c"
+        },
+        {
+          "id": "vWv-P8p9SY0",
+          "title": "Bangladesh Amar Bangladesh | বাংলাদেশ আমার বাংলাদেশ | Salma | Bangla New Song 2026",
+          "published_at": "2026-12-12T13:00:28+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/vWv-P8p9SY0/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=vWv-P8p9SY0"
+        },
+        {
+          "id": "RoQd6hQ7Q3Y",
+          "title": "Mayer Kole Matha Rekhe | মায়ের কোলে মাথা রেখে | Sagor Baul | Bangla Song 2026 | Music Video 2026",
+          "published_at": "2026-12-10T13:00:38+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/RoQd6hQ7Q3Y/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=RoQd6hQ7Q3Y"
+        },
+        {
+          "id": "FRghW-06qmc",
+          "title": "Bhul Kothay Bhul Sure | ভুল কথায় ভুল সুরে | Aly Sumon | Sharmin Ahmed Minni | Bangla New Song 2026",
+          "published_at": "2026-12-08T13:00:04+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/FRghW-06qmc/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=FRghW-06qmc"
+        },
+        {
+          "id": "CLEnNDzr500",
+          "title": "Swadesh | স্বদেশ | Chandana Biswas | Bangla New Song 2026",
+          "published_at": "2026-12-06T13:00:01+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/CLEnNDzr500/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=CLEnNDzr500"
+        },
+        {
+          "id": "AdgPis1rKFg",
+          "title": "Urche Mon Urche | উড়ছে মন উড়ছে | Paygam Rabbani | Music Video 2026 | Bangla New Song 2026",
+          "published_at": "2026-12-03T13:00:18+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/AdgPis1rKFg/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=AdgPis1rKFg"
+        },
+        {
+          "id": "kW1VLMU-Qfc",
+          "title": "Shathi Hara | সাথী হারা | Chandan Babu | New Bangla Song 2026 | Music Video 2026",
+          "published_at": "2026-12-01T13:00:16+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/kW1VLMU-Qfc/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=kW1VLMU-Qfc"
+        },
+        {
+          "id": "twWCOJxWS9k",
+          "title": "Moner Bedona | মনের বেদনা | Dina Mondol | Sheikh Saifullah Rumi | Bangla New Song 2026",
+          "published_at": "2026-11-29T13:00:20+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/twWCOJxWS9k/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=twWCOJxWS9k"
+        },
+        {
+          "id": "F6pgSmvjM7Q",
+          "title": "Apon Apon Vabi Jare | আপন আপন ভাবি যারে | Baul Sukumar | Bangla New Song 2026",
+          "published_at": "2026-11-26T13:00:12+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/F6pgSmvjM7Q/hqdefault.jpg",
+          "category": "music",
+          "source": "Official Bangla music labels",
+          "video_url": "https://www.youtube.com/watch?v=F6pgSmvjM7Q"
+        }
+      ]
+    },
+    "entertainment": {
+      "updated_at": "2026-12-25T18:31:46.688Z",
+      "sources": [
+        "UCIjLRyywnG8olYXAEVYGYgQ"
+      ],
+      "items": [
+        {
+          "id": "z224odOgiyU",
+          "title": "Coffee Date | Full Drama | Jovan | Amina Islam | Probir Roy | New Bangla Drama 2026",
+          "published_at": "2026-12-25T08:49:49+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/z224odOgiyU/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=z224odOgiyU"
+        },
+        {
+          "id": "lpB3nMC2iZg",
+          "title": "Bhalo Acho To | ভালো আছো তো | Full Natok | Apurba | Niha | Jakaria Showkhin | New Bangla Natok 2026",
+          "published_at": "2026-10-23T12:31:13+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/lpB3nMC2iZg/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=lpB3nMC2iZg"
+        },
+        {
+          "id": "yBMZKW7Twzs",
+          "title": "Niyoti | নিয়তি | Full Natok | Yash Rohan | Naznin Niha | Mifta Anaan | New Bangla Natok 2026",
+          "published_at": "2026-09-29T13:15:18+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/yBMZKW7Twzs/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=yBMZKW7Twzs"
+        },
+        {
+          "id": "tWatFr--zGY",
+          "title": "Aponpor | আপনপর | Full Natok | Tawsif Mahbub | Sadnima | Rubel Hasan | New Bangla Natok 2026",
+          "published_at": "2026-09-15T13:01:11+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/tWatFr--zGY/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=tWatFr--zGY"
+        },
+        {
+          "id": "jqjewupRS8w",
+          "title": "Moner Moto Mon | মনের মতো মন | Full Natok | Yash Rohan | Niha | Imraul Rafat | New Bangla Natok 2026",
+          "published_at": "2026-08-20T13:15:27+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/jqjewupRS8w/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=jqjewupRS8w"
+        },
+        {
+          "id": "R9vkyYD6eM0",
+          "title": "Protishod | প্রতিশোধ | Full Natok | Jovan | Tanjin Tisha | Mahmud Mahin | New Bangla Natok 2026",
+          "published_at": "2026-08-10T13:22:51+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/R9vkyYD6eM0/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=R9vkyYD6eM0"
+        },
+        {
+          "id": "vOGW4udb88c",
+          "title": "Omor Prem | অমর প্রেম | Full Natok | Partho Sheikh | Totini | Sujon | Eid Natok | Bangla Natok 2026",
+          "published_at": "2026-07-26T13:16:23+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/vOGW4udb88c/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=vOGW4udb88c"
+        },
+        {
+          "id": "fh7g8YpryrE",
+          "title": "Jotne Theko | যত্নে থেকো | Full Natok | Yash Rohan | Keya Payel | Mohon Ahmed | Bangla Natok 2026",
+          "published_at": "2026-07-21T13:16:09+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/fh7g8YpryrE/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=fh7g8YpryrE"
+        },
+        {
+          "id": "JWKDaG-fEy4",
+          "title": "Bhalobashar Golpo | ভালোবাসার গল্প | Full Natok | Yash Rohan | Totini | Rinku | Bangla Natok 2026",
+          "published_at": "2026-07-10T08:18:29+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/JWKDaG-fEy4/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=JWKDaG-fEy4"
+        },
+        {
+          "id": "_247z07By94",
+          "title": "Tomar Amar Prem | তোমার আমার প্রেম | Full Natok | Jovan | Totini | Emrose Shaon | Bangla Natok 2026",
+          "published_at": "2026-06-24T13:14:56+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/_247z07By94/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=_247z07By94"
+        },
+        {
+          "id": "U0ZEdP0FKKM",
+          "title": "Pallu Billur Biye | পাল্লু বিল্লুর বিয়ে | Full Natok | Jovan | Keya Payel | Bangla Natok 2026",
+          "published_at": "2026-06-08T13:05:41+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/U0ZEdP0FKKM/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=U0ZEdP0FKKM"
+        },
+        {
+          "id": "WhcY5VzQ09U",
+          "title": "দরদিয়া | Dorodia | Full Natok | Tawsif Mahbub | Naznin Niha | Sujon | Bangla Natok 2026",
+          "published_at": "2026-06-05T08:17:17+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/WhcY5VzQ09U/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=WhcY5VzQ09U"
+        },
+        {
+          "id": "g2h0nQxBriM",
+          "title": "DOOB | ডুব | Full Natok | Musfiq R Farhan | Keya Payel | Toufiqul Islam | New Bangla Natok 2026",
+          "published_at": "2026-06-02T13:02:46+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/g2h0nQxBriM/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=g2h0nQxBriM"
+        },
+        {
+          "id": "ZnxHGvIt5uk",
+          "title": "Warish | ওয়ারিশ | Full Natok | Tawsif Mahbub, Yash Rohan, Safa Kabir, Priyontee | Bangla Natok 2026",
+          "published_at": "2026-05-31T06:00:23+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/ZnxHGvIt5uk/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=ZnxHGvIt5uk"
+        },
+        {
+          "id": "cIrhavCjtTI",
+          "title": "মায়াপাখি | MAYAPAKHI | Full Natok | Apurba | Niha | Jakaria Showkhin | Eid Natok |Bangla Natok 2026",
+          "published_at": "2026-05-29T08:21:31+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/cIrhavCjtTI/hqdefault.jpg",
+          "category": "entertainment",
+          "source": "CMV official entertainment channel",
+          "video_url": "https://www.youtube.com/watch?v=cIrhavCjtTI"
+        }
+      ]
+    },
+    "events": {
+      "updated_at": "2026-12-25T18:31:46.905Z",
+      "sources": [
+        "UCCqIQrVd8vknHzLoYzg8OcQ"
+      ],
+      "items": [
+        {
+          "id": "f80w0Gq2u58",
+          "title": "Extended Highlights | WALTON V BLUE STAR | 4th Match | D3 Trophy 2026-27 | T Sports",
+          "published_at": "2026-12-25T17:25:07+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/f80w0Gq2u58/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=f80w0Gq2u58"
+        },
+        {
+          "id": "bddMYAQ8How",
+          "title": "Extended Highlights | Dhaka Wanderers Club VS Bangladesh Police FC | BFL 2026-27 | T Sports",
+          "published_at": "2026-12-25T16:47:14+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/bddMYAQ8How/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=bddMYAQ8How"
+        },
+        {
+          "id": "eX2AKP4fmLU",
+          "title": "Extended Highlights | PWD Sports Club VS Bashundhara Kings | BFL 2026-27 | T Sports",
+          "published_at": "2026-12-25T13:45:17+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/eX2AKP4fmLU/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=eX2AKP4fmLU"
+        },
+        {
+          "id": "b8uNBjAGXDc",
+          "title": "Extended Highlights | CITIZENS BANK VS ACME | 3rd Match | D3 Trophy 2026-27 | T Sports",
+          "published_at": "2026-12-24T16:34:50+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/b8uNBjAGXDc/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=b8uNBjAGXDc"
+        },
+        {
+          "id": "JI96XG8RDnE",
+          "title": "Extended Highlights | WALTON VS FORTUNE | 2nd Match | D3 Trophy 2026-27 | Cricket | T Sports",
+          "published_at": "2026-12-24T14:27:48+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/JI96XG8RDnE/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=JI96XG8RDnE"
+        },
+        {
+          "id": "uDFfCLT9y7I",
+          "title": "Extended Highlights | ACME vs Seven Rings Cement | 1st Match | D3 Trophy 2026-27 | T Sports",
+          "published_at": "2026-12-23T18:31:18+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/uDFfCLT9y7I/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=uDFfCLT9y7I"
+        },
+        {
+          "id": "4aRKVf-8Ihc",
+          "title": "Extended Highlights | Fakirerpool YMC vs Chattogram City FC | Match 26 | BFL 2026-27 | T Sports",
+          "published_at": "2026-12-22T15:01:56+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/4aRKVf-8Ihc/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=4aRKVf-8Ihc"
+        },
+        {
+          "id": "FybRbC3tlJM",
+          "title": "Extended Highlights | Abu Dhabi Knight Riders vs Gulf Giants | Final | ILT20 | T Sports",
+          "published_at": "2026-12-20T20:09:16+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/FybRbC3tlJM/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=FybRbC3tlJM"
+        },
+        {
+          "id": "sVuy6DTLorw",
+          "title": "EXTENDED Highlights | Arambagh Krira Shangha vs Fakirerpool YMC | Bangladesh Football League 2026-27",
+          "published_at": "2026-12-20T15:49:53+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/sVuy6DTLorw/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=sVuy6DTLorw"
+        },
+        {
+          "id": "aGN1HODGVU0",
+          "title": "Extended Highlights | City Club vs Dhaka Wanderers Club | Bangladesh Football League 2026-27",
+          "published_at": "2026-12-19T15:26:15+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/aGN1HODGVU0/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=aGN1HODGVU0"
+        },
+        {
+          "id": "kkW_MvRCSDA",
+          "title": "Extended Highlights | Abahani Ltd. Dhaka vs Mohammedan SC Ltd. | Bangladesh Football League 2026-27",
+          "published_at": "2026-12-19T14:03:47+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/kkW_MvRCSDA/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=kkW_MvRCSDA"
+        },
+        {
+          "id": "8yXGvUDDbTU",
+          "title": "Extended Highlights | Dubai Capitals vs Gulf Giants | Qualifier 2 | ILT20 | T Sports",
+          "published_at": "2026-12-18T18:53:18+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/8yXGvUDDbTU/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=8yXGvUDDbTU"
+        },
+        {
+          "id": "Xb7zJNovPrQ",
+          "title": "Extended Highlights | Fortis FC Ltd. vs PWD Sports Club | Bangladesh Football League 2026-27",
+          "published_at": "2026-12-18T18:36:54+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/Xb7zJNovPrQ/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=Xb7zJNovPrQ"
+        },
+        {
+          "id": "SbDLA5ADN2w",
+          "title": "Extended Highlights | Brothers Union Ltd. vs Bashundhara Kings | Bangladesh Football League 2026-27.",
+          "published_at": "2026-12-18T13:51:26+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/SbDLA5ADN2w/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=SbDLA5ADN2w"
+        },
+        {
+          "id": "KCL0U-3_hQE",
+          "title": "Extended Highlights | Dubai Capitals vs MI Emirates | Eliminator | ILT20 | T Sports",
+          "published_at": "2026-12-17T19:05:30+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/KCL0U-3_hQE/hqdefault.jpg",
+          "category": "events",
+          "source": "T Sports official event and live video channel",
+          "video_url": "https://www.youtube.com/watch?v=KCL0U-3_hQE"
+        }
+      ]
     }
   },
   "own_channel": {
     "channel_id": "UC8uXgBrDjG1o_wVBbl4jB-Q",
     "channel_url": "https://www.youtube.com/@obirambanglanews24",
-    "updated_at": "2026-12-25T18:30:55.578Z",
+    "updated_at": "2026-12-25T18:31:47.346Z",
     "items": [
       {
         "id": "CMJmPJQNy0w",
