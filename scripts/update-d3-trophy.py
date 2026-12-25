@@ -30,6 +30,7 @@ class Tree(HTMLParser):
             if self.stack[i].tag==tag:
                 del self.stack[i:]; break
     def handle_data(self,data):
+        if any(n.tag in {"style","script"} for n in self.stack):return
         if data.strip():self.stack[-1].children.append(data.strip())
 
 def get(url):
