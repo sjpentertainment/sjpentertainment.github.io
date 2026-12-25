@@ -2,95 +2,113 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-25T14:06:49Z",
+  "updated_at": "2026-12-25T14:09:21Z",
   "matches": [
     {
       "number": 1,
       "status": "COMPLETED",
-      "summary": "1তম ম্যাচ · Acme 154/8 (20 ov) vs Seven Rings 155/4 (19 ov) Result - Seven Rings won by 6 wickets - ACM vs SER 2026",
+      "matchup": "Acme vs Seven Rings",
+      "summary": "Acme 154/8 (20 ov) vs Seven Rings 155/4 (19 ov) Result - Seven Rings won by 6 wickets - ACM vs SER 2026",
       "url": "https://khelnow.com/live-cricket-score/acme-vs-seven-rings-d3-t20-trophy-23rd-december-2026-at-12-30-pm-42336"
     },
     {
       "number": 2,
       "status": "COMPLETED",
-      "summary": "2তম ম্যাচ · Walton 140/9 (20 ov) vs Fortune 141/5 (19 ov) Result - Fortune won by 5 wickets - WAL vs FRT 2026",
+      "matchup": "Walton vs Fortune",
+      "summary": "Walton 140/9 (20 ov) vs Fortune 141/5 (19 ov) Result - Fortune won by 5 wickets - WAL vs FRT 2026",
       "url": "https://khelnow.com/live-cricket-score/walton-vs-fortune-d3-t20-trophy-24th-december-2026-at-6-30-am-42337"
     },
     {
       "number": 3,
       "status": "COMPLETED",
-      "summary": "3তম ম্যাচ · Acme 124/8 (20 ov) vs Citizens Bank 145/8 (20 ov) Result - Citizens Bank won by 21 runs - ACM vs CIB 2026",
+      "matchup": "Acme vs Citizens Bank",
+      "summary": "Acme 124/8 (20 ov) vs Citizens Bank 145/8 (20 ov) Result - Citizens Bank won by 21 runs - ACM vs CIB 2026",
       "url": "https://khelnow.com/live-cricket-score/acme-vs-citizens-bank-d3-t20-trophy-24th-december-2026-at-12-00-pm-42338"
     },
     {
       "number": 4,
       "status": "LIVE",
-      "summary": "4তম ম্যাচ · Walton *0/0 ( ov) vs Blue Star 165/7 (20 ov) Live Score - WAL vs BLS 2026 live",
-      "url": "https://khelnow.com/live-cricket-score/walton-vs-blue-star-d3-t20-trophy-25th-december-2026-at-12-00-pm-42339"
+      "matchup": "Walton vs Blue Star",
+      "summary": "4th Match • Shere Bangla National Stadium, Mirpur , Dhaka LIVE Walton *0/0 ( ov) Blue Star 165/7 (20 ov)",
+      "url": "https://khelnow.com/live-cricket-score/walton-vs-blue-star-d3-t20-trophy-25th-december-2026-at-12-00-pm-42339",
+      "live_score": "WAL 0/0* · BLS 165/7 (20 ov)",
+      "match_state": "INNINGS BREAK",
+      "target_text": "WAL need 166 runs in 120 balls"
     },
     {
       "number": 5,
       "status": "UPCOMING",
+      "matchup": "Seven Rings vs Citizens Bank",
       "summary": "5th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Seven Rings Citizens Bank",
       "url": "https://khelnow.com/live-cricket-score/seven-rings-vs-citizens-bank-d3-t20-trophy-26th-december-2026-at-6-30-am-42340"
     },
     {
       "number": 6,
       "status": "UPCOMING",
+      "matchup": "Fortune vs Blue Star",
       "summary": "6th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Fortune Blue Star",
       "url": "https://khelnow.com/live-cricket-score/fortune-vs-blue-star-d3-t20-trophy-26th-december-2026-at-12-00-pm-42341"
     },
     {
       "number": 7,
       "status": "UPCOMING",
+      "matchup": "Acme vs Walton",
       "summary": "7th Match • Kobi Jibanananda Das Stadium , Barisal SCHEDULED Acme Walton",
       "url": "https://khelnow.com/live-cricket-score/acme-vs-walton-d3-t20-trophy-28th-december-2026-at-6-30-am-42342"
     },
     {
       "number": 8,
       "status": "UPCOMING",
+      "matchup": "Fortune vs Seven Rings",
       "summary": "8th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Fortune Seven Rings",
       "url": "https://khelnow.com/live-cricket-score/fortune-vs-seven-rings-d3-t20-trophy-28th-december-2026-at-12-00-pm-42343"
     },
     {
       "number": 9,
       "status": "UPCOMING",
+      "matchup": "Citizens Bank vs Blue Star",
       "summary": "9th Match • Kobi Jibanananda Das Stadium , Barisal SCHEDULED Citizens Bank Blue Star",
       "url": "https://khelnow.com/live-cricket-score/citizens-bank-vs-blue-star-d3-t20-trophy-29th-december-2026-at-6-30-am-42344"
     },
     {
       "number": 10,
       "status": "UPCOMING",
+      "matchup": "Acme vs Fortune",
       "summary": "10th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Acme Fortune",
       "url": "https://khelnow.com/live-cricket-score/acme-vs-fortune-d3-t20-trophy-29th-december-2026-at-12-00-pm-42345"
     },
     {
       "number": 11,
       "status": "UPCOMING",
+      "matchup": "Seven Rings vs Walton",
       "summary": "11th Match • Kobi Jibanananda Das Stadium , Barisal SCHEDULED Seven Rings Walton",
       "url": "https://khelnow.com/live-cricket-score/seven-rings-vs-walton-d3-t20-trophy-30th-december-2026-at-12-00-pm-42346"
     },
     {
       "number": 12,
       "status": "UPCOMING",
+      "matchup": "Citizens Bank vs Fortune",
       "summary": "12th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Citizens Bank Fortune",
       "url": "https://khelnow.com/live-cricket-score/citizens-bank-vs-fortune-d3-t20-trophy-31st-december-2026-at-6-30-am-42347"
     },
     {
       "number": 13,
       "status": "UPCOMING",
+      "matchup": "Acme vs Blue Star",
       "summary": "13th Match • Kobi Jibanananda Das Stadium , Barisal SCHEDULED Acme Blue Star",
       "url": "https://khelnow.com/live-cricket-score/acme-vs-blue-star-d3-t20-trophy-31st-december-2026-at-12-00-pm-42348"
     },
     {
       "number": 14,
       "status": "UPCOMING",
+      "matchup": "Citizens Bank vs Walton",
       "summary": "14th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Citizens Bank Walton",
       "url": "https://khelnow.com/live-cricket-score/citizens-bank-vs-walton-d3-t20-trophy-1st-january-2027-at-6-30-am-42349"
     },
     {
       "number": 15,
       "status": "UPCOMING",
+      "matchup": "Seven Rings vs Blue Star",
       "summary": "15th Match • Kobi Jibanananda Das Stadium , Barisal SCHEDULED Seven Rings Blue Star",
       "url": "https://khelnow.com/live-cricket-score/seven-rings-vs-blue-star-d3-t20-trophy-1st-january-2027-at-12-00-pm-42350"
     }
