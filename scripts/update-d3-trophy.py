@@ -44,7 +44,9 @@ def score_tokens(node, out):
     if not isinstance(node, Node): return
     if node.tag == "a":
         label=re.sub(r"\s+"," ",node.text()).strip()
-        if label: out.append({"a":label})
+        href=node.attrs.get("href","")
+        meta={k:node.attrs.get(k,"") for k in ("title","aria-label","alt","data-player-name")}
+        if label or href or any(meta.values()): out.append({"a":label,"href":href,**meta})
         return
     for child in node.children:
         if isinstance(child,Node): score_tokens(child,out)
@@ -56,6 +58,32 @@ def find_phrase(tokens, phrase, start=0):
         if all(isinstance(tokens[i+j],str) and tokens[i+j].lower()==word for j,word in enumerate(words)):
             return i
     return -1
+
+def resolve_player_name(anchor):
+    # Prefer the source's own player-profile link and Full Name field.
+    for key in ("data-player-name","aria-label","title","alt"):
+        value=re.sub(r"\\s+"," ",str(anchor.get(key,""))).strip()
+        if value and not re.fullmatch(r"[*\\-—.\\s]+",value):return value
+    href=anchor.get("href","")
+    if not href:return ""
+    if href.startswith("/"):href="https://khelnow.com"+href
+    if "/cricket/player/" not in href:return ""
+    try:
+        profile=get(href)
+        pt=Tree();pt.feed(profile)
+        words=[];score_tokens(pt.root,words)
+        at=find_phrase(words,"Full Name")
+        if at>=0:
+            for token in words[at+1:at+5]:
+                if isinstance(token,str) and re.search(r"[A-Za-z]",token):
+                    # Full names may be split into adjacent text tokens.
+                    break
+            plain=re.sub(r"\\s+"," ",pt.root.text())
+            match=re.search(r"Full Name\\s+(.+?)\\s+Date of Birth",plain,re.I)
+            if match:return html_lib.unescape(match.group(1)).strip()
+    except Exception as exc:
+        print("Player profile lookup failed",href,str(exc))
+    return ""
 
 def extract_section_rows(tokens, start_label, end_label, numeric_count):
     start=find_phrase(tokens,start_label)
@@ -71,13 +99,17 @@ def extract_section_rows(tokens, start_label, end_label, numeric_count):
         part=section[pos+1:stop]
         nums=[str(t) for t in part if isinstance(t,str) and re.fullmatch(r"\d+(?:\.\d+)?",t)]
         if len(nums)<numeric_count:continue
-        player_label=re.sub(r"\s*\*+$","",section[pos]["a"]).strip()
-        if not player_label or re.fullmatch(r"[*\-—.\s]+",player_label):continue
+        player_label=re.sub(r"\\s*\\*+$","",section[pos].get("a","")).strip()
+        if not player_label or re.fullmatch(r"[*\\-—.\\s]+",player_label):
+            player_label=resolve_player_name(section[pos])
+        if not player_label or re.fullmatch(r"[*\\-—.\\s]+",player_label):
+            print("Player name unresolved; retaining stats row",section[pos].get("href",""),vals)
+            player_label="নাম সংগ্রহ করা যায়নি"
         vals=nums[-numeric_count:]
         dismissal=" ".join(str(t) for t in part if isinstance(t,str))
         tail=" ".join(vals)
         if tail and dismissal.endswith(tail):dismissal=dismissal[:-len(tail)].strip()
-        rows.append({"name":player_label,"dismissal":dismissal or "—","values":vals,"not_out":"*" in section[pos]["a"] or "not out" in dismissal.lower()})
+        rows.append({"name":player_label,"profile_url":section[pos].get("href",""),"dismissal":dismissal or "—","values":vals,"not_out":"*" in section[pos].get("a","") or "not out" in dismissal.lower()})
     return rows
 
 def extract_scorecard(tree, detail_text, is_live=False):
@@ -103,7 +135,7 @@ def extract_scorecard(tree, detail_text, is_live=False):
     live_tab=bool(is_live)
     # Values are kept as published; no synthetic or estimated figures are added.
     innings={"batting":[{"name":r["name"].rstrip(" *"),"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":live_tab or r["not_out"] or "*" in r["name"] or "not out" in r["dismissal"].lower()} for r in batting],
-             "bowling":[{"name":r["name"],"overs":r["values"][0],"maidens":r["values"][1],"runs":r["values"][2],"wickets":r["values"][3],"extras":r["values"][4],"economy":r["values"][5]} for r in bowling],
+             "bowling":[{"name":r["name"],"profile_url":r.get("profile_url",""),"overs":r["values"][0],"maidens":r["values"][1],"runs":r["values"][2],"wickets":r["values"][3],"extras":r["values"][4],"economy":r["values"][5]} for r in bowling],
              "extras":extras_num,"total":total_text,"did_not_bat":dnb_names,"fall_of_wickets":fow_text,
              "partnership":({"runs":partnership.group(1),"balls":partnership.group(2)} if partnership else None)}
     return innings if innings["batting"] or innings["bowling"] else None
