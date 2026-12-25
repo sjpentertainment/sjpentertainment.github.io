@@ -131,12 +131,10 @@ def extract_scorecard(tree, detail_text, is_live=False):
     fow_text=" ".join(t["a"] if isinstance(t,dict) else str(t) for t in fow)
     dnb_names=[t["a"] for t in dnb if isinstance(t,dict)]
     partnership=re.search(r"Partnership:\s*(\d+)\s*\((\d+)\)",detail_text,re.I)
-    # A LIVE tab is not evidence that every batter is not out. Trust the
-    # published dismissal marker, and never show NOT OUT when ten wickets fell.
-    wicket_match=re.search(r"/\s*(\d{1,2})",total_text)
-    all_out=bool(wicket_match and int(wicket_match.group(1))>=10)
-    # Values are kept as published; no synthetic or estimated figures are added.
-    innings={"batting":[{"name":r["name"].rstrip(" *"),"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":(not all_out) and (r["not_out"] or "*" in r["name"] or "not out" in r["dismissal"].lower())} for r in batting],
+    # A LIVE tab is not evidence that every batter is not out. Trust each
+    # published dismissal marker; an all-out innings can still have one batter
+    # unbeaten, but never two survivors after ten wickets.
+    innings={"batting":[{"name":r["name"].rstrip(" *"),"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":r["not_out"] or "*" in r["name"] or "not out" in r["dismissal"].lower()} for r in batting],
              "bowling":[{"name":r["name"],"profile_url":r.get("profile_url",""),"overs":r["values"][0],"maidens":r["values"][1],"runs":r["values"][2],"wickets":r["values"][3],"extras":r["values"][4],"economy":r["values"][5]} for r in bowling],
              "extras":extras_num,"total":total_text,"did_not_bat":dnb_names,"fall_of_wickets":fow_text,
              "partnership":({"runs":partnership.group(1),"balls":partnership.group(2)} if partnership else None)}
@@ -234,9 +232,9 @@ def extract_crictime_innings(html, matchup):
             if hit>=0:bowling_end=min(bowling_end,hit)
         bowling=rows_in_range(tokens,bowl_at+len(bowl_phrase.split()),bowling_end,6)
         extras_tokens=tokens[extras_at+1:total_at]
-        extras_nums=[str(t) for t in extras_tokens if isinstance(t,str) and re.fullmatch(r"\d+",t)]
-        extras=extras_nums[-1] if extras_nums else None
-        extras_detail=" ".join(str(t) for t in extras_tokens if isinstance(t,str)).strip()
+        extras_raw=" ".join(str(t) for t in extras_tokens if isinstance(t,str)).strip()
+        detail_match=re.search(r"(?:byes|b)\s+\d+.*?no-balls\s+\d+",extras_raw,re.I)
+        extras_detail=detail_match.group(0).strip() if detail_match else extras_raw
         total_end=dnb_at if dnb_at>=0 else bowl_at
         total_tokens=tokens[total_at+1:total_end]
         total_desc=" ".join(str(t) for t in total_tokens if isinstance(t,str))
@@ -249,6 +247,9 @@ def extract_crictime_innings(html, matchup):
             wickets=wk.group(1) if wk else ("10" if re.search(r"all out",total_desc,re.I) else "")
         score=runs+("/"+wickets if wickets else "")
         overs=score_match.group(3)
+        batter_run_sum=sum(int(x["runs"]) for x in batting if str(x.get("runs","")).isdigit())
+        extras_value=int(runs)-batter_run_sum
+        extras=str(extras_value) if extras_value>=0 else None
         dnb=[]
         if dnb_at>=0:
             for t in tokens[dnb_at+len("Did not bat:".split()):bowl_at]:
