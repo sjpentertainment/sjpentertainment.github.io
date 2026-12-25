@@ -850,4 +850,28 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
  load();setInterval(load,30000);
 })();
 </script>
+
+<section id="siteVisitorCounter" aria-label="ওয়েবসাইট ভিজিটর কাউন্টার" style="max-width:1120px;margin:28px auto 18px;padding:0 16px">
+ <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;background:#fff7fa;border:1px solid #f3c7d8;border-radius:16px;padding:14px 18px;color:#4b2335;text-align:center">
+  <div><span style="font-size:12px;color:#87556a">মোট ভিজিটর</span><strong id="totalSiteVisitors" style="display:block;font-size:23px;color:#d71958">লোড হচ্ছে…</strong></div>
+  <div style="width:1px;background:#edc6d5"></div>
+  <div><span style="font-size:12px;color:#87556a">আজকের ভিজিটর</span><strong id="todaySiteVisitors" style="display:block;font-size:23px;color:#d71958">লোড হচ্ছে…</strong></div>
+ </div>
+</section>
+<script>
+(()=> {
+ const API='https://sjp-play-api.shahjalalpramanik-bpl.workers.dev/api/site-visits';
+ const total=document.getElementById('totalSiteVisitors'),today=document.getElementById('todaySiteVisitors');
+ if(!total||!today)return;
+ const key='sjpe_visitor_id_v1';
+ try {
+  let visitorId=localStorage.getItem(key);
+  if(!visitorId){visitorId=crypto.randomUUID();localStorage.setItem(key,visitorId);}
+  fetch(API,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({visitorId}),cache:'no-store',keepalive:true})
+   .then(r=>{if(!r.ok)throw Error('counter unavailable');return r.json();})
+   .then(d=>{if(!d.ok)throw Error('counter unavailable');total.textContent=Number(d.totalVisitors).toLocaleString('bn-BD');today.textContent=Number(d.todayVisitors).toLocaleString('bn-BD');})
+   .catch(()=>{total.textContent='—';today.textContent='—';});
+ } catch(e){total.textContent='—';today.textContent='—';}
+})();
+</script>
 </body></html>
