@@ -5,7 +5,10 @@ const CHANNEL_HANDLE = "https://www.youtube.com/@obirambanglanews24";
 const SOURCES = [
   { category: "highlights", label: "ICC / official cricket highlights", channelIds: ["UCt2JXOLNxqry7B_4rRZME3Q", "UCpcTrCXblq78GZrTUTLWeBw", "UC0gsMYK1dqQ5KqOQfavVNkg", "UChh-akEbUM8_6ghGVnJd6cQ", "UCbcxFkd6B9xUU54InHv4Tig"] },
   { category: "natok", label: "Bangla drama channels", channelIds: ["UC9FHe3sU-2xmFyEOOHWGbxA", "UCEm3_CDVtH0uMtT5lrM5nTQ", "UCLnxsptAdA9as2YNPIeJ94A"] },
-  { category: "movies", label: "Bangla movie channels", channelIds: ["UCBOmfqgTZi7yDp4-3Lr_3lA", "UCGBzBkV-MinlBvHBzZawfLQ"] }
+  { category: "movies", label: "Bangla movie channels", channelIds: ["UCBOmfqgTZi7yDp4-3Lr_3lA", "UCGBzBkV-MinlBvHBzZawfLQ"] },
+  { category: "music", label: "Official Bangla music labels", channelIds: ["UCID-e04-H5Luw7tKq25QS-w", "UC-OoFRlDgrTF44uqlwA3Bow", "UCA4xQWxn2v9FaYgHDmt4giw"] },
+  { category: "entertainment", label: "CMV official entertainment channel", channelIds: ["UCIjLRyywnG8olYXAEVYGYgQ"] },
+  { category: "events", label: "T Sports official event and live video channel", channelIds: ["UCCqIQrVd8vknHzLoYzg8OcQ"] }
 ];
 
 const headers = { "user-agent": "Mozilla/5.0 (compatible; SJPEntertainmentFeedBot/1.0)", accept: "application/atom+xml,application/xml,text/html;q=0.9,*/*;q=0.8" };
