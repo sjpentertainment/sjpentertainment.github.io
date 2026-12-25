@@ -22,6 +22,25 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+      - name: Validate homepage inline JavaScript
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from "node:fs";
+          import vm from "node:vm";
+          const html = fs.readFileSync("index.html", "utf8");
+          const blocks = [...html.matchAll(/<script\\b([^>]*)>([\\s\\S]*?)<\\/script>/gi)];
+          let checked = 0;
+          for (const [, attrs, code] of blocks) {
+            if (/application\\/ld\\+json/i.test(attrs) || !code.trim()) continue;
+            new vm.Script(code, { filename: "index-inline-" + (++checked) + ".js" });
+          }
+          if (!checked) throw new Error("No inline JavaScript blocks were validated");
+          console.log("Validated " + checked + " homepage inline JavaScript blocks.");
+          NODE
+      - name: Validate generated data files
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('data/published-videos.json','utf8'))"
+          node -e "JSON.parse(require('fs').readFileSync('data/youtube-feeds.json','utf8'))"
       - name: Refresh public YouTube RSS feeds
         run: node scripts/update-youtube-feeds.mjs
       - name: Publish latest category feeds
