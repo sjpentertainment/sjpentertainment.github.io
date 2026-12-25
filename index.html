@@ -490,6 +490,9 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   injectFeed(document.querySelector('#discover .video-grid'),categories.highlights?.items);
   injectFeed(document.querySelector('.section[data-category="natok"] .video-grid'),categories.natok?.items);
   injectFeed(document.querySelector('.section[data-category="movies"] .video-grid'),categories.movies?.items);
+  injectFeed(document.querySelector('.section[data-category="music"] .video-grid'),categories.music?.items);
+  injectFeed(document.querySelector('.section[data-category="entertainment"] .video-grid'),categories.entertainment?.items);
+  injectFeed(document.querySelector('.section[data-category="events"] .video-grid'),categories.events?.items);
   injectFeed(document.getElementById('obiramLatestVideos'),data.own_channel?.items);
   const own=data.own_channel?.items||[];
   const ownRoot=document.getElementById('obiramLatestVideos');
