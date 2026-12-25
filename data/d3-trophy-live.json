@@ -2,7 +2,7 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-25T15:10:31Z",
+  "updated_at": "2026-12-25T15:45:37Z",
   "matches": [
     {
       "number": 1,
@@ -21,7 +21,7 @@
             "fours": "2",
             "sixes": "0",
             "strike_rate": "83.33",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Zakir Hasan",
@@ -31,7 +31,7 @@
             "fours": "3",
             "sixes": "3",
             "strike_rate": "142.42",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Saif Hassan",
@@ -41,7 +41,7 @@
             "fours": "1",
             "sixes": "0",
             "strike_rate": "73.68",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Mushfiqur Rahim",
@@ -61,7 +61,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "50.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Shamim Hossain Patwari",
@@ -160,7 +160,7 @@
             "fours": "1",
             "sixes": "1",
             "strike_rate": "111.11",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Najmul Hossain Shanto",
@@ -170,7 +170,7 @@
             "fours": "7",
             "sixes": "0",
             "strike_rate": "108.62",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Towhid Hridoy",
@@ -180,7 +180,7 @@
             "fours": "1",
             "sixes": "0",
             "strike_rate": "200.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Shykat Ali",
@@ -190,7 +190,7 @@
             "fours": "1",
             "sixes": "1",
             "strike_rate": "185.71",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Akbar Ali",
@@ -200,7 +200,7 @@
             "fours": "1",
             "sixes": "2",
             "strike_rate": "120.83",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Shabbir Roman",
@@ -317,7 +317,7 @@
             "fours": "0",
             "sixes": "1",
             "strike_rate": "122.22",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Parvez Hossain Emon",
@@ -327,7 +327,7 @@
             "fours": "1",
             "sixes": "0",
             "strike_rate": "110.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Shahadat Hossain Dipu",
@@ -337,7 +337,7 @@
             "fours": "2",
             "sixes": "0",
             "strike_rate": "72.22",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Mahidul Islam Ankon",
@@ -347,7 +347,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "60.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Mosaddek Hossain Saikat",
@@ -357,7 +357,7 @@
             "fours": "0",
             "sixes": "0",
             "strike_rate": "50.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Mahmudullah",
@@ -367,7 +367,7 @@
             "fours": "2",
             "sixes": "1",
             "strike_rate": "105.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Abdul Gaffar Saqlain",
@@ -377,7 +377,7 @@
             "fours": "4",
             "sixes": "1",
             "strike_rate": "140.00",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Rakibul Hasan",
@@ -387,7 +387,7 @@
             "fours": "1",
             "sixes": "0",
             "strike_rate": "114.29",
-            "not_out": true
+            "not_out": false
           },
           {
             "name": "Ripon Mondol",
@@ -476,44 +476,44 @@
       "scorecard": {
         "batting": [
           {
-            "name": "Samiun Basir Ratul",
+            "name": "Iqbal Hasan Emon",
             "dismissal": "—",
-            "runs": "23",
-            "balls": "22",
-            "fours": "1",
-            "sixes": "1",
-            "strike_rate": "104.55",
+            "runs": "0",
+            "balls": "1",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "0.00",
             "not_out": true
           },
           {
-            "name": "Litton Das",
+            "name": "Nasum Ahmed",
             "dismissal": "—",
-            "runs": "35",
-            "balls": "27",
-            "fours": "5",
+            "runs": "8",
+            "balls": "14",
+            "fours": "0",
             "sixes": "0",
-            "strike_rate": "129.63",
+            "strike_rate": "57.14",
             "not_out": true
           }
         ],
         "bowling": [
           {
-            "name": "Abdur Rahim *",
-            "overs": "1",
+            "name": "Sofor Ali",
+            "overs": "3.4",
             "maidens": "0",
-            "runs": "10",
-            "wickets": "0",
-            "extras": "0",
-            "economy": "10.00"
+            "runs": "21",
+            "wickets": "4",
+            "extras": "1",
+            "economy": "5.73"
           },
           {
             "name": "Abu Hider",
-            "overs": "2",
+            "overs": "3",
             "maidens": "0",
-            "runs": "8",
+            "runs": "11",
             "wickets": "0",
             "extras": "0",
-            "economy": "4.00"
+            "economy": "3.67"
           }
         ],
         "extras": null,
@@ -522,8 +522,7 @@
         "fall_of_wickets": "",
         "partnership": null
       },
-      "live_score": "WAL 96/4* (12.1 ov)",
-      "target_text": "WAL need 70 runs in 47 balls"
+      "live_score": "WAL 118/10 (17.4 ov)"
     },
     {
       "number": 5,
