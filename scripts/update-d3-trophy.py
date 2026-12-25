@@ -39,6 +39,63 @@ def get(url):
         if r.status != 200: raise RuntimeError("source HTTP "+str(r.status))
         return r.read().decode("utf-8","replace")
 
+
+def score_tokens(node, out):
+    if not isinstance(node, Node): return
+    if node.tag == "a":
+        label=re.sub(r"\\s+"," ",node.text()).strip()
+        if label: out.append({"a":label})
+        return
+    for child in node.children:
+        if isinstance(child,Node): score_tokens(child,out)
+        elif str(child).strip(): out.extend(str(child).split())
+
+def extract_section_rows(tokens, start_label, end_label, numeric_count):
+    start=next((i for i,t in enumerate(tokens) if isinstance(t,str) and t.lower()==start_label.lower()),-1)
+    if start<0:return []
+    end=next((i for i in range(start+1,len(tokens)) if isinstance(tokens[i],str) and tokens[i].lower()==end_label.lower()),len(tokens))
+    section=tokens[start+1:end]
+    anchors=[i for i,t in enumerate(section) if isinstance(t,dict) and "a" in t]
+    rows=[]
+    for n,pos in enumerate(anchors):
+        stop=anchors[n+1] if n+1<len(anchors) else len(section)
+        part=section[pos+1:stop]
+        nums=[str(t) for t in part if isinstance(t,str) and re.fullmatch(r"\\d+(?:\\.\\d+)?",t)]
+        if len(nums)<numeric_count:continue
+        vals=nums[-numeric_count:]
+        dismissal=" ".join(str(t) for t in part if isinstance(t,str))
+        # Numeric score columns are at the end; retain all text before those columns as dismissal.
+        tail=" ".join(vals)
+        if tail and dismissal.endswith(tail):dismissal=dismissal[:-len(tail)].strip()
+        rows.append({"name":section[pos]["a"],"dismissal":dismissal or "—","values":vals})
+    return rows
+
+def extract_scorecard(tree, detail_text):
+    tokens=[];score_tokens(tree.root,tokens)
+    batting=extract_section_rows(tokens,"Batters","Extras",5)
+    bowling=extract_section_rows(tokens,"Bowlers","Latest News",6)
+    def label_range(a,b):
+        i=next((i for i,t in enumerate(tokens) if isinstance(t,str) and t.lower()==a.lower()),-1)
+        if i<0:return []
+        j=next((j for j in range(i+1,len(tokens)) if isinstance(tokens[j],str) and tokens[j].lower()==b.lower()),len(tokens))
+        return tokens[i+1:j]
+    ex=label_range("Extras","Total")
+    total=label_range("Total","DID NOT BAT")
+    dnb=label_range("DID NOT BAT","FALL OF WICKETS")
+    fow=label_range("FALL OF WICKETS","Bowlers")
+    extras_num=next((t for t in ex if isinstance(t,str) and re.fullmatch(r"\\d+",t)),None)
+    total_text=" ".join(str(t) for t in total if isinstance(t,str) or isinstance(t,dict))
+    fow_text=" ".join(t["a"] if isinstance(t,dict) else str(t) for t in fow)
+    dnb_names=[t["a"] for t in dnb if isinstance(t,dict)]
+    partnership=re.search(r"Partnership:\\s*(\\d+)\\s*\\((\\d+)\\)",detail_text,re.I)
+    # Values are kept as published; no synthetic or estimated figures are added.
+    innings={"batting":[{"name":r["name"],"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":"not out" in r["dismissal"].lower()} for r in batting],
+             "bowling":[{"name":r["name"],"overs":r["values"][0],"maidens":r["values"][1],"runs":r["values"][2],"wickets":r["values"][3],"extras":r["values"][4],"economy":r["values"][5]} for r in bowling],
+             "extras":extras_num,"total":total_text,"did_not_bat":dnb_names,"fall_of_wickets":fow_text,
+             "partnership":({"runs":partnership.group(1),"balls":partnership.group(2)} if partnership else None)}
+    return innings if innings["batting"] or innings["bowling"] else None
+
+
 def walk(node):
     yield node
     for c in node.children:
