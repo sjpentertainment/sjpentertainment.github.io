@@ -131,10 +131,12 @@ def extract_scorecard(tree, detail_text, is_live=False):
     fow_text=" ".join(t["a"] if isinstance(t,dict) else str(t) for t in fow)
     dnb_names=[t["a"] for t in dnb if isinstance(t,dict)]
     partnership=re.search(r"Partnership:\s*(\d+)\s*\((\d+)\)",detail_text,re.I)
-    # KhelNow's LIVE tab lists only the two currently active batters.
-    live_tab=bool(is_live)
+    # A LIVE tab is not evidence that every batter is not out. Trust the
+    # published dismissal marker, and never show NOT OUT when ten wickets fell.
+    wicket_match=re.search(r"/\s*(\d{1,2})",total_text)
+    all_out=bool(wicket_match and int(wicket_match.group(1))>=10)
     # Values are kept as published; no synthetic or estimated figures are added.
-    innings={"batting":[{"name":r["name"].rstrip(" *"),"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":live_tab or r["not_out"] or "*" in r["name"] or "not out" in r["dismissal"].lower()} for r in batting],
+    innings={"batting":[{"name":r["name"].rstrip(" *"),"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":(not all_out) and (r["not_out"] or "*" in r["name"] or "not out" in r["dismissal"].lower())} for r in batting],
              "bowling":[{"name":r["name"],"profile_url":r.get("profile_url",""),"overs":r["values"][0],"maidens":r["values"][1],"runs":r["values"][2],"wickets":r["values"][3],"extras":r["values"][4],"economy":r["values"][5]} for r in bowling],
              "extras":extras_num,"total":total_text,"did_not_bat":dnb_names,"fall_of_wickets":fow_text,
              "partnership":({"runs":partnership.group(1),"balls":partnership.group(2)} if partnership else None)}
@@ -207,6 +209,21 @@ for item in matches:
             title=re.sub(r"\s+"," ",title).strip()
             if title and len(title)>12 and item["status"]=="COMPLETED":
                 item["summary"]=title
+            # The detail page exposes both innings scores in its title, while
+            # the default scorecard tab exposes only the second innings.
+            teams=[x.strip() for x in item.get("matchup","").split(" vs ") if x.strip()]
+            if len(teams)==2:
+                pattern=(re.escape(teams[0])+r"\s+(\d{1,3}/\d{1,2})\s*\((\d{1,2}(?:\.\d)?)\s*ov\)\s+vs\s+"+
+                         re.escape(teams[1])+r"\s+(\d{1,3}/\d{1,2})\s*\((\d{1,2}(?:\.\d)?)\s*ov\)")
+                scores=re.search(pattern,title,re.I)
+                first_hits=[]
+                for team in teams:
+                    hit=re.search(r"\b"+re.escape(team)+r"\s+Inning\b",detail_text,re.I)
+                    if hit:first_hits.append((hit.start(),team))
+                if scores and first_hits:
+                    first_team=min(first_hits,key=lambda x:x[0])[1]
+                    idx=1 if first_team.casefold()==teams[0].casefold() else 3
+                    item["first_innings"]={"team":first_team,"score":scores.group(idx),"overs":scores.group(idx+1)}
         if item["status"]=="LIVE" and not item.get("live_score"):
             print("Live score not present in parsed detail text for match",item["number"],detail_text[:700])
     except Exception as exc:
