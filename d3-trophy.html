@@ -29,14 +29,23 @@ h2{font-size:21px;margin:26px 0 12px}.card{background:#fff;border:1px solid var(
 </div></section>
 <p class="source">ডেটা উৎস: প্রকাশিত ম্যাচ ফিড। স্কোরকার্ডে কেবল যাচাইকৃত ফিড-তথ্য দেখানো হবে; অনুপস্থিত ব্যাটিং/বোলিং পরিসংখ্যান অনুমান করে দেখানো হবে না।</p>
 </main>
-<div id="d3ScoreModal" class="d3-score-modal" aria-hidden="true"><section class="d3-score-page"><header class="row"><div><div class="eyebrow">SJP ENTERTAINMENT · CRICKET CENTRE</div><h2 id="d3ScoreTitle" style="margin:6px 0">ম্যাচ স্কোরকার্ড</h2></div><button class="btn" id="d3ScoreClose">← ফিরে যান</button></header><div id="d3ScoreMeta" class="muted"></div><div id="d3ScoreSummary" class="d3-score-summary"></div><div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ম্যাচের পূর্ণাঙ্গ ব্যাটিং তালিকা বর্তমান ডেটা ফিডে নেই। তথ্য পাওয়া গেলে এখানে ব্যাটসম্যান, রান, বল, চার, ছয় ও স্ট্রাইক রেট দেখানো হবে।</p></div><div class="d3-score-section"><h3>এক্সট্রা</h3><p class="muted">এক্সট্রার বিভাজন ফিডে পাওয়া যায়নি।</p></div><div class="d3-score-section"><h3>উইকেট পতন</h3><p class="muted">উইকেট পতনের বিস্তারিত ফিডে পাওয়া যায়নি।</p></div><div class="d3-score-section"><h3>বোলিং</h3><p class="muted">পূর্ণাঙ্গ বোলিং তালিকা বর্তমান ডেটা ফিডে নেই।</p></div><div class="d3-score-section"><h3>পার্টনারশিপ</h3><p class="muted">পার্টনারশিপের তথ্য ফিডে পাওয়া যায়নি।</p></div></section></div>
+<div id="d3ScoreModal" class="d3-score-modal" aria-hidden="true"><section class="d3-score-page"><header class="row"><div><div class="eyebrow">SJP ENTERTAINMENT · CRICKET CENTRE</div><h2 id="d3ScoreTitle" style="margin:6px 0">ম্যাচ স্কোরকার্ড</h2></div><button class="btn" id="d3ScoreClose">← ফিরে যান</button></header><div id="d3ScoreMeta" class="muted"></div><div id="d3ScoreSummary" class="d3-score-summary"></div><div id="d3ScoreDetails"></div></section></div>
 <style>
 .d3-score-modal{display:none;position:fixed;inset:0;z-index:100;background:#300719dd;overflow:auto;padding:14px;backdrop-filter:blur(7px)}
 .d3-score-modal.open{display:block}.d3-score-page{max-width:850px;min-height:95vh;margin:auto;padding:20px;background:#fff8fb;border:1px solid #f0cbd9;border-radius:22px;color:#281522}
 .d3-score-page .eyebrow{color:#d6004d}.d3-score-summary{margin:16px 0;padding:20px;border-radius:18px;color:white;background:linear-gradient(120deg,#5a1232,#e60046 70%,#f12b83);font-weight:850;font-size:20px;line-height:1.7}
 .d3-score-section{margin:12px 0;padding:16px;border:1px solid #f0d3df;border-radius:16px;background:#fff;box-shadow:0 6px 18px #65132c0b}
 .d3-score-section h3{display:inline-flex;margin:0 0 10px;padding:8px 15px;border-radius:999px;background:linear-gradient(105deg,#e60046,#f12b83);color:white;font-size:13px}
-.d3-score-section p{line-height:1.6}@media(max-width:600px){.d3-score-page{padding:14px}.d3-score-modal{padding:7px}}
+.d3-score-section p{line-height:1.6}
+.d3-bat-table,.d3-bowl-table{width:100%;border-collapse:collapse;min-width:540px;font-size:13px}
+.d3-bat-table th,.d3-bat-table td,.d3-bowl-table th,.d3-bowl-table td{padding:10px 8px;border-bottom:1px solid #f1dce5;text-align:right;white-space:nowrap}
+.d3-bat-table th:first-child,.d3-bat-table td:first-child,.d3-bowl-table th:first-child,.d3-bowl-table td:first-child{text-align:left}
+.d3-bat-table th,.d3-bowl-table th{font-size:11px;color:#a04468;background:#fff0f5}
+.d3-batter{font-weight:850;color:#321426;white-space:normal;min-width:145px}
+.d3-dismissal{display:block;font-size:11px;font-weight:500;color:#856b78;margin-top:3px;white-space:normal;line-height:1.35}
+.d3-score-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.d3-innings-total{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:#fff0f5;color:#9e1648;font-weight:900;margin-bottom:12px}
+.d3-notout{color:#07834a;font-size:10px;font-weight:900;margin-left:5px}@media(max-width:600px){.d3-score-page{padding:14px}.d3-score-modal{padding:7px}}
 </style>
 <script>
 const dataUrl='./data/d3-trophy-live.json';let matches=[],filter='ALL',busy=false;
@@ -49,7 +58,20 @@ const score=m.live_score?'<div style="font-size:23px;font-weight:950;color:#d600
 const summary=status==='LIVE'&&m.live_score?'':('<div class="summary">'+esc(m.summary)+'</div>');
 const target=m.target_text?'<div class="muted" style="font-weight:800;margin:6px 0 12px">'+esc(m.target_text)+'</div>':'';
 return '<article class="card '+cls+'"><div class="row"><span class="badge '+b+'">'+badge+'</span><span class="muted">'+(m.number?'ম্যাচ '+m.number:'D3 T20')+'</span></div>'+matchup+score+target+summary+'<button class="btn d3-open-score" data-match="'+esc(m.number)+'" type="button">SJP-তে সম্পূর্ণ স্কোরকার্ড দেখুন →</button></article>';}
-function openScore(m){$('d3ScoreTitle').textContent=m.matchup||'D3 T20 ম্যাচ';$('d3ScoreMeta').textContent=[m.status,m.match_state,m.summary].filter(Boolean).join(' · ');$('d3ScoreSummary').textContent=[m.matchup,m.live_score,m.target_text,m.summary].filter(Boolean).join(' — ')||'স্কোরের তথ্য পাওয়া যায়নি';$('d3ScoreModal').classList.add('open');$('d3ScoreModal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+function openScore(m){
+$('d3ScoreTitle').textContent=m.matchup||'D3 T20 ম্যাচ';
+$('d3ScoreMeta').textContent=[m.status,m.match_state].filter(Boolean).join(' · ');
+$('d3ScoreSummary').textContent=[m.matchup,m.live_score,m.target_text,m.summary].filter(Boolean).join(' — ')||'স্কোরের তথ্য পাওয়া যায়নি';
+const s=m.scorecard||{},bat=s.batting||[],bowl=s.bowling||[];
+const batting=bat.length?'<div class="d3-score-section"><h3>ব্যাটিং</h3><div class="d3-innings-total"><span>মোট: '+esc(s.total||m.live_score||'—')+'</span><span>এক্সট্রা: '+esc(s.extras??'—')+'</span></div><div class="d3-score-table-wrap"><table class="d3-bat-table"><thead><tr><th>ব্যাটসম্যান</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead><tbody>'+bat.map((x,i)=>'<tr><td class="d3-batter">'+(i+1)+'. '+esc(x.name)+(x.not_out?'<span class="d3-notout">NOT OUT</span>':'')+'<span class="d3-dismissal">'+esc(x.dismissal||'—')+'</span></td><td><b>'+esc(x.runs)+'</b></td><td>'+esc(x.balls)+'</td><td>'+esc(x.fours)+'</td><td>'+esc(x.sixes)+'</td><td>'+esc(x.strike_rate)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ম্যাচের ব্যাটিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
+const bowling=bowl.length?'<div class="d3-score-section"><h3>বোলিং</h3><div class="d3-score-table-wrap"><table class="d3-bowl-table"><thead><tr><th>বোলার</th><th>O</th><th>M</th><th>R</th><th>W</th><th>EX</th><th>ECO</th></tr></thead><tbody>'+bowl.map(x=>'<tr><td class="d3-batter">'+esc(x.name)+'</td><td>'+esc(x.overs)+'</td><td>'+esc(x.maidens)+'</td><td>'+esc(x.runs)+'</td><td><b>'+esc(x.wickets)+'</b></td><td>'+esc(x.extras)+'</td><td>'+esc(x.economy)+'</td></tr>').join('')+'</tbody></table></div></div>':'<div class="d3-score-section"><h3>বোলিং</h3><p class="muted">এই ম্যাচের বোলিং ডেটা ফিডে এখনও পাওয়া যায়নি।</p></div>';
+const extras='<div class="d3-score-section"><h3>এক্সট্রা</h3><p class="muted">মোট এক্সট্রা: <b>'+esc(s.extras??'—')+'</b></p></div>';
+const fow='<div class="d3-score-section"><h3>উইকেট পতন</h3><p class="muted">'+esc(s.fall_of_wickets||'তথ্য পাওয়া যায়নি')+'</p></div>';
+const dnb=s.did_not_bat?.length?'<p class="muted"><b>ব্যাট করেননি:</b> '+s.did_not_bat.map(esc).join(', ')+'</p>':'';
+const part=s.partnership?'<div class="d3-score-section"><h3>পার্টনারশিপ</h3><p>'+esc(s.partnership.runs)+' রান ('+esc(s.partnership.balls)+' বল)</p></div>':'';
+$('d3ScoreDetails').innerHTML=batting+extras+fow+bowling+dnb+part;
+$('d3ScoreModal').classList.add('open');$('d3ScoreModal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+}
 function closeScore(){$('d3ScoreModal').classList.remove('open');$('d3ScoreModal').setAttribute('aria-hidden','true');document.body.style.overflow='';}
 $('d3ScoreClose').addEventListener('click',closeScore);$('d3ScoreModal').addEventListener('click',e=>{if(e.target===$('d3ScoreModal'))closeScore();});
 document.addEventListener('click',e=>{const b=e.target.closest('.d3-open-score');if(b){const m=matches.find(x=>String(x.number)===b.dataset.match);if(m)openScore(m);}});
