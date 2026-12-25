@@ -305,6 +305,15 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
 .admin-published-video .video-title{font-weight:850;font-size:15px;margin:12px 4px 3px;color:var(--text)}
 .admin-published-video .video-meta{font-size:12px;color:var(--muted);margin:0 4px 4px}
 @media(max-width:760px){#myUploadedVideos .video-grid,.section[data-category="highlights"] .video-grid,.section[data-category="natok"] .video-grid,.section[data-category="movies"] .video-grid,.section[data-category="music"] .video-grid{grid-auto-columns:82%;gap:13px}}
+
+/* Official legal live-sports destinations and auto-fed category shelves */
+.live-watch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.live-watch-card{display:flex;align-items:center;gap:12px;min-width:0;padding:16px;border:1px solid #f0cbd9;border-radius:17px;background:linear-gradient(115deg,#fff,#fff1f6);text-decoration:none;color:#321b2b;box-shadow:0 6px 20px #6a17300b}
+.live-watch-card>span:nth-child(2){min-width:0;flex:1}.live-watch-card b{display:block;font-size:15px}.live-watch-card small{display:block;color:#756a78;font-size:11px;line-height:1.45;margin-top:4px}.live-watch-card strong{white-space:nowrap;color:#d6004d;font-size:12px}.watch-icon{width:42px;height:42px;flex:0 0 42px;border-radius:13px;background:linear-gradient(135deg,#e60046,#f12b83);color:#fff;display:grid;place-items:center;font-size:19px}
+.horizontal-video-shelf{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);grid-template-columns:none;gap:16px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 16px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-inline:contain}
+.horizontal-video-shelf>.video-card{scroll-snap-align:start;min-width:0}
+.admin-category-shelf{margin-top:20px}.admin-category-shelf .video-grid{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/4);grid-template-columns:none;gap:16px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 16px;scroll-snap-type:x mandatory}
+@media(max-width:760px){.live-watch-grid{grid-template-columns:1fr}.live-watch-card{padding:13px}.horizontal-video-shelf,.admin-category-shelf .video-grid{grid-auto-columns:82%;gap:13px}}
 </style>
 <link rel="stylesheet" href="./cricket-scorecard.css?v=1">
 <link rel="stylesheet" href="./mobile-responsive.css?v=1">
@@ -335,6 +344,8 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
     </div>
     <div class="owned-channel-ribbon">SJP OWN CHANNEL</div>
   </div>
+  <div class="section-head" style="margin-top:22px"><div><div class="eyebrow">LATEST FROM OUR YOUTUBE CHANNEL</div><h2>Obiram Bangla News 24 — সর্বশেষ ভিডিও</h2></div><a class="see-all" href="https://www.youtube.com/@obirambanglanews24" target="_blank" rel="noopener noreferrer">চ্যানেল দেখুন ↗</a></div>
+  <div class="video-grid horizontal-video-shelf" id="obiramLatestVideos"><p class="video-meta">চ্যানেলের নতুন ভিডিও লোড হচ্ছে…</p></div>
 </section>
 <section class="section" id="live" data-category="sports">
   <div class="section-head"><div><div class="eyebrow">HAPPENING NOW</div><h2>🔴 লাইভ ম্যাচ</h2></div><a class="see-all" href="#live">সব লাইভ ম্যাচ ↗</a></div>
@@ -347,6 +358,14 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   </div>
   <div class="actions" style="margin:0 0 14px"><a class="primary" href="./d3-trophy.html" style="text-decoration:none;display:inline-block">🇧🇩 D3 Trophy Match Centre ↗</a></div>
   <div id="sportsCategoryContent" aria-live="polite"><div class="live-strip" id="sportsMatches"><article class="match"><p style="color:var(--muted)">ম্যাচের তথ্য আনা হচ্ছে…</p></article></div></div>
+  <div class="section-head" style="margin-top:24px"><div><div class="eyebrow">OFFICIAL BROADCAST PARTNERS</div><h2>📺 লাইভ স্পোর্টস দেখুন</h2></div></div>
+  <div class="live-watch-grid" id="officialSportsWatchLinks">
+    <a class="live-watch-card" href="https://toffeelive.com/en/sports" target="_blank" rel="noopener noreferrer"><span class="watch-icon">▶</span><span><b>Toffee Sports</b><small>বাংলাদেশে ক্রিকেট, ফুটবল ও লাইভ স্পোর্টস</small></span><strong>দেখুন ↗</strong></a>
+    <a class="live-watch-card" href="https://www.rabbitholebd.com/sports" target="_blank" rel="noopener noreferrer"><span class="watch-icon">🏏</span><span><b>Rabbithole Prime</b><small>ক্রিকেট ও নির্বাচিত ক্রীড়া সম্প্রচার</small></span><strong>দেখুন ↗</strong></a>
+    <a class="live-watch-card" href="https://tsports.com/" target="_blank" rel="noopener noreferrer"><span class="watch-icon">⚽</span><span><b>T Sports</b><small>অফিশিয়াল স্পোর্টস চ্যানেল ও সম্প্রচার তথ্য</small></span><strong>দেখুন ↗</strong></a>
+  </div>
+  <p class="video-meta" style="margin-top:10px">কোন ম্যাচ কোন প্ল্যাটফর্মে পাওয়া যাবে, তা সম্প্রচার-স্বত্ব ও দেশের ভিত্তিতে পরিবর্তিত হয়। এখানে কেবল অফিসিয়াল প্ল্যাটফর্মের লিংক দেওয়া হয়েছে; অননুমোদিত স্ট্রিম নয়।</p>
+  <div class="admin-category-shelf"><div class="section-head"><div><div class="eyebrow">ADMIN PUBLISHED</div><h2>Sports ভিডিও</h2></div></div><div class="video-grid" id="adminSportsVideoGrid"></div></div>
   <div class="notice" style="text-align:left"><a href="https://sportscore.com/" rel="dofollow" target="_blank" style="color:var(--lime);text-decoration:none;font-weight:700">Powered by SportScore</a> · এখানে কেবল ডেটা ফিডে পাওয়া ম্যাচ দেখানো হবে। কোনো প্রতিযোগিতার কভারেজ নিশ্চিত না হলে সেটিকে সমর্থিত বলা হবে না।</div>
 </section>
 <section class="section" id="myUploadedVideos" data-category="admin-uploads">
@@ -398,6 +417,14 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
     <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube.com/embed/videoseries?list=UUGBzBkV-MinlBvHBzZawfLQ" title="ইংরেজি সিনেমা — Movie Central" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">ইংরেজি সিনেমা — Movie Central</div><p class="video-meta">VA Media · লাইসেন্সকৃত পূর্ণদৈর্ঘ্য সিনেমা</p></article>
   </div>
 </section>
+<section class="section" data-category="entertainment" id="adminEntertainmentSection">
+  <div class="section-head"><div><div class="eyebrow">ADMIN PUBLISHED</div><h2>✨ Entertainment</h2></div></div>
+  <div class="video-grid horizontal-video-shelf" id="adminEntertainmentGrid"><p class="video-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div>
+</section>
+<section class="section" data-category="events" id="adminEventsSection">
+  <div class="section-head"><div><div class="eyebrow">ADMIN PUBLISHED</div><h2>🎤 Live Events</h2></div></div>
+  <div class="video-grid horizontal-video-shelf" id="adminEventsGrid"><p class="video-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div>
+</section>
 <section class="section" id="publishedVideos"><div class="section-head"><div><div class="eyebrow">WATCH ON SJP Entertainment</div><h2>সাম্প্রতিক প্রকাশিত ভিডিও</h2></div></div><div id="publishedList" class="content-grid"><p class="poster-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div></section>
 <p class="notice">SJP Entertainment-তে তৃতীয় পক্ষের ভিডিও সংশ্লিষ্ট প্রকাশকের অফিসিয়াল YouTube চ্যানেল থেকে এমবেড করা হয়। ভিডিওর প্রাপ্যতা, অঞ্চলভিত্তিক সীমাবদ্ধতা ও এমবেড অনুমতি মূল প্রকাশকের নিয়ন্ত্রণে; SJP Entertainment-তে ব্যবহারকারীর ভিডিও অ্যাডমিন অনুমোদনের পর প্রকাশিত হয়।</p>
 
@@ -413,7 +440,8 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   'movies':['movies','movie','সিনেমা'],
   'music':['music','মিউজিক'],
   'sports':['sports','sport','খেলাধুলা'],
-  'events':['live events','events','ইভেন্ট']
+  'events':['live events','events','ইভেন্ট'],
+  'entertainment':['entertainment','বিনোদন']
  };
  const makeCard=item=>{
   const card=document.createElement('article');card.className='admin-published-video video-card';
@@ -441,6 +469,33 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   }
   const published=document.getElementById('publishedList');if(published){published.replaceChildren();for(const item of items){const a=document.createElement('a');a.className='poster';a.href='./watch.html?id='+encodeURIComponent(item.id);a.style.textDecoration='none';a.style.color='inherit';const art=document.createElement('div');art.className='poster-art';if(item.thumbnail_url){const img=document.createElement('img');img.src=API+item.thumbnail_url;img.alt='';img.loading='lazy';img.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:14px';art.append(img);}else{const icon=document.createElement('span');icon.textContent='▶';art.append(icon);}const tag=document.createElement('b');tag.className='tag';tag.textContent=item.category||'VIDEO';art.append(tag);const title=document.createElement('div');title.className='poster-title';title.textContent=item.title;const meta=document.createElement('p');meta.className='poster-meta';meta.textContent=(item.language||'বাংলা')+' · 👁 '+(item.view_count||0);a.append(art,title,meta);published.append(a);}}
  }
+ const makeYouTubeCard=item=>{
+  const card=document.createElement('article');card.className='video-card';card.dataset.videoId=item.id;
+  const frame=document.createElement('div');frame.className='video-frame';
+  const iframe=document.createElement('iframe');iframe.src='https://www.youtube.com/embed/'+encodeURIComponent(item.id);iframe.title=item.title||'YouTube video';iframe.loading='lazy';iframe.referrerPolicy='strict-origin-when-cross-origin';iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;frame.append(iframe);
+  const title=document.createElement('div');title.className='video-title';title.textContent=item.title||'ভিডিও';
+  const meta=document.createElement('p');meta.className='video-meta';meta.textContent=item.source||'YouTube · স্বয়ংক্রিয় ফিড';
+  card.append(frame,title,meta);return card;
+ };
+ const injectFeed=(root,items)=>{
+  if(!root||!Array.isArray(items))return;
+  const existing=new Set([...root.querySelectorAll('[data-video-id]')].map(x=>x.dataset.videoId));
+  const fresh=items.filter(x=>x.id&&!existing.has(x.id));
+  for(let i=fresh.length-1;i>=0;i--)root.prepend(makeYouTubeCard(fresh[i]));
+ };
+ async function loadYouTubeFeeds(){
+  const response=await fetch('./data/youtube-feeds.json?ts='+Date.now(),{cache:'no-store',headers:{Accept:'application/json'}});
+  if(!response.ok)throw Error('YouTube RSS snapshot HTTP '+response.status);
+  const data=await response.json(),categories=data.categories||{};
+  injectFeed(document.querySelector('#discover .video-grid'),categories.highlights?.items);
+  injectFeed(document.querySelector('.section[data-category="natok"] .video-grid'),categories.natok?.items);
+  injectFeed(document.querySelector('.section[data-category="movies"] .video-grid'),categories.movies?.items);
+  injectFeed(document.getElementById('obiramLatestVideos'),data.own_channel?.items);
+  const own=data.own_channel?.items||[];
+  const ownRoot=document.getElementById('obiramLatestVideos');
+  if(ownRoot&&!own.length)ownRoot.textContent='চ্যানেলের সর্বশেষ ভিডিও ফিড এখন পাওয়া যাচ্ছে না। সরাসরি চ্যানেল খুলুন।';
+ }
+ loadYouTubeFeeds().catch(error=>console.warn('Automated YouTube feeds unavailable; existing video cards remain:',error));
  load().catch(error=>{console.warn('Admin-published category feed unavailable:',error);if(shelf)shelf.textContent='প্রকাশিত ভিডিও ফিড এখন পাওয়া যাচ্ছে না।';});
 })();
 </script>
