@@ -433,12 +433,31 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
    const obj=root?.match&&typeof root.match==='object'?{...root,...root.match}:root;
    return obj&&typeof obj==='object'?{...base,...obj,_detail:obj}:base;
  };
- const scoreStoreKey='sjp-entertainment-live-score-cache-v3';
+ const scoreStoreKey='sjp-entertainment-live-score-cache-v4';
  const scoreStore=(()=>{try{return JSON.parse(localStorage.getItem(scoreStoreKey)||'{}')}catch{return {}}})();
  const saveScoreCache=()=>{try{localStorage.setItem(scoreStoreKey,JSON.stringify(scoreStore))}catch{}};
 
  const scModal=document.getElementById('cricketScoreModal'),scTitle=document.getElementById('scoreMatchTitle'),scMeta=document.getElementById('scoreMatchMeta'),scSummary=document.getElementById('scoreMatchSummary'),scInnings=document.getElementById('scoreInnings'),scTimeline=document.getElementById('scoreTimeline'),scUpdated=document.getElementById('scoreUpdated');let scSelected=null,scTimer=null,scBusy=false;
- const scRoot=d=>{let x=d;for(let i=0;i<4;i++){const child=x?.data??x?.response??x?.result;if(!child||typeof child!=='object'||child===x)break;x={...x,...child}}return x?.match&&typeof x.match==='object'?{...x,...x.match}:x},scArr=(...a)=>{const found=a.find(Array.isArray);if(found)return found;const obj=a.find(v=>v&&typeof v==='object');return obj?Object.values(obj).filter(v=>v&&typeof v==='object'):[]},scVal=(o,...ks)=>{for(const k of ks){const v=o?.[k];if(v!==undefined&&v!==null&&v!==''&&typeof v!=='object')return String(v)}return ''},scLabel=o=>scVal(o,'name','full_name','short_name','title','player_name')||'—';
+ const scRoot=d=>{let x=d;for(let i=0;i<4;i++){const child=x?.data??x?.response??x?.result;if(!child||typeof child!=='object'||child===x)break;x={...x,...child}}return x?.match&&typeof x.match==='object'?{...x,...x.match}:x},scArr=(...a)=>{const found=a.find(Array.isArray);if(found)return found;const obj=a.find(v=>v&&typeof v==='object');return obj?Object.values(obj).filter(v=>v&&typeof v==='object'):[]},scVal=(o,...ks)=>{for(const k of ks){const v=o?.[k];if(v!==undefined&&v!==null&&v!==''&&typeof v!=='object')return String(v)}return ''},
+ const scLabel=o=>{
+   const bad=v=>!v||/^(unknown|undefined|null|n\/?a|tbd|none|-)$/i.test(String(v).trim());
+   const direct=['full_name','player_name','display_name','known_as','short_name','name','title'].map(k=>clean(o?.[k])).find(v=>!bad(v));
+   if(direct)return direct;
+   const nestedKeys=['player','batsman','batter','bowler','athlete','person','cricketer','participant','member','profile','details'];
+   for(const k of nestedKeys){
+     const v=o?.[k];
+     if(typeof v==='string'&&!bad(clean(v)))return clean(v);
+     if(v&&typeof v==='object'){
+       const found=['full_name','player_name','display_name','known_as','short_name','name','title'].map(n=>clean(v[n])).find(x=>!bad(x));
+       if(found)return found;
+       for(const n of ['player','person','athlete','profile'])if(v[n]&&typeof v[n]==='object'){
+         const deep=['full_name','player_name','display_name','known_as','short_name','name','title'].map(z=>clean(v[n][z])).find(x=>!bad(x));
+         if(deep)return deep;
+       }
+     }
+   }
+   return '';
+ };
  const scAdd=(p,t,c,v)=>{const n=document.createElement(t);if(c)n.className=c;n.textContent=v??'';p.append(n);return n},scSection=(p,t)=>{const n=scAdd(p,'section','score-block','');scAdd(n,'h3','',t);return n};
  const scTable=(p,heads,rows)=>{const w=scAdd(p,'div','score-table-wrap',''),t=document.createElement('table');t.className='score-table';const h=document.createElement('thead'),hr=document.createElement('tr');heads.forEach(x=>scAdd(hr,'th','',x));h.append(hr);t.append(h);const b=document.createElement('tbody');rows.forEach(row=>{const tr=document.createElement('tr');row.forEach(x=>scAdd(tr,'td','',x||'—'));b.append(tr)});t.append(b);w.append(t)};
  const scBatTable=(p,players)=>{
