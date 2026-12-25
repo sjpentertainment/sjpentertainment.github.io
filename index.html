@@ -252,6 +252,32 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
  .hero-title{font-size:clamp(15px,4.2vw,21px)!important;line-height:1.2!important;margin-bottom:6px!important}
  .hero-tagline{font-size:clamp(34px,8.2vw,46px)!important;line-height:1.2!important}
 }
+
+/* Slogan: distinct entertainment and sports colors, platform phrase in magenta */
+.hero-tagline{
+  display:flex!important;flex-wrap:wrap;align-items:baseline;gap:0 .22em;
+  background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;
+  color:#fff!important;-webkit-text-stroke:0!important;text-shadow:0 2px 8px #260014a8!important;
+}
+.hero-tagline span{display:inline-block}
+.hero-tagline .tag-entertainment{
+  background:linear-gradient(100deg,#69e5ff 0%,#b5f4ff 45%,#ffe28a 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:.35px #e9fbff;
+}
+.hero-tagline .tag-join{color:#fff!important;-webkit-text-stroke:0!important}
+.hero-tagline .tag-sports{
+  background:linear-gradient(100deg,#a7ffb5 0%,#45e0b0 48%,#70d8ff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:.35px #effff5;
+}
+.hero-tagline .tag-platform{
+  background:linear-gradient(100deg,#ff9acb 0%,#ff42a1 48%,#e60072 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:.45px #ffe4f1;
+  text-shadow:0 2px 0 #8b164d,0 4px 9px #28001499;
+}
+
 </style>
 <link rel="stylesheet" href="./cricket-scorecard.css?v=1">
 <link rel="stylesheet" href="./mobile-responsive.css?v=1">
@@ -265,7 +291,7 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
 <div id="searchPanel" hidden style="margin:-12px 0 18px"><input id="siteSearch" type="search" placeholder="খেলা, নাটক, সিনেমা খুঁজুন..." aria-label="কনটেন্ট খুঁজুন" style="width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;color:#17243a;font:inherit;box-shadow:0 4px 16px #20334a0a"></div>
 <section class="hero">
   <img class="hero-art hero-composite" src="https://sjp-technologies.github.io/sjp-play/file_000000009e6c9208946e3188add432b2.png" alt="ক্রিকেট, ফুটবল, বাংলা নাটক ও সিনেমার সমন্বিত বিনোদনচিত্র" fetchpriority="high">
-  <div class="hero-copy"><h1 class="hero-title" aria-label="খেলা, নাটক, সিনেমা ও গান"><span>খেলা, নাটক,</span><span class="hero-title-accent">সিনেমা ও গান</span></h1><div class="hero-tagline">বিনোদন ও খেলাধুলা সব একই প্লাটফর্মে</div><p>লাইভ স্পোর্টস, সেরা হাইলাইটস, বাংলা নাটক ও সিনেমা—আপনার পছন্দের বিনোদন, এক অভিজ্ঞতায়।</p><div class="actions"><button class="primary" onclick="document.querySelector('#live').scrollIntoView({behavior:'smooth'})">▶ এখনই দেখুন</button><button class="secondary" onclick="document.querySelector('#discover').scrollIntoView({behavior:'smooth'})">এক্সপ্লোর করুন</button></div></div>
+  <div class="hero-copy"><h1 class="hero-title" aria-label="খেলা, নাটক, সিনেমা ও গান"><span>খেলা, নাটক,</span><span class="hero-title-accent">সিনেমা ও গান</span></h1><div class="hero-tagline" aria-label="বিনোদন ও খেলাধুলা সব একই প্লাটফর্মে"><span class="tag-entertainment">বিনোদন</span> <span class="tag-join">ও</span> <span class="tag-sports">খেলাধুলা</span> <span class="tag-platform">সব একই প্লাটফর্মে</span></div><p>লাইভ স্পোর্টস, সেরা হাইলাইটস, বাংলা নাটক ও সিনেমা—আপনার পছন্দের বিনোদন, এক অভিজ্ঞতায়।</p><div class="actions"><button class="primary" onclick="document.querySelector('#live').scrollIntoView({behavior:'smooth'})">▶ এখনই দেখুন</button><button class="secondary" onclick="document.querySelector('#discover').scrollIntoView({behavior:'smooth'})">এক্সপ্লোর করুন</button></div></div>
 </section>
 <nav class="chips" aria-label="Categories"><button class="chip active" data-filter="all">For You</button><button class="chip" data-filter="sports">🏆 Sports</button><button class="chip" data-filter="highlights">Highlights</button><button class="chip" data-filter="natok">বাংলা নাটক</button><button class="chip" data-filter="movies">Movies</button><button class="chip" data-filter="music">Music</button><button class="chip" data-filter="events">Live Events</button></nav>
 <section class="section" id="obiramChannel" aria-label="SJP-এর নিজস্ব YouTube চ্যানেল">
