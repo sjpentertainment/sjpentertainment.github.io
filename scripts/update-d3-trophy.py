@@ -82,10 +82,11 @@ def extract_scorecard(tree, detail_text):
     batting=extract_section_rows(tokens,"Batters","Extras",5)
     bowling=extract_section_rows(tokens,"Bowlers","Latest News",6)
     def label_range(a,b):
-        i=next((i for i,t in enumerate(tokens) if isinstance(t,str) and t.lower()==a.lower()),-1)
+        i=find_phrase(tokens,a)
         if i<0:return []
-        j=next((j for j in range(i+1,len(tokens)) if isinstance(tokens[j],str) and tokens[j].lower()==b.lower()),len(tokens))
-        return tokens[i+1:j]
+        j=find_phrase(tokens,b,i+1)
+        if j<0:j=len(tokens)
+        return tokens[i+len(a.split()):j]
     ex=label_range("Extras","Total")
     total=label_range("Total","DID NOT BAT")
     dnb=label_range("DID NOT BAT","FALL OF WICKETS")
