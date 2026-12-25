@@ -50,11 +50,19 @@ def score_tokens(node, out):
         if isinstance(child,Node): score_tokens(child,out)
         elif str(child).strip(): out.extend(str(child).split())
 
+def find_phrase(tokens, phrase, start=0):
+    words=phrase.lower().split()
+    for i in range(start,len(tokens)-len(words)+1):
+        if all(isinstance(tokens[i+j],str) and tokens[i+j].lower()==word for j,word in enumerate(words)):
+            return i
+    return -1
+
 def extract_section_rows(tokens, start_label, end_label, numeric_count):
-    start=next((i for i,t in enumerate(tokens) if isinstance(t,str) and t.lower()==start_label.lower()),-1)
+    start=find_phrase(tokens,start_label)
     if start<0:return []
-    end=next((i for i in range(start+1,len(tokens)) if isinstance(tokens[i],str) and tokens[i].lower()==end_label.lower()),len(tokens))
-    section=tokens[start+1:end]
+    end=find_phrase(tokens,end_label,start+1) if end_label else -1
+    if end<0:end=len(tokens)
+    section=tokens[start+len(start_label.split()):end]
     anchors=[i for i,t in enumerate(section) if isinstance(t,dict) and "a" in t]
     rows=[]
     for n,pos in enumerate(anchors):
@@ -64,7 +72,6 @@ def extract_section_rows(tokens, start_label, end_label, numeric_count):
         if len(nums)<numeric_count:continue
         vals=nums[-numeric_count:]
         dismissal=" ".join(str(t) for t in part if isinstance(t,str))
-        # Numeric score columns are at the end; retain all text before those columns as dismissal.
         tail=" ".join(vals)
         if tail and dismissal.endswith(tail):dismissal=dismissal[:-len(tail)].strip()
         rows.append({"name":section[pos]["a"],"dismissal":dismissal or "—","values":vals})
