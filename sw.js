@@ -1,4 +1,4 @@
-const CACHE='sjp-entertainment-shell-v8';
+const CACHE='sjp-entertainment-shell-v9';
 const CORE=['./','./index.html','./upload.html','./manifest.webmanifest','./icon.svg','./data/published-videos.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
