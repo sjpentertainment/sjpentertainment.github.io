@@ -144,6 +144,9 @@ for item in matches:
         detail=get(item["url"])
         detail_tree=Tree();detail_tree.feed(detail)
         detail_text=re.sub(r"\s+"," ",detail_tree.root.text()).strip()
+        scorecard=extract_scorecard(detail_tree,detail_text)
+        if scorecard:item["scorecard"]=scorecard
+        else:print("No detailed scorecard parsed for match",item["number"])
         pair_score=re.search(r"\bLIVE\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s*\(\s*(\d{1,2}(?:\.\d)?)\s*\)",detail_text,re.I)
         one_score=re.search(r"\bLIVE\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s*\(\s*(\d{1,2}(?:\.\d)?)\s*\)",detail_text,re.I)
         target=re.search(r"([A-Z]{2,4})\s+need\s+(\d+)\s+runs\s+in\s+(\d+)\s+balls",detail_text,re.I)
