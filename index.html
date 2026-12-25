@@ -674,11 +674,11 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
      if(good.length){
        render(selected);
        if((selected==='popular'||selected==='bangladesh')&&!all.some(x=>x.sport.sport==='cricket'&&isLive(x.m)&&!isFinished(x.m)))await loadD3Fallback();
-       if(!all.length){
+       if(!all.length&&!host.querySelector('a[href="./d3-trophy.html"]')){
          const p=document.createElement('p');p.className='match';p.textContent='ডেটা উৎস থেকে এই মুহূর্তে কোনো ম্যাচের তথ্য পাওয়া যায়নি। পরে আবার চেষ্টা করুন।';host.replaceChildren(p);
        }
        // Never keep the visible match list waiting for enrichment calls.
-       enrichLiveMatches(all).then(()=>{all.sort((a,b)=>Number(isLive(b.m))-Number(isLive(a.m)));render(selected)}).catch(e=>console.warn('Score enrichment failed:',e));
+       enrichLiveMatches(all).then(()=>{all.sort((a,b)=>Number(isLive(b.m))-Number(isLive(a.m)));if(!host.querySelector('a[href="./d3-trophy.html"]'))render(selected)}).catch(e=>console.warn('Score enrichment failed:',e));
      }else{
        host.textContent='লাইভ ম্যাচের তথ্য পাওয়া যাচ্ছে না। SportScore সার্ভার থেকে নির্ধারিত সময়ের মধ্যে উত্তর আসেনি।';
        console.warn('SJP Entertainment sports feeds failed:',results);
