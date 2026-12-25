@@ -78,14 +78,14 @@ for item in matches:
     try:
         detail=get(item["url"])
         detail_tree=Tree();detail_tree.feed(detail)
-        detail_text=re.sub(r"\\s+"," ",detail_tree.root.text()).strip()
-        live_score=re.search(r"\\bLIVE\\s+([A-Z]{2,4})\\s+(\\d{1,3}/\\d{1,2}\\*?)\\s*\\((\\d{1,2}(?:\\.\\d)?)\\)",detail_text,re.I)
+        detail_text=re.sub(r"\s+"," ",detail_tree.root.text()).strip()
+        live_score=re.search(r"\bLIVE\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\\*?)\s*\\((\d{1,2}(?:\\.\d)?)\\)",detail_text,re.I)
         if live_score:
             item["live_score"]=live_score.group(1).upper()+" "+live_score.group(2)+" ("+live_score.group(3)+" ov)"
         title_match=re.search(r"<title[^>]*>(.*?)</title>",detail,re.I|re.S)
         if title_match:
             title=html_lib.unescape(re.sub(r"<[^>]+>"," ",title_match.group(1)))
-            title=re.sub(r"\\s+"," ",title).strip()
+            title=re.sub(r"\s+"," ",title).strip()
             if title and len(title)>12 and item["status"]=="COMPLETED":
                 item["summary"]=title
         if item["status"]=="LIVE" and not item.get("live_score"):
