@@ -146,7 +146,11 @@ for item in matches:
         detail_text=re.sub(r"\s+"," ",detail_tree.root.text()).strip()
         scorecard=extract_scorecard(detail_tree,detail_text)
         if scorecard:item["scorecard"]=scorecard
-        else:print("No detailed scorecard parsed for match",item["number"])
+        else:
+            print("No detailed scorecard parsed for match",item["number"],"visible_text_has_batters",("Batters" in detail_text),"raw_marker",detail.find("Batters"))
+            for marker in ["Batters","batting","scorecard","Anisul Islam"]:
+                pos=detail.lower().find(marker.lower())
+                if pos>=0:print("RAW",marker,detail[max(0,pos-250):pos+900][:1150])
         pair_score=re.search(r"\bLIVE\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s*\(\s*(\d{1,2}(?:\.\d)?)\s*\)",detail_text,re.I)
         one_score=re.search(r"\bLIVE\s+([A-Z]{2,4})\s+(\d{1,3}/\d{1,2}\*?)\s*\(\s*(\d{1,2}(?:\.\d)?)\s*\)",detail_text,re.I)
         target=re.search(r"([A-Z]{2,4})\s+need\s+(\d+)\s+runs\s+in\s+(\d+)\s+balls",detail_text,re.I)
