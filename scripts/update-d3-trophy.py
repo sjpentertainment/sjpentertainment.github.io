@@ -62,8 +62,8 @@ def find_phrase(tokens, phrase, start=0):
 def resolve_player_name(anchor):
     # Prefer the source's own player-profile link and Full Name field.
     for key in ("data-player-name","aria-label","title","alt"):
-        value=re.sub(r"\\s+"," ",str(anchor.get(key,""))).strip()
-        if value and not re.fullmatch(r"[*\\-—.\\s]+",value):return value
+        value=re.sub(r"\s+"," ",str(anchor.get(key,""))).strip()
+        if value and not re.fullmatch(r"[*\-—.\s]+",value):return value
     href=anchor.get("href","")
     if not href:return ""
     if href.startswith("/"):href="https://khelnow.com"+href
@@ -78,8 +78,8 @@ def resolve_player_name(anchor):
                 if isinstance(token,str) and re.search(r"[A-Za-z]",token):
                     # Full names may be split into adjacent text tokens.
                     break
-            plain=re.sub(r"\\s+"," ",pt.root.text())
-            match=re.search(r"Full Name\\s+(.+?)\\s+Date of Birth",plain,re.I)
+            plain=re.sub(r"\s+"," ",pt.root.text())
+            match=re.search(r"Full Name\s+(.+?)\s+Date of Birth",plain,re.I)
             if match:return html_lib.unescape(match.group(1)).strip()
     except Exception as exc:
         print("Player profile lookup failed",href,str(exc))
@@ -99,13 +99,13 @@ def extract_section_rows(tokens, start_label, end_label, numeric_count):
         part=section[pos+1:stop]
         nums=[str(t) for t in part if isinstance(t,str) and re.fullmatch(r"\d+(?:\.\d+)?",t)]
         if len(nums)<numeric_count:continue
-        player_label=re.sub(r"\\s*\\*+$","",section[pos].get("a","")).strip()
-        if not player_label or re.fullmatch(r"[*\\-—.\\s]+",player_label):
+        vals=nums[-numeric_count:]
+        player_label=re.sub(r"\s*\*+$","",section[pos].get("a","")).strip()
+        if not player_label or re.fullmatch(r"[*\-—.\s]+",player_label):
             player_label=resolve_player_name(section[pos])
-        if not player_label or re.fullmatch(r"[*\\-—.\\s]+",player_label):
+        if not player_label or re.fullmatch(r"[*\-—.\s]+",player_label):
             print("Player name unresolved; retaining stats row",section[pos].get("href",""),vals)
             player_label="নাম সংগ্রহ করা যায়নি"
-        vals=nums[-numeric_count:]
         dismissal=" ".join(str(t) for t in part if isinstance(t,str))
         tail=" ".join(vals)
         if tail and dismissal.endswith(tail):dismissal=dismissal[:-len(tail)].strip()
