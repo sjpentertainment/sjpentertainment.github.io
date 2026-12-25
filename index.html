@@ -369,7 +369,7 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   <div class="notice" style="text-align:left"><a href="https://sportscore.com/" rel="dofollow" target="_blank" style="color:var(--lime);text-decoration:none;font-weight:700">Powered by SportScore</a> · এখানে কেবল ডেটা ফিডে পাওয়া ম্যাচ দেখানো হবে। কোনো প্রতিযোগিতার কভারেজ নিশ্চিত না হলে সেটিকে সমর্থিত বলা হবে না।</div>
 </section>
 <section class="section" id="myUploadedVideos" data-category="admin-uploads">
-  <div class="section-head"><div><div class="eyebrow">YOUR VIDEOS · ADMIN PUBLISHED</div><h2>🎬 আমাদের আপলোড করা ভিডিও</h2></div><a class="see-all" href="./admin.html">ভিডিও পরিচালনা ↗</a></div>
+  <div class="section-head"><div><div class="eyebrow">YOUR VIDEOS · ADMIN PUBLISHED</div><h2>Exclusive Videos</h2></div><a class="see-all" href="./admin.html">ভিডিও পরিচালনা ↗</a></div>
   <div class="video-grid" id="myUploadedVideoGrid"><p class="video-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div>
 </section>
 <section class="section" id="discover" data-category="highlights">
@@ -425,7 +425,6 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   <div class="section-head"><div><div class="eyebrow">ADMIN PUBLISHED</div><h2>🎤 Live Events</h2></div></div>
   <div class="video-grid horizontal-video-shelf" id="adminEventsGrid"><p class="video-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div>
 </section>
-<section class="section" id="publishedVideos"><div class="section-head"><div><div class="eyebrow">WATCH ON SJP Entertainment</div><h2>সাম্প্রতিক প্রকাশিত ভিডিও</h2></div></div><div id="publishedList" class="content-grid"><p class="poster-meta">প্রকাশিত ভিডিও লোড হচ্ছে…</p></div></section>
 <p class="notice">SJP Entertainment-তে তৃতীয় পক্ষের ভিডিও সংশ্লিষ্ট প্রকাশকের অফিসিয়াল YouTube চ্যানেল থেকে এমবেড করা হয়। ভিডিওর প্রাপ্যতা, অঞ্চলভিত্তিক সীমাবদ্ধতা ও এমবেড অনুমতি মূল প্রকাশকের নিয়ন্ত্রণে; SJP Entertainment-তে ব্যবহারকারীর ভিডিও অ্যাডমিন অনুমোদনের পর প্রকাশিত হয়।</p>
 
 <script>
@@ -467,7 +466,7 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
    const key=norm(section.closest('.section')?.dataset.category);const itemsForCategory=items.filter(x=>belongs(x,key));
    if(itemsForCategory.length){const cards=itemsForCategory.map(makeCard);for(let i=cards.length-1;i>=0;i--)section.prepend(cards[i]);}
   }
-  const published=document.getElementById('publishedList');if(published){published.replaceChildren();for(const item of items){const a=document.createElement('a');a.className='poster';a.href='./watch.html?id='+encodeURIComponent(item.id);a.style.textDecoration='none';a.style.color='inherit';const art=document.createElement('div');art.className='poster-art';if(item.thumbnail_url){const img=document.createElement('img');img.src=API+item.thumbnail_url;img.alt='';img.loading='lazy';img.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:14px';art.append(img);}else{const icon=document.createElement('span');icon.textContent='▶';art.append(icon);}const tag=document.createElement('b');tag.className='tag';tag.textContent=item.category||'VIDEO';art.append(tag);const title=document.createElement('div');title.className='poster-title';title.textContent=item.title;const meta=document.createElement('p');meta.className='poster-meta';meta.textContent=(item.language||'বাংলা')+' · 👁 '+(item.view_count||0);a.append(art,title,meta);published.append(a);}}
+
  }
  const makeYouTubeCard=item=>{
   const card=document.createElement('article');card.className='video-card';card.dataset.videoId=item.id;
