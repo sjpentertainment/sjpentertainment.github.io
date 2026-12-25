@@ -261,9 +261,19 @@ def extract_crictime_innings(html, matchup):
             if field_at<0:field_at=find_phrase(tokens,"Partnerships",fow_at+1)
             if field_at<0:field_at=len(tokens)
             fow=" ".join(str(t) for t in tokens[fow_at+len("Fall of wickets:".split()):field_at] if isinstance(t,str)).strip()
+        partnership_rows=[]
+        part_at=find_phrase(tokens,"Partnerships "+team+" Innings: partnerships",bowl_at)
+        if part_at>=0:
+            against_at=find_phrase(tokens,"Batter against bowler",part_at+1)
+            if against_at<0:against_at=find_phrase(tokens,"Runs per over wicket",part_at+1)
+            if against_at<0:against_at=len(tokens)
+            part_text=" ".join(str(t) for t in tokens[part_at+len(("Partnerships "+team+" Innings: partnerships").split()):against_at] if isinstance(t,str))
+            pattern=re.compile(r"(\d+(?:st|nd|rd|th)(?:\s+\(unbroken\))?)\s+(.+?)\s+and\s+(.+?)\s+(\d+)\s+(\d+)")
+            for pm in pattern.finditer(part_text):
+                partnership_rows.append({"wicket":pm.group(1),"batter_one":pm.group(2).strip(),"batter_two":pm.group(3).strip(),"runs":pm.group(4),"balls":pm.group(5)})
         innings.append({"team":team,"score":score,"overs":overs,"total":score,
                         "batting":batting,"bowling":[{"name":x["name"],"profile_url":x["profile_url"],"overs":x["overs"],"maidens":x["maidens"],"runs":x["bowling_runs"],"wickets":x["wickets"],"dots":x["dots"],"economy":x["economy"]} for x in bowling],
-                        "extras":extras,"extras_detail":extras_detail,"did_not_bat":dnb,"fall_of_wickets":fow,"partnerships":[]})
+                        "extras":extras,"extras_detail":extras_detail,"did_not_bat":dnb,"fall_of_wickets":fow,"partnerships":partnership_rows})
     if len(innings)>1:
         glance=find_phrase(tokens,"Innings at a glance")
         if glance>=0:
