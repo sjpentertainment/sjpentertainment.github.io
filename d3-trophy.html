@@ -14,7 +14,8 @@ h2{font-size:21px;margin:26px 0 12px}.card{background:#fff;border:1px solid var(
 .summary{font-weight:750;line-height:1.65;margin:12px 0}.muted{color:var(--muted);font-size:13px}.source{font-size:12px;color:var(--muted);line-height:1.6}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid .card{margin:0}.empty{background:#fff;border:1px dashed var(--line);padding:20px;border-radius:15px;color:var(--muted)}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.wrap{padding:16px 13px 40px}.hero{padding:22px}}
-</style></head><body><main class="wrap">
+</style><link rel="stylesheet" href="./cricket-scorecard.css?v=1">
+</head><body><main class="wrap">
 <header class="top"><a class="brand" href="./index.html">▶ SJP Entertainment</a><a class="btn" href="./index.html">← হোম</a></header>
 <section class="hero"><div class="eyebrow">BANGLADESH DOMESTIC CRICKET · LIVE MATCH CENTRE</div><h1>🏏 D3 T20 Trophy 2026–27</h1>
 <p>ম্যাচের লাইভ অবস্থা, চলমান স্কোর, সম্পন্ন ফলাফল ও পরবর্তী সূচি—একই জায়গায়। ডেটা KhelNow-এর প্রকাশিত ম্যাচ তালিকা থেকে স্বয়ংক্রিয়ভাবে সংগ্রহ করা হয়।</p>
@@ -23,11 +24,20 @@ h2{font-size:21px;margin:26px 0 12px}.card{background:#fff;border:1px solid var(
 <section id="liveSection"><h2>🔴 এখন চলছে</h2><div id="liveList" class="grid"><div class="empty">ম্যাচের তথ্য আনা হচ্ছে…</div></div></section>
 <section><div class="row"><h2>ফলাফল ও পরবর্তী ম্যাচ</h2></div><nav class="toolbar" aria-label="Match filter"><button class="active" data-filter="ALL">সব ম্যাচ</button><button data-filter="COMPLETED">ফলাফল</button><button data-filter="UPCOMING">আসন্ন</button><button data-filter="INTERRUPTED">স্থগিত/বাতিল</button></nav><div id="matchList" class="grid"><div class="empty">ম্যাচের তথ্য আনা হচ্ছে…</div></div></section>
 <section><h2>টুর্নামেন্ট তথ্য</h2><div class="grid">
-<div class="card"><strong>পয়েন্ট টেবিল</strong><p class="muted">সর্বশেষ অবস্থান ও নেট রান রেট</p><a class="btn" href="https://khelnow.com/cricket/competition/d3-t20-trophy-1592/points-table" target="_blank" rel="noopener">পয়েন্ট টেবিল ↗</a></div>
-<div class="card"><strong>খেলোয়াড় পরিসংখ্যান</strong><p class="muted">রান, উইকেট ও পারফরম্যান্স</p><a class="btn" href="https://khelnow.com/cricket/competition/d3-t20-trophy-1592/stats" target="_blank" rel="noopener">পরিসংখ্যান ↗</a></div>
+<div class="card"><strong>পয়েন্ট টেবিল</strong><p class="muted">সর্বশেষ অবস্থান ও নেট রান রেট</p><span class="btn">পয়েন্ট টেবিলের ডেটা সংযুক্ত হলে এখানে দেখাবে</span></div>
+<div class="card"><strong>খেলোয়াড় পরিসংখ্যান</strong><p class="muted">রান, উইকেট ও পারফরম্যান্স</p><span class="btn">খেলোয়াড় পরিসংখ্যানের ডেটা সংযুক্ত হলে এখানে দেখাবে</span></div>
 </div></section>
-<p class="source">ডেটা উৎস: KhelNow-এর প্রকাশিত D3 T20 Trophy ম্যাচ তালিকা ও ম্যাচ পেজ। GitHub Actions প্রতি ৫ মিনিটে ডেটা সংগ্রহ করে; পেজ প্রতি ৪৫ সেকেন্ডে নতুন ডেটা পরীক্ষা করে। উৎস সাময়িকভাবে অনুপলব্ধ হলে শেষ সফল ডেটা রাখা হয়—পুরোনো স্কোরকে নতুন লাইভ স্কোর হিসেবে দেখানো হয় না।</p>
+<p class="source">ডেটা উৎস: প্রকাশিত ম্যাচ ফিড। স্কোরকার্ডে কেবল যাচাইকৃত ফিড-তথ্য দেখানো হবে; অনুপস্থিত ব্যাটিং/বোলিং পরিসংখ্যান অনুমান করে দেখানো হবে না।</p>
 </main>
+<div id="d3ScoreModal" class="d3-score-modal" aria-hidden="true"><section class="d3-score-page"><header class="row"><div><div class="eyebrow">SJP ENTERTAINMENT · CRICKET CENTRE</div><h2 id="d3ScoreTitle" style="margin:6px 0">ম্যাচ স্কোরকার্ড</h2></div><button class="btn" id="d3ScoreClose">← ফিরে যান</button></header><div id="d3ScoreMeta" class="muted"></div><div id="d3ScoreSummary" class="d3-score-summary"></div><div class="d3-score-section"><h3>ব্যাটিং</h3><p class="muted">এই ম্যাচের পূর্ণাঙ্গ ব্যাটিং তালিকা বর্তমান ডেটা ফিডে নেই। তথ্য পাওয়া গেলে এখানে ব্যাটসম্যান, রান, বল, চার, ছয় ও স্ট্রাইক রেট দেখানো হবে।</p></div><div class="d3-score-section"><h3>এক্সট্রা</h3><p class="muted">এক্সট্রার বিভাজন ফিডে পাওয়া যায়নি।</p></div><div class="d3-score-section"><h3>উইকেট পতন</h3><p class="muted">উইকেট পতনের বিস্তারিত ফিডে পাওয়া যায়নি।</p></div><div class="d3-score-section"><h3>বোলিং</h3><p class="muted">পূর্ণাঙ্গ বোলিং তালিকা বর্তমান ডেটা ফিডে নেই।</p></div><div class="d3-score-section"><h3>পার্টনারশিপ</h3><p class="muted">পার্টনারশিপের তথ্য ফিডে পাওয়া যায়নি।</p></div></section></div>
+<style>
+.d3-score-modal{display:none;position:fixed;inset:0;z-index:100;background:#300719dd;overflow:auto;padding:14px;backdrop-filter:blur(7px)}
+.d3-score-modal.open{display:block}.d3-score-page{max-width:850px;min-height:95vh;margin:auto;padding:20px;background:#fff8fb;border:1px solid #f0cbd9;border-radius:22px;color:#281522}
+.d3-score-page .eyebrow{color:#d6004d}.d3-score-summary{margin:16px 0;padding:20px;border-radius:18px;color:white;background:linear-gradient(120deg,#5a1232,#e60046 70%,#f12b83);font-weight:850;font-size:20px;line-height:1.7}
+.d3-score-section{margin:12px 0;padding:16px;border:1px solid #f0d3df;border-radius:16px;background:#fff;box-shadow:0 6px 18px #65132c0b}
+.d3-score-section h3{display:inline-flex;margin:0 0 10px;padding:8px 15px;border-radius:999px;background:linear-gradient(105deg,#e60046,#f12b83);color:white;font-size:13px}
+.d3-score-section p{line-height:1.6}@media(max-width:600px){.d3-score-page{padding:14px}.d3-score-modal{padding:7px}}
+</style>
 <script>
 const dataUrl='./data/d3-trophy-live.json';let matches=[],filter='ALL',busy=false;
 const $=id=>document.getElementById(id);
@@ -38,7 +48,11 @@ const matchup=m.matchup?'<div style="font-size:18px;font-weight:900;margin:12px 
 const score=m.live_score?'<div style="font-size:23px;font-weight:950;color:#d6004d;margin:8px 0">'+esc(m.live_score)+'</div>':'';
 const summary=status==='LIVE'&&m.live_score?'':('<div class="summary">'+esc(m.summary)+'</div>');
 const target=m.target_text?'<div class="muted" style="font-weight:800;margin:6px 0 12px">'+esc(m.target_text)+'</div>':'';
-return '<article class="card '+cls+'"><div class="row"><span class="badge '+b+'">'+badge+'</span><span class="muted">'+(m.number?'ম্যাচ '+m.number:'D3 T20')+'</span></div>'+matchup+score+target+summary+'<a class="btn" href="'+esc(m.url)+'" target="_blank" rel="noopener">সম্পূর্ণ স্কোরকার্ড ও বল-বাই-বল ↗</a></article>';}
+return '<article class="card '+cls+'"><div class="row"><span class="badge '+b+'">'+badge+'</span><span class="muted">'+(m.number?'ম্যাচ '+m.number:'D3 T20')+'</span></div>'+matchup+score+target+summary+'<button class="btn d3-open-score" data-match="'+esc(m.number)+'" type="button">SJP-তে সম্পূর্ণ স্কোরকার্ড দেখুন →</button></article>';}
+function openScore(m){$('d3ScoreTitle').textContent=m.matchup||'D3 T20 ম্যাচ';$('d3ScoreMeta').textContent=[m.status,m.match_state,m.summary].filter(Boolean).join(' · ');$('d3ScoreSummary').textContent=[m.matchup,m.live_score,m.target_text,m.summary].filter(Boolean).join(' — ')||'স্কোরের তথ্য পাওয়া যায়নি';$('d3ScoreModal').classList.add('open');$('d3ScoreModal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+function closeScore(){$('d3ScoreModal').classList.remove('open');$('d3ScoreModal').setAttribute('aria-hidden','true');document.body.style.overflow='';}
+$('d3ScoreClose').addEventListener('click',closeScore);$('d3ScoreModal').addEventListener('click',e=>{if(e.target===$('d3ScoreModal'))closeScore();});
+document.addEventListener('click',e=>{const b=e.target.closest('.d3-open-score');if(b){const m=matches.find(x=>String(x.number)===b.dataset.match);if(m)openScore(m);}});
 function render(){const live=matches.filter(m=>m.status==='LIVE');$('liveList').innerHTML=live.length?live.map(card).join(''):'<div class="empty">এই মুহূর্তে কোনো ম্যাচ লাইভ নেই। পরবর্তী সূচি নিচে দেখুন।</div>';
 const shown=matches.filter(m=>filter==='ALL'||m.status===filter);$('matchList').innerHTML=shown.length?shown.map(card).join(''):'<div class="empty">এই বিভাগে এখন কোনো ম্যাচ নেই।</div>';
 document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===filter));}
