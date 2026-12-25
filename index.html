@@ -616,6 +616,32 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
  function render(key){tabs.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.sportsCategory===key));const now=Date.now(),rows=all.filter(x=>{if(category(x)!==key&&!(key==='popular'&&(x.sport.sport==='cricket'||x.sport.sport==='football')))return false;if(!isLive(x.m)||isFinished(x.m))return false;const raw=pick(x.m?.time,x.m?.start_date,x.m?.startDate,x.m?.startTime,x.m?.start_time,x.m?.date,x.m?.utcDate,x.m?.dateTime,x.m?.kickoff,x.m?.start_at,x.m?.timestamp);if(!raw)return true;const stamp=typeof raw==='number'?(raw<1e12?raw*1000:raw):Date.parse(raw);if(!Number.isFinite(stamp))return false;return stamp>=now-5*24*60*60*1000&&stamp<=now+6*60*60*1000;});host.replaceChildren();const strip=document.createElement('div');strip.className='live-strip';let shown=0;rows.slice(0,50).forEach(x=>{const el=card(x.m,x.sport);if(el&&shown<30){strip.append(el);shown++;}});
    if(!shown){const p=document.createElement('p');p.className='match';p.textContent='এই মুহূর্তে কোনো লাইভ ম্যাচ নেই। খেলা শুরু হলে স্কোরসহ এখানে স্বয়ংক্রিয়ভাবে দেখানো হবে.';strip.append(p);}host.append(strip);}
  tabs.addEventListener('click',e=>{const b=e.target.closest('[data-sports-category]');if(b)render(b.dataset.sportsCategory);});
+ async function loadD3Fallback(){
+   try{
+     const res=await fetch('./data/d3-trophy-live.json?ts='+Date.now(),{cache:'no-store',headers:{Accept:'application/json'}});
+     if(!res.ok)throw Error('D3 feed HTTP '+res.status);
+     const data=await res.json(),rows=Array.isArray(data?.matches)?data.matches:[];
+     if(!rows.length)throw Error('D3 feed empty');
+     const live=rows.filter(x=>x.status==='LIVE');
+     const upcoming=rows.filter(x=>x.status==='UPCOMING').slice(0,2);
+     const chosen=live.length?live:upcoming;
+     host.replaceChildren();
+     const strip=document.createElement('div');strip.className='live-strip';
+     chosen.forEach(m=>{
+       const el=document.createElement('article');el.className='match';
+       const top=document.createElement('div');top.className='match-top';
+       const league=document.createElement('span');league.textContent='D3 T20 Trophy';
+       const state=document.createElement('span');state.className=live.length?'live-dot':'';state.textContent=live.length?'● LIVE · চলমান':'আসন্ন';top.append(league,state);
+       const title=document.createElement('div');title.style.cssText='font-weight:850;font-size:16px;margin:14px 0 8px';title.textContent=m.matchup||('ম্যাচ '+m.number);
+       const scoreText=document.createElement('div');scoreText.style.cssText='font-weight:900;color:var(--pink);font-size:19px;margin-bottom:7px';scoreText.textContent=m.live_score||m.summary||'স্কোর আপডেটের অপেক্ষায়';
+       const target=document.createElement('div');target.className='match-foot';target.textContent=m.target_text||('ম্যাচ '+m.number);
+       const link=document.createElement('a');link.href='./d3-trophy.html';link.className='see-all';link.style.cssText='display:inline-block;margin-top:12px';link.textContent='সম্পূর্ণ D3 ম্যাচ সেন্টার →';
+       el.append(top,title,scoreText,target,link);strip.append(el);
+     });
+     if(!chosen.length){const p=document.createElement('p');p.className='match';p.textContent='D3 ম্যাচ ফিডে বর্তমানে লাইভ ম্যাচ নেই।';strip.append(p);}
+     host.append(strip);
+   }catch(err){console.warn('D3 fallback unavailable:',err);host.textContent='লাইভ ম্যাচের তথ্য পাওয়া যাচ্ছে না। SportScore ও D3—দুই ডেটা ফিডেই সাময়িক সমস্যা হচ্ছে।';}
+ }
  let loadBusy=false,loadStarted=false;
  async function load(){
    if(loadBusy)return;
@@ -647,6 +673,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
      const selected=tabs.querySelector('.chip.active')?.dataset.sportsCategory||'popular';
      if(good.length){
        render(selected);
+       if((selected==='popular'||selected==='bangladesh')&&!all.some(x=>x.sport.sport==='cricket'&&isLive(x.m)&&!isFinished(x.m)))await loadD3Fallback();
        if(!all.length){
          const p=document.createElement('p');p.className='match';p.textContent='ডেটা উৎস থেকে এই মুহূর্তে কোনো ম্যাচের তথ্য পাওয়া যায়নি। পরে আবার চেষ্টা করুন।';host.replaceChildren(p);
        }
@@ -657,10 +684,8 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
        console.warn('SJP Entertainment sports feeds failed:',results);
      }
    }catch(e){
-     if(!loadStarted||!host.querySelector('.match')){
-       host.textContent='লাইভ ম্যাচের তথ্য পাওয়া যাচ্ছে না। সংযোগ বা SportScore ডেটা সার্ভারে সমস্যা হচ্ছে।';
-     }
      console.warn('SJP Entertainment sports feed timeout/error:',e);
+     await loadD3Fallback();
    }finally{loadBusy=false;loadStarted=true;}
  }
  load();setInterval(load,30000);
