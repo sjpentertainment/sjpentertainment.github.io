@@ -554,7 +554,7 @@ document.querySelectorAll('.nav-item').forEach(btn=>btn.addEventListener('click'
          }finally{clearTimeout(timer);}
        }catch(err){console.warn('SJP Entertainment match detail unavailable; retaining last score if cached:',id||slug,err);}
      }
-   }
+   }));
  }
  const matchStatus=m=>pick(m?.status_type,m?.status?.type,m?.status?.name,m?.status?.description,m?.status?.short,m?.status?.value,typeof m?.status==='string'?m.status:'',m?.match_status,m?.state,m?.statusText,m?.status_name).toLowerCase().replace(/[._-]+/g,' ').replace(/\s+/g,' ').trim();
  const isLive=m=>/\b(live|in progress|in play|playing|1st half|2nd half|first half|second half|innings?|break|halftime|half time|q[1-4]|period [1-4])\b|\b(?:1st|2nd|3rd|4th|first|second|third|fourth)\s+inn(?:ing)?s?\b/i.test(matchStatus(m));
