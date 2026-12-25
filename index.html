@@ -389,6 +389,7 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
     <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube.com/embed/vQ-Nh4MnHp8" title="নির্বাচিত মিউজিক ভিডিও" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">Obiram Bangla News 24 — মিউজিক ভিডিও</div><p class="video-meta">নিজস্ব YouTube চ্যানেল · অফিসিয়াল ভিডিও</p></article>
     <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube.com/embed/hOQGFf3Qj4o" title="মিউজিক ভিডিও" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">বাংলাদেশের ৪ গোল</div><p class="video-meta">YouTube · ভিডিও</p></article>
     <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube.com/embed/b_hlkSbZ1XM" title="মিউজিক ভিডিও" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">ফারহান আলী ওয়াহিদের অসাধারণ ড্রিবলিং</div><p class="video-meta">YouTube · ভিডিও</p></article>
+    <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube.com/embed/Kan0owkmT1I" title="আমাদের নতুন মিউজিক ভিডিও" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-title">আমাদের নতুন মিউজিক ভিডিও</div><p class="video-meta">নিজস্ব YouTube চ্যানেল · অফিসিয়াল ভিডিও</p></article>
   </div>
 </section>
 <section class="section" data-category="natok">
@@ -476,11 +477,11 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   const meta=document.createElement('p');meta.className='video-meta';meta.textContent=item.source||'YouTube · স্বয়ংক্রিয় ফিড';
   card.append(frame,title,meta);return card;
  };
- const injectFeed=(root,items)=>{
+ const injectFeed=(root,items,append=false)=>{
   if(!root||!Array.isArray(items))return;
   const existing=new Set([...root.querySelectorAll('[data-video-id]')].map(x=>x.dataset.videoId));
   const fresh=items.filter(x=>x.id&&!existing.has(x.id));
-  for(let i=fresh.length-1;i>=0;i--)root.prepend(makeYouTubeCard(fresh[i]));
+  for(let i=0;i<fresh.length;i++){if(append)root.append(makeYouTubeCard(fresh[i]));else root.prepend(makeYouTubeCard(fresh[fresh.length-1-i]));}
  };
  async function loadYouTubeFeeds(){
   const response=await fetch('./data/youtube-feeds.json?ts='+Date.now(),{cache:'no-store',headers:{Accept:'application/json'}});
@@ -489,7 +490,7 @@ body{background:radial-gradient(ellipse at 88% -8%,#ffe0eb 0,transparent 38%),va
   injectFeed(document.querySelector('#discover .video-grid'),categories.highlights?.items);
   injectFeed(document.querySelector('.section[data-category="natok"] .video-grid'),categories.natok?.items);
   injectFeed(document.querySelector('.section[data-category="movies"] .video-grid'),categories.movies?.items);
-  injectFeed(document.querySelector('.section[data-category="music"] .video-grid'),categories.music?.items);
+  injectFeed(document.querySelector('#featuredMusicVideo .video-grid'),categories.music?.items,true);
   injectFeed(document.querySelector('.section[data-category="entertainment"] .video-grid'),categories.entertainment?.items);
   injectFeed(document.querySelector('.section[data-category="events"] .video-grid'),categories.events?.items);
   injectFeed(document.getElementById('obiramLatestVideos'),data.own_channel?.items);
