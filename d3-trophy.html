@@ -34,7 +34,10 @@ const $=id=>document.getElementById(id);
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function card(m){const status=m.status||'UPCOMING',badge=status==='LIVE'?'🔴 LIVE':status==='COMPLETED'?'ফলাফল':status==='INTERRUPTED'?'স্থগিত/বাতিল':'আসন্ন';
 const cls=status==='LIVE'?'live':'',b=status==='COMPLETED'?'done':status==='UPCOMING'?'upcoming':'';
-return '<article class="card '+cls+'"><div class="row"><span class="badge '+b+'">'+badge+'</span><span class="muted">'+(m.number?m.number+'তম ম্যাচ':'D3 T20')+'</span></div><div class="summary">'+esc(m.summary)+'</div><a class="btn" href="'+esc(m.url)+'" target="_blank" rel="noopener">সম্পূর্ণ স্কোরকার্ড ও বল-বাই-বল ↗</a></article>';}
+const matchup=m.matchup?'<div style="font-size:18px;font-weight:900;margin:12px 0 4px">'+esc(m.matchup)+'</div>':'';
+const score=m.live_score?'<div style="font-size:23px;font-weight:950;color:#d6004d;margin:8px 0">'+esc(m.live_score)+'</div>':'';
+const summary=status==='LIVE'&&m.live_score?'':('<div class="summary">'+esc(m.summary)+'</div>');
+return '<article class="card '+cls+'"><div class="row"><span class="badge '+b+'">'+badge+'</span><span class="muted">'+(m.number?m.number+'তম ম্যাচ':'D3 T20')+'</span></div>'+matchup+score+summary+'<a class="btn" href="'+esc(m.url)+'" target="_blank" rel="noopener">সম্পূর্ণ স্কোরকার্ড ও বল-বাই-বল ↗</a></article>';}
 function render(){const live=matches.filter(m=>m.status==='LIVE');$('liveList').innerHTML=live.length?live.map(card).join(''):'<div class="empty">এই মুহূর্তে কোনো ম্যাচ লাইভ নেই। পরবর্তী সূচি নিচে দেখুন।</div>';
 const shown=matches.filter(m=>filter==='ALL'||m.status===filter);$('matchList').innerHTML=shown.length?shown.map(card).join(''):'<div class="empty">এই বিভাগে এখন কোনো ম্যাচ নেই।</div>';
 document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===filter));}
