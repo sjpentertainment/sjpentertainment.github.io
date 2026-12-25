@@ -1,0 +1,18 @@
+/* SJP Entertainment — permanent cricket scorecard system */
+:root{--sjp-cricket-red:#e60046;--sjp-cricket-pink:#f12b83}
+#cricketScoreModal{background:rgba(36,4,20,.88)!important;backdrop-filter:blur(8px)}
+#cricketScoreModal .score-page{background:#fff8fb!important;color:#281522!important;border:1px solid #f1c4d5!important}
+#cricketScoreModal .score-head{background:#fff8fbef!important;border-bottom:1px solid #f3d9e3}
+#cricketScoreModal .score-head .eyebrow{color:#d6004d}
+#cricketScoreModal .score-title{color:#321426}
+#cricketScoreModal .score-back{background:linear-gradient(110deg,#e60046,#f12b83)!important;color:#fff!important;border:0!important}
+#cricketScoreModal .score-meta{color:#806777}
+#cricketScoreModal .score-summary{background:linear-gradient(125deg,#5a1232,#e60046 72%,#f12b83)!important;border:0!important;color:#fff;box-shadow:0 12px 28px #e6004628}
+#cricketScoreModal .score-total{color:#fff!important}
+#cricketScoreModal .score-status{color:#ffe0eb!important}
+#cricketScoreModal .score-block{background:#fff!important;border:1px solid #f0d3df!important;border-radius:18px!important;box-shadow:0 6px 20px #65132c0c!important;color:#2c1a27}
+#cricketScoreModal .score-block h3{display:inline-flex;align-items:center;background:linear-gradient(105deg,#e60046,#f12b83);color:#fff!important;border-radius:999px;padding:8px 15px;margin:0 0 13px;font-size:13px;letter-spacing:.2px;box-shadow:0 5px 12px #e6004625}
+#cricketScoreModal .score-table th{background:#fff0f5;color:#9b315b}
+#cricketScoreModal .score-table td{color:#382638;border-color:#f2e1e8}
+#cricketScoreModal .score-muted,#cricketScoreModal .score-updated{color:#806777}
+#cricketScoreModal .score-empty{border-color:#e9b9cb;color:#79586a;background:#fff8fb}
