@@ -71,14 +71,16 @@ def extract_section_rows(tokens, start_label, end_label, numeric_count):
         part=section[pos+1:stop]
         nums=[str(t) for t in part if isinstance(t,str) and re.fullmatch(r"\d+(?:\.\d+)?",t)]
         if len(nums)<numeric_count:continue
+        player_label=re.sub(r"\s*\*+$","",section[pos]["a"]).strip()
+        if not player_label or re.fullmatch(r"[*\-—.\s]+",player_label):continue
         vals=nums[-numeric_count:]
         dismissal=" ".join(str(t) for t in part if isinstance(t,str))
         tail=" ".join(vals)
         if tail and dismissal.endswith(tail):dismissal=dismissal[:-len(tail)].strip()
-        rows.append({"name":section[pos]["a"],"dismissal":dismissal or "—","values":vals,"not_out":"*" in section[pos]["a"] or "not out" in dismissal.lower()})
+        rows.append({"name":player_label,"dismissal":dismissal or "—","values":vals,"not_out":"*" in section[pos]["a"] or "not out" in dismissal.lower()})
     return rows
 
-def extract_scorecard(tree, detail_text):
+def extract_scorecard(tree, detail_text, is_live=False):
     tokens=[];score_tokens(tree.root,tokens)
     batting=extract_section_rows(tokens,"Batters",["Extras","Bowlers","Latest News"],5)
     bowling=extract_section_rows(tokens,"Bowlers",["Blue Star Inning","Walton Inning","Recent","Latest News"],6)
@@ -98,9 +100,9 @@ def extract_scorecard(tree, detail_text):
     dnb_names=[t["a"] for t in dnb if isinstance(t,dict)]
     partnership=re.search(r"Partnership:\s*(\d+)\s*\((\d+)\)",detail_text,re.I)
     # KhelNow's LIVE tab lists only the two currently active batters.
-    live_tab=bool(re.search(r"\bLIVE\b",detail_text,re.I))
+    live_tab=bool(is_live)
     # Values are kept as published; no synthetic or estimated figures are added.
-    innings={"batting":[{"name":r["name"].rstrip(" *"),"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":live_tab or r["not_out"] or "*" in r["name"] or "not out" in r["dismissal"].lower()} for r in batting],
+    innings={"batting":[{"name":r["name"].rstrip(" *"),"dismissal":r["dismissal"],"runs":r["values"][0],"balls":r["values"][1],"fours":r["values"][2],"sixes":r["values"][3],"strike_rate":r["values"][4],"not_out":(live_tab and r is batting[-1]) or r["not_out"] or "*" in r["name"] or "not out" in r["dismissal"].lower()} for r in batting],
              "bowling":[{"name":r["name"],"overs":r["values"][0],"maidens":r["values"][1],"runs":r["values"][2],"wickets":r["values"][3],"extras":r["values"][4],"economy":r["values"][5]} for r in bowling],
              "extras":extras_num,"total":total_text,"did_not_bat":dnb_names,"fall_of_wickets":fow_text,
              "partnership":({"runs":partnership.group(1),"balls":partnership.group(2)} if partnership else None)}
@@ -149,7 +151,7 @@ for item in matches:
         detail_text=re.sub(r"\s+"," ",detail_tree.root.text()).strip()
         venue_match=re.search(r"D3 T20 Trophy\s*•\s*(.*?)\s*•\s*(?:December|January)",detail_text,re.I)
         if venue_match:item["venue"]=venue_match.group(1).strip(" •,")
-        scorecard=extract_scorecard(detail_tree,detail_text)
+        scorecard=extract_scorecard(detail_tree,detail_text,is_live=item["status"]=="LIVE")
         if scorecard:item["scorecard"]=scorecard
         else:
             print("No detailed scorecard parsed for match",item["number"],"visible_text_has_batters",("Batters" in detail_text),"raw_marker",detail.find("Batters"))
