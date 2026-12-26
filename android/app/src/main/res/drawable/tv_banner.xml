@@ -1,0 +1,6 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="rectangle"><gradient android:startColor="#E60046" android:endColor="#7B164F" android:angle="0"/></shape></item>
+    <item android:left="20dp" android:top="12dp" android:right="12dp" android:bottom="12dp">
+        <bitmap android:src="@android:drawable/ic_media_play" android:gravity="center_vertical|left" android:tint="#FFFFFF"/>
+    </item>
+</layer-list>
