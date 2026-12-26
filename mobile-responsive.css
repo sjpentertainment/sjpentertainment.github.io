@@ -43,7 +43,7 @@
   .video-grid{
     display:grid!important;
     grid-auto-flow:column!important;
-    grid-auto-columns:minmax(0,82vw)!important;
+    grid-auto-columns:82vw!important;
     grid-template-columns:none!important;
     gap:12px!important;
     width:100%;max-width:100%;
@@ -54,8 +54,8 @@
     -webkit-overflow-scrolling:touch;
     scrollbar-width:thin;
   }
-  .video-card{display:block;width:100%;max-width:100%;min-width:0;height:auto;align-self:start;overflow:hidden;scroll-snap-align:start}
-  .video-frame{position:relative!important;display:block;width:100%!important;height:auto!important;aspect-ratio:16/9!important;max-height:none!important;overflow:hidden}
+  .video-card{display:block!important;width:82vw!important;max-width:82vw!important;min-width:82vw!important;height:auto;align-self:start;overflow:hidden;scroll-snap-align:start}
+  .video-frame{position:relative!important;display:block;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:16/9!important;max-height:none!important;overflow:hidden}
   .video-frame iframe{position:absolute!important;inset:0!important;display:block;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;border:0}
   .video-title{margin-top:9px;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
   .video-meta{font-size:11px;line-height:1.4}
