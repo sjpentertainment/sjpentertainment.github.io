@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T18:57:41.297Z",
+  "updated_at": "2026-12-26T23:47:14.133Z",
   "source": "Public YouTube RSS feeds",
   "categories": {
     "highlights": {
-      "updated_at": "2026-12-26T18:57:39.059Z",
+      "updated_at": "2026-12-26T23:47:12.743Z",
       "sources": [
         "UCt2JXOLNxqry7B_4rRZME3Q",
         "UCpcTrCXblq78GZrTUTLWeBw",
@@ -12,6 +12,42 @@
         "UCbcxFkd6B9xUU54InHv4Tig"
       ],
       "items": [
+        {
+          "id": "R3t6P1Zap94",
+          "title": "Three Fantastic Finishes From Morocco!",
+          "published_at": "2026-12-26T22:30:21+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/R3t6P1Zap94/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=R3t6P1Zap94"
+        },
+        {
+          "id": "mPahX24inaQ",
+          "title": "Historic 150th Goal! | Paraguay v France | 2026 World Cup Highlights",
+          "published_at": "2026-12-26T21:30:03+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/mPahX24inaQ/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=mPahX24inaQ"
+        },
+        {
+          "id": "-s4YcYazlsk",
+          "title": "Fan of the Match Receives a Signed Bat from Tawhid Hridoy | Clear Men D3 Trophy T20 2026",
+          "published_at": "2026-12-26T19:10:55+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/-s4YcYazlsk/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=-s4YcYazlsk"
+        },
+        {
+          "id": "dAoMhZ4zp8A",
+          "title": "Tawhid Hridoy’s Match-Winning Knock | Player of the Match Interview | Clear Men D3 Trophy T20 2026",
+          "published_at": "2026-12-26T18:58:40+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/dAoMhZ4zp8A/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=dAoMhZ4zp8A"
+        },
         {
           "id": "7rFqJh7HNZU",
           "title": "Post-Match Media Conference | Sohel Islam (Coach Blue Star) | Clear Men D3 Trophy T20 2026 | BCB",
@@ -175,24 +211,6 @@
           "video_url": "https://www.youtube.com/watch?v=odlItk77fY4"
         },
         {
-          "id": "boR3y-jHBaY",
-          "title": "🌟 WHO WILL BE THE BREAKOUT STARS OF D3 TROPHY? 👀🏏",
-          "published_at": "2026-12-26T05:30:20+00:00",
-          "thumbnail_url": "https://i3.ytimg.com/vi/boR3y-jHBaY/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=boR3y-jHBaY"
-        },
-        {
-          "id": "QuRznTaPIXQ",
-          "title": "Match 3 Highlights | Citizens Bank vs ACME | Clear Men D3 Trophy T20 2026",
-          "published_at": "2026-12-26T04:30:08+00:00",
-          "thumbnail_url": "https://i2.ytimg.com/vi/QuRznTaPIXQ/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=QuRznTaPIXQ"
-        },
-        {
           "id": "hlLT2NKJTWM",
           "title": "Double Trouble From Haaland v Senegal",
           "published_at": "2026-12-26T04:30:07+00:00",
@@ -263,29 +281,11 @@
           "category": "highlights",
           "source": "ICC / official cricket highlights",
           "video_url": "https://www.youtube.com/watch?v=TEDK5snXqt8"
-        },
-        {
-          "id": "vGrvCCindeg",
-          "title": "Yirenkyi's Late Winner v Panama",
-          "published_at": "2026-12-25T04:30:30+00:00",
-          "thumbnail_url": "https://i3.ytimg.com/vi/vGrvCCindeg/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=vGrvCCindeg"
-        },
-        {
-          "id": "DODJTkU5xjk",
-          "title": "Belgium Cruise Into the Quarter-Finals! | USA v Belgium | 2026 World Cup",
-          "published_at": "2026-12-24T21:30:00+00:00",
-          "thumbnail_url": "https://i1.ytimg.com/vi/DODJTkU5xjk/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=DODJTkU5xjk"
         }
       ]
     },
     "natok": {
-      "updated_at": "2026-12-26T18:57:39.496Z",
+      "updated_at": "2026-12-26T23:47:12.932Z",
       "sources": [
         "UC9FHe3sU-2xmFyEOOHWGbxA",
         "UCEm3_CDVtH0uMtT5lrM5nTQ",
@@ -565,12 +565,30 @@
       ]
     },
     "movies": {
-      "updated_at": "2026-12-26T18:57:39.863Z",
+      "updated_at": "2026-12-26T23:47:13.075Z",
       "sources": [
         "UCBOmfqgTZi7yDp4-3Lr_3lA",
         "UCGBzBkV-MinlBvHBzZawfLQ"
       ],
       "items": [
+        {
+          "id": "obnZpzOREUU",
+          "title": "Detectives Hunt the Green River Serial Killer | The Capture of the Green River Killer | Crime Movie",
+          "published_at": "2026-12-26T23:00:05+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/obnZpzOREUU/hqdefault.jpg",
+          "category": "movies",
+          "source": "Bangla movie channels",
+          "video_url": "https://www.youtube.com/watch?v=obnZpzOREUU"
+        },
+        {
+          "id": "2JylZK4i2sI",
+          "title": "This Monster Tornado Strikes Texas On Christmas Day | Christmas Twister | Full 2026 Disaster Movie",
+          "published_at": "2026-12-26T23:00:04+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/2JylZK4i2sI/hqdefault.jpg",
+          "category": "movies",
+          "source": "Bangla movie channels",
+          "video_url": "https://www.youtube.com/watch?v=2JylZK4i2sI"
+        },
         {
           "id": "GnrAWToXM2M",
           "title": "A Nurse Steals Pills for a Ruthless Drug Cartel | M30 Oxy | Full Crime Thriller Movie",
@@ -725,24 +743,6 @@
           "video_url": "https://www.youtube.com/watch?v=uumaXEeyIQE"
         },
         {
-          "id": "xOfdi8vI3Vk",
-          "title": "What would you do if you met your ex suddenly?",
-          "published_at": "2026-12-22T02:00:15+00:00",
-          "thumbnail_url": "https://i1.ytimg.com/vi/xOfdi8vI3Vk/hqdefault.jpg",
-          "category": "movies",
-          "source": "Bangla movie channels",
-          "video_url": "https://www.youtube.com/watch?v=xOfdi8vI3Vk"
-        },
-        {
-          "id": "8bQr43LsfXs",
-          "title": "The Grinch Saves Christmas & Returns Every Gift To Whoville | How the Grinch Stole Christmas | Clip",
-          "published_at": "2026-12-21T23:00:05+00:00",
-          "thumbnail_url": "https://i1.ytimg.com/vi/8bQr43LsfXs/hqdefault.jpg",
-          "category": "movies",
-          "source": "Bangla movie channels",
-          "video_url": "https://www.youtube.com/watch?v=8bQr43LsfXs"
-        },
-        {
           "id": "eCaSJyochd0",
           "title": "Ajay Devgan Ki Romantic Comedy Movie DE DE PYAAR DE | Full Movie (4K) | Tabu, Rakul Preet Singh",
           "published_at": "2026-12-21T09:30:26+00:00",
@@ -844,7 +844,7 @@
       ]
     },
     "music": {
-      "updated_at": "2026-12-26T18:57:40.342Z",
+      "updated_at": "2026-12-26T23:47:13.287Z",
       "sources": [
         "UCID-e04-H5Luw7tKq25QS-w",
         "UC-OoFRlDgrTF44uqlwA3Bow",
@@ -1124,7 +1124,7 @@
       ]
     },
     "entertainment": {
-      "updated_at": "2026-12-26T18:57:40.452Z",
+      "updated_at": "2026-12-26T23:47:13.403Z",
       "sources": [
         "UCIjLRyywnG8olYXAEVYGYgQ"
       ],
@@ -1267,7 +1267,7 @@
       ]
     },
     "events": {
-      "updated_at": "2026-12-26T18:57:40.764Z",
+      "updated_at": "2026-12-26T23:47:13.594Z",
       "sources": [
         "UCCqIQrVd8vknHzLoYzg8OcQ"
       ],
@@ -1413,7 +1413,7 @@
   "own_channel": {
     "channel_id": "UC8uXgBrDjG1o_wVBbl4jB-Q",
     "channel_url": "https://www.youtube.com/@obirambanglanews24",
-    "updated_at": "2026-12-26T18:57:41.297Z",
+    "updated_at": "2026-12-26T23:47:14.133Z",
     "items": [
       {
         "id": "CMJmPJQNy0w",
