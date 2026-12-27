@@ -45,9 +45,6 @@ android {
     buildTypes {
         debug { applicationIdSuffix = ".debug" }
         release {
-            // Temporary Firebase-compatible package IDs until production Firebase apps are registered.
-            // Reuses the already-registered .debug clients in google-services.json.
-            applicationIdSuffix = ".debug"
             if (releaseSigningReady) signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
