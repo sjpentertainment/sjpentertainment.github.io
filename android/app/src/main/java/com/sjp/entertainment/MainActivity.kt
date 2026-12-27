@@ -18,6 +18,7 @@ class MainActivity : Activity() {
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        configurePushNotifications()
         val updateKey = if (packageName.contains(".tv")) "sjp_entertainment_tv" else "sjp_entertainment_mobile"
         AppUpdateChecker.check(this, updateKey)
         window.statusBarColor = android.graphics.Color.rgb(245, 248, 252)
@@ -54,6 +55,17 @@ class MainActivity : Activity() {
         }
         setContentView(webView)
         webView.loadUrl(homeUrl)
+    }
+
+    private fun configurePushNotifications() {
+        val topic = "app_" + packageName.replace('.', '_')
+        com.google.firebase.messaging.FirebaseMessaging.getInstance().subscribeToTopic(topic)
+        if (android.os.Build.VERSION.SDK_INT >= 33 &&
+            !packageName.contains(".tv.") &&
+            checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
+        ) {
+            requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 9001)
+        }
     }
 
     override fun onBackPressed() {
