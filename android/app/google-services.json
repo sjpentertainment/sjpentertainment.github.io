@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "408141184589",
+    "project_id": "medhar-lorai",
+    "storage_bucket": "medhar-lorai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408141184589:android:759be1fe32d7f725ee2604",
+        "android_client_info": {
+          "package_name": "com.medhar.lorai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0h13wZL6q5-BdEeIUe3g-np_TOeyz9Vs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408141184589:android:81c924e2db1a82f6ee2604",
+        "android_client_info": {
+          "package_name": "com.sjp.entertainment.mobile.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0h13wZL6q5-BdEeIUe3g-np_TOeyz9Vs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408141184589:android:6e01671ac57203d3ee2604",
+        "android_client_info": {
+          "package_name": "com.sjp.entertainment.tv.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0h13wZL6q5-BdEeIUe3g-np_TOeyz9Vs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408141184589:android:d8ef17f828ac7fb2ee2604",
+        "android_client_info": {
+          "package_name": "com.sjptechnologies.medisondhan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0h13wZL6q5-BdEeIUe3g-np_TOeyz9Vs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408141184589:android:7247081856e19164ee2604",
+        "android_client_info": {
+          "package_name": "com.sjptechnologies.medisondhan.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0h13wZL6q5-BdEeIUe3g-np_TOeyz9Vs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
