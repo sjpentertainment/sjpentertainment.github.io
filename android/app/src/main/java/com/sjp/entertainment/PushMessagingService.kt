@@ -18,7 +18,7 @@ class PushMessagingService : FirebaseMessagingService() {
 
     override fun onMessageReceived(message: RemoteMessage) {
         super.onMessageReceived(message)
-        val title = message.notification?.title ?: message.data["title"] ?: getString(R.string.app_name)
+        val title = message.notification?.title ?: message.data["title"] ?: packageName
         val body = message.notification?.body ?: message.data["body"] ?: return
         showNotification(title, body)
     }
