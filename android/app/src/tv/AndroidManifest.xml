@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Mark the TV flavor as an Android TV app so TV launchers list it. -->
+    <uses-feature
+        android:name="android.software.leanback"
+        android:required="true"
+        tools:replace="android:required"
+        xmlns:tools="http://schemas.android.com/tools" />
+</manifest>
