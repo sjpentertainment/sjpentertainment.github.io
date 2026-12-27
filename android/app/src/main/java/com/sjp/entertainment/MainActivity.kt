@@ -18,6 +18,8 @@ class MainActivity : Activity() {
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val updateKey = if (packageName.endsWith(".tv")) "sjp_entertainment_tv" else "sjp_entertainment_mobile"
+        AppUpdateChecker.check(this, updateKey)
         window.statusBarColor = android.graphics.Color.rgb(245, 248, 252)
         window.navigationBarColor = android.graphics.Color.rgb(16, 21, 34)
 
