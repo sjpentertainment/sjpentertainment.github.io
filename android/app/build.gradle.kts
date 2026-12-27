@@ -4,10 +4,12 @@ plugins {
     id("com.google.gms.google-services")
 }
 
+val signingEnv = listOf("ANDROID_KEYSTORE_PATH", "ANDROID_KEYSTORE_PASSWORD", "ANDROID_KEY_ALIAS", "ANDROID_KEY_PASSWORD")
+val releaseSigningReady = signingEnv.all { !System.getenv(it).isNullOrBlank() }
+
 android {
     namespace = "com.sjp.entertainment"
     compileSdk = 35
-
     defaultConfig {
         applicationId = "com.sjp.entertainment"
         minSdk = 23
@@ -15,7 +17,16 @@ android {
         versionCode = 1
         versionName = "1.0.0"
     }
-
+    signingConfigs {
+        create("release") {
+            if (releaseSigningReady) {
+                storeFile = file(System.getenv("ANDROID_KEYSTORE_PATH"))
+                storePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("ANDROID_KEY_ALIAS")
+                keyPassword = System.getenv("ANDROID_KEY_PASSWORD")
+            }
+        }
+    }
     flavorDimensions += "device"
     productFlavors {
         create("mobile") {
@@ -31,15 +42,14 @@ android {
             manifestPlaceholders["appLabel"] = "SJP Entertainment TV"
         }
     }
-
     buildTypes {
         debug { applicationIdSuffix = ".debug" }
         release {
+            if (releaseSigningReady) signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
-
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
