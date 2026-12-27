@@ -28,23 +28,28 @@ jobs:
       - name: Build mobile and Android TV APKs
         working-directory: android
         run: gradle :app:assembleMobileDebug :app:assembleTvDebug --no-daemon
-      - name: Publish direct-download APK files to GitHub Pages
+      - name: Prepare stable APK filenames
         run: |
-          mkdir -p downloads
-          cp android/app/build/outputs/apk/mobile/debug/*.apk downloads/sjp-entertainment-mobile.apk
-          cp android/app/build/outputs/apk/tv/debug/*.apk downloads/sjp-entertainment-android-tv.apk
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add downloads/*.apk
-          if ! git diff --cached --quiet; then
-            git commit -m "Publish latest Android APK downloads"
-            git push
-          fi
+          mkdir -p release-apks
+          cp android/app/build/outputs/apk/mobile/debug/*.apk release-apks/sjp-entertainment-mobile.apk
+          cp android/app/build/outputs/apk/tv/debug/*.apk release-apks/sjp-entertainment-android-tv.apk
+          test -s release-apks/sjp-entertainment-mobile.apk
+          test -s release-apks/sjp-entertainment-android-tv.apk
+      - name: Publish public GitHub Release downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="app-v1.0.${{ github.run_number }}"
+          gh release create "$TAG" \
+            release-apks/sjp-entertainment-mobile.apk \
+            release-apks/sjp-entertainment-android-tv.apk \
+            --repo "${{ github.repository }}" \
+            --title "SJP Entertainment Android Apps v1.0.${{ github.run_number }}" \
+            --notes "Android Mobile and Android TV debug APK builds. Direct downloads are available below."
       - name: Keep build artifacts as backup
         uses: actions/upload-artifact@v4
         with:
           name: sjp-entertainment-android-apks
-          path: |
-            downloads/*.apk
+          path: release-apks/*.apk
           if-no-files-found: error
           retention-days: 30
