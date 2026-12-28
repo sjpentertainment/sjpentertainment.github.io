@@ -19,6 +19,8 @@ object AppUpdateChecker {
     private const val MANIFEST_URL = "https://sjp-technologies.github.io/app-updates/manifest.json"
 
     fun check(activity: Activity, appKey: String) {
+        // Debug builds have a different application ID and signing identity; never offer a Release APK to them.
+        if (activity.packageName.endsWith(".debug")) return
         Thread {
             var connection: HttpURLConnection? = null
             try {
