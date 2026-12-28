@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T18:57:24.738Z",
+  "updated_at": "2026-12-28T00:02:07.110Z",
   "source": "Public YouTube RSS feeds",
   "categories": {
     "highlights": {
-      "updated_at": "2026-12-27T18:57:23.941Z",
+      "updated_at": "2026-12-28T00:02:06.054Z",
       "sources": [
         "UCt2JXOLNxqry7B_4rRZME3Q",
         "UCpcTrCXblq78GZrTUTLWeBw",
@@ -285,7 +285,7 @@
       ]
     },
     "natok": {
-      "updated_at": "2026-12-27T18:57:24.095Z",
+      "updated_at": "2026-12-28T00:02:06.150Z",
       "sources": [
         "UC9FHe3sU-2xmFyEOOHWGbxA",
         "UCEm3_CDVtH0uMtT5lrM5nTQ",
@@ -565,12 +565,21 @@
       ]
     },
     "movies": {
-      "updated_at": "2026-12-27T18:57:24.159Z",
+      "updated_at": "2026-12-28T00:02:06.364Z",
       "sources": [
         "UCBOmfqgTZi7yDp4-3Lr_3lA",
         "UCGBzBkV-MinlBvHBzZawfLQ"
       ],
       "items": [
+        {
+          "id": "kYElUY8VBC8",
+          "title": "He Left Her Behind to Fight on the American Frontier | Love & Courage | Full True Story War Movie",
+          "published_at": "2026-12-27T23:00:09+00:00",
+          "thumbnail_url": "https://i4.ytimg.com/vi/kYElUY8VBC8/hqdefault.jpg",
+          "category": "movies",
+          "source": "Bangla movie channels",
+          "video_url": "https://www.youtube.com/watch?v=kYElUY8VBC8"
+        },
         {
           "id": "jw_I0llgkeE",
           "title": "Father Hunts Down the Teens Who Killed His Son | The Post | Full NEW 2026 Crime Thriller Movie",
@@ -734,15 +743,6 @@
           "video_url": "https://www.youtube.com/watch?v=wDie5I6OmI4"
         },
         {
-          "id": "m_IkpJSX0RE",
-          "title": "She came up with an idea to sway the council #tesera #moviecentral #thetreethatsavedchristmas",
-          "published_at": "2026-12-23T02:00:11+00:00",
-          "thumbnail_url": "https://i2.ytimg.com/vi/m_IkpJSX0RE/hqdefault.jpg",
-          "category": "movies",
-          "source": "Bangla movie channels",
-          "video_url": "https://www.youtube.com/watch?v=m_IkpJSX0RE"
-        },
-        {
           "id": "uumaXEeyIQE",
           "title": "Love Is The Algorithm | Christmas | Brand Film",
           "published_at": "2026-12-22T10:00:11+00:00",
@@ -844,7 +844,7 @@
       ]
     },
     "music": {
-      "updated_at": "2026-12-27T18:57:24.311Z",
+      "updated_at": "2026-12-28T00:02:06.517Z",
       "sources": [
         "UCID-e04-H5Luw7tKq25QS-w",
         "UC-OoFRlDgrTF44uqlwA3Bow",
@@ -1124,7 +1124,7 @@
       ]
     },
     "entertainment": {
-      "updated_at": "2026-12-27T18:57:24.318Z",
+      "updated_at": "2026-12-28T00:02:06.636Z",
       "sources": [
         "UCIjLRyywnG8olYXAEVYGYgQ"
       ],
@@ -1267,7 +1267,7 @@
       ]
     },
     "events": {
-      "updated_at": "2026-12-27T18:57:24.372Z",
+      "updated_at": "2026-12-28T00:02:06.691Z",
       "sources": [
         "UCCqIQrVd8vknHzLoYzg8OcQ"
       ],
@@ -1413,7 +1413,7 @@
   "own_channel": {
     "channel_id": "UC8uXgBrDjG1o_wVBbl4jB-Q",
     "channel_url": "https://www.youtube.com/@obirambanglanews24",
-    "updated_at": "2026-12-27T18:57:24.738Z",
+    "updated_at": "2026-12-28T00:02:07.110Z",
     "items": [
       {
         "id": "CMJmPJQNy0w",
