@@ -2,7 +2,7 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-28T02:08:25Z",
+  "updated_at": "2026-12-28T09:49:50Z",
   "matches": [
     {
       "number": 1,
@@ -5395,10 +5395,818 @@
     },
     {
       "number": 7,
-      "status": "UPCOMING",
+      "status": "LIVE",
       "matchup": "Acme vs Walton",
-      "summary": "7th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Acme Walton",
-      "url": "https://khelnow.com/live-cricket-score/acme-vs-walton-d3-t20-trophy-28th-december-2026-at-6-30-am-42342"
+      "summary": "7th Match • Shere Bangla National Stadium, Mirpur , Dhaka LIVE Acme 151/6 (20 ov) Walton *94/2 (13.3 ov)",
+      "url": "https://khelnow.com/live-cricket-score/acme-vs-walton-d3-t20-trophy-28th-december-2026-at-6-30-am-42342",
+      "venue": "Shere Bangla National Stadium, Mirpur , Dhaka",
+      "scorecard": {
+        "team": "Walton",
+        "score": "118/6",
+        "overs": "17.1",
+        "total": "118/6",
+        "batting": [
+          {
+            "name": "Habibur Rahman Sohan",
+            "profile_url": "/players/habibur-rahman-sohan-126187",
+            "dismissal": "c K Hasan b Md Rubel",
+            "runs": "16",
+            "balls": "13",
+            "fours": "1",
+            "sixes": "1",
+            "strike_rate": "123.07",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "Rony Talukdar",
+            "profile_url": "/players/rony-talukdar-37452",
+            "dismissal": "c Mukidul Islam b A Saqlain",
+            "runs": "45",
+            "balls": "41",
+            "fours": "5",
+            "sixes": "1",
+            "strike_rate": "109.75",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "Litton Das",
+            "profile_url": "/players/litton-das-37360",
+            "dismissal": "c K Hasan b R Miah",
+            "runs": "23",
+            "balls": "21",
+            "fours": "0",
+            "sixes": "2",
+            "strike_rate": "109.52",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "Ariful Islam",
+            "profile_url": "/players/ariful-islam-114562",
+            "dismissal": "lbw b Rakibul Hasan",
+            "runs": "7",
+            "balls": "12",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "58.33",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "SM Meherob Hasan",
+            "profile_url": "/players/sm-meherob-hasan-63125",
+            "dismissal": "not out",
+            "runs": "3",
+            "balls": "4",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "75.00",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": true
+          },
+          {
+            "name": "Mehidy Hasan Miraz",
+            "profile_url": "/players/mehidy-hasan-miraz-1018",
+            "dismissal": "lbw b Rakibul Hasan",
+            "runs": "2",
+            "balls": "3",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "66.66",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "Rizwan Chowdhury",
+            "profile_url": "/players/rizwan-chowdhury-124918",
+            "dismissal": "run out (Md Rubel)",
+            "runs": "6",
+            "balls": "7",
+            "fours": "0",
+            "sixes": "0",
+            "strike_rate": "85.71",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "Samiun Basir Ratul",
+            "profile_url": "/players/samiun-basir-ratul-145270",
+            "dismissal": "not out",
+            "runs": "9",
+            "balls": "3",
+            "fours": "0",
+            "sixes": "1",
+            "strike_rate": "300.00",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": true
+          }
+        ],
+        "bowling": [
+          {
+            "name": "Mukidul Islam",
+            "profile_url": "/players/mukidul-islam-48560",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "22",
+            "wickets": "0",
+            "dots": "4",
+            "economy": "11.00"
+          },
+          {
+            "name": "Md Rubel",
+            "profile_url": "/players/md-rubel-152752",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "17",
+            "wickets": "1",
+            "dots": "12",
+            "economy": "4.25"
+          },
+          {
+            "name": "Rakibul Hasan",
+            "profile_url": "/players/rakibul-hasan-8180",
+            "overs": "4",
+            "maidens": "0",
+            "runs": "25",
+            "wickets": "2",
+            "dots": "14",
+            "economy": "6.25"
+          },
+          {
+            "name": "Ruyel Miah",
+            "profile_url": "/players/ruyel-miah-94255",
+            "overs": "3",
+            "maidens": "0",
+            "runs": "34",
+            "wickets": "1",
+            "dots": "5",
+            "economy": "11.33"
+          },
+          {
+            "name": "Mosaddek Hossain Saikat",
+            "profile_url": "/players/mosaddek-hossain-saikat-37352",
+            "overs": "3",
+            "maidens": "0",
+            "runs": "14",
+            "wickets": "0",
+            "dots": "5",
+            "economy": "4.66"
+          },
+          {
+            "name": "Abdul Gaffar Saqlain",
+            "profile_url": "/players/abdul-gaffar-saqlain-133629",
+            "overs": "1.1",
+            "maidens": "0",
+            "runs": "5",
+            "wickets": "1",
+            "dots": "3",
+            "economy": "4.28"
+          }
+        ],
+        "extras": "7",
+        "extras_detail": "byes 0, leg byes 1, wides 5, no-balls 1",
+        "did_not_bat": [],
+        "fall_of_wickets": "25-1 (Habibur Rahman Sohan, 3.4), 72-2 (Litton Das, 10.2), 96-3 (Rony Talukdar, 13.6), 96-4 (Ariful Islam, 14.2), 98-5 (Mehidy Hasan Miraz, 14.5), 108-6 (Rizwan Chowdhury, 16.4)",
+        "partnerships": [
+          {
+            "wicket": "1st",
+            "batter_one": "Habibur Rahman Sohan",
+            "batter_two": "Rony Talukdar",
+            "runs": "25",
+            "balls": "22"
+          },
+          {
+            "wicket": "2nd",
+            "batter_one": "Litton Das",
+            "batter_two": "Rony Talukdar",
+            "runs": "47",
+            "balls": "40"
+          },
+          {
+            "wicket": "3rd",
+            "batter_one": "Rony Talukdar",
+            "batter_two": "Ariful Islam",
+            "runs": "24",
+            "balls": "22"
+          },
+          {
+            "wicket": "4th",
+            "batter_one": "Ariful Islam",
+            "batter_two": "SM Meherob Hasan",
+            "runs": "0",
+            "balls": "2"
+          },
+          {
+            "wicket": "5th",
+            "batter_one": "Mehidy Hasan Miraz",
+            "batter_two": "SM Meherob Hasan",
+            "runs": "2",
+            "balls": "3"
+          },
+          {
+            "wicket": "6th",
+            "batter_one": "Rizwan Chowdhury",
+            "batter_two": "SM Meherob Hasan",
+            "runs": "10",
+            "balls": "11"
+          },
+          {
+            "wicket": "7th (unbroken)",
+            "batter_one": "Samiun Basir Ratul",
+            "batter_two": "SM Meherob Hasan",
+            "runs": "10",
+            "balls": "3"
+          }
+        ]
+      },
+      "live_score": "WAL 118/6* (17 ov)",
+      "target_text": "WAL need 34 runs in 18 balls",
+      "innings": [
+        {
+          "team": "Acme",
+          "score": "151/6",
+          "overs": "20",
+          "total": "151/6",
+          "batting": [
+            {
+              "name": "Zawad Abrar",
+              "profile_url": "/players/zawad-abrar-147224",
+              "dismissal": "c N Ahmed b IH Emon",
+              "runs": "24",
+              "balls": "14",
+              "fours": "2",
+              "sixes": "2",
+              "strike_rate": "171.42",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Khalid Hasan",
+              "profile_url": "/players/khalid-hasan-126188",
+              "dismissal": "c L Das b MH Miraz",
+              "runs": "13",
+              "balls": "19",
+              "fours": "2",
+              "sixes": "0",
+              "strike_rate": "68.42",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Mahidul Islam Ankon",
+              "profile_url": "/players/mahidul-islam-ankon-93368",
+              "dismissal": "c MH Miraz b R Chowdhury",
+              "runs": "10",
+              "balls": "15",
+              "fours": "1",
+              "sixes": "0",
+              "strike_rate": "66.66",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Parvez Hossain Emon",
+              "profile_url": "/players/parvez-hossain-emon-94776",
+              "dismissal": "c A Islam b MH Miraz",
+              "runs": "36",
+              "balls": "27",
+              "fours": "1",
+              "sixes": "3",
+              "strike_rate": "133.33",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Mahmudullah",
+              "profile_url": "/players/mahmudullah-346",
+              "dismissal": "c Habibur Rahman Sohan b SM Hasan",
+              "runs": "5",
+              "balls": "9",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "55.55",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Mosaddek Hossain Saikat",
+              "profile_url": "/players/mosaddek-hossain-saikat-37352",
+              "dismissal": "not out",
+              "runs": "45",
+              "balls": "27",
+              "fours": "2",
+              "sixes": "3",
+              "strike_rate": "166.66",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            },
+            {
+              "name": "Abdul Gaffar Saqlain",
+              "profile_url": "/players/abdul-gaffar-saqlain-133629",
+              "dismissal": "c IH Emon b R Chowdhury",
+              "runs": "10",
+              "balls": "7",
+              "fours": "0",
+              "sixes": "1",
+              "strike_rate": "142.85",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Rakibul Hasan",
+              "profile_url": "/players/rakibul-hasan-8180",
+              "dismissal": "not out",
+              "runs": "1",
+              "balls": "3",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "33.33",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            }
+          ],
+          "bowling": [
+            {
+              "name": "Nasum Ahmed",
+              "profile_url": "/players/nasum-ahmed-37413",
+              "overs": "2",
+              "maidens": "0",
+              "runs": "23",
+              "wickets": "0",
+              "dots": "5",
+              "economy": "11.50"
+            },
+            {
+              "name": "Iqbal Hasan Emon",
+              "profile_url": "/players/iqbal-hasan-emon-124926",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "37",
+              "wickets": "1",
+              "dots": "13",
+              "economy": "9.25"
+            },
+            {
+              "name": "Rejaur Rahman Raja",
+              "profile_url": "/players/rejaur-rahman-raja-94253",
+              "overs": "3",
+              "maidens": "0",
+              "runs": "30",
+              "wickets": "0",
+              "dots": "8",
+              "economy": "10.00"
+            },
+            {
+              "name": "Mehidy Hasan Miraz",
+              "profile_url": "/players/mehidy-hasan-miraz-1018",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "23",
+              "wickets": "2",
+              "dots": "10",
+              "economy": "5.75"
+            },
+            {
+              "name": "Rizwan Chowdhury",
+              "profile_url": "/players/rizwan-chowdhury-124918",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "15",
+              "wickets": "2",
+              "dots": "12",
+              "economy": "3.75"
+            },
+            {
+              "name": "SM Meherob Hasan",
+              "profile_url": "/players/sm-meherob-hasan-63125",
+              "overs": "2",
+              "maidens": "0",
+              "runs": "11",
+              "wickets": "1",
+              "dots": "6",
+              "economy": "5.50"
+            },
+            {
+              "name": "Samiun Basir Ratul",
+              "profile_url": "/players/samiun-basir-ratul-145270",
+              "overs": "1",
+              "maidens": "0",
+              "runs": "9",
+              "wickets": "0",
+              "dots": "1",
+              "economy": "9.00"
+            }
+          ],
+          "extras": "7",
+          "extras_detail": "byes 0, leg byes 3, wides 3, no-balls 1",
+          "did_not_bat": [
+            "Mukidul Islam",
+            "Md Rubel",
+            "Ruyel Miah"
+          ],
+          "fall_of_wickets": "37-1 (Zawad Abrar, 4.2), 47-2 (Khalid Hasan, 7.1), 51-3 (Mahidul Islam Ankon, 8.3), 64-4 (Mahmudullah, 11.2), 101-5 (Parvez Hossain Emon, 15.2), 113-6 (Abdul Gaffar Saqlain, 17.1)",
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Zawad Abrar",
+              "batter_two": "Khalid Hasan",
+              "runs": "37",
+              "balls": "26"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Khalid Hasan",
+              "batter_two": "Mahidul Islam Ankon",
+              "runs": "10",
+              "balls": "17"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Mahidul Islam Ankon",
+              "batter_two": "Parvez Hossain Emon",
+              "runs": "4",
+              "balls": "8"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Mahmudullah",
+              "batter_two": "Parvez Hossain Emon",
+              "runs": "13",
+              "balls": "17"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Parvez Hossain Emon",
+              "batter_two": "Mosaddek Hossain Saikat",
+              "runs": "37",
+              "balls": "24"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Abdul Gaffar Saqlain",
+              "batter_two": "Mosaddek Hossain Saikat",
+              "runs": "12",
+              "balls": "11"
+            },
+            {
+              "wicket": "7th (unbroken)",
+              "batter_one": "Mosaddek Hossain Saikat",
+              "batter_two": "Rakibul Hasan",
+              "runs": "38",
+              "balls": "17"
+            }
+          ]
+        },
+        {
+          "team": "Walton",
+          "score": "118/6",
+          "overs": "17.1",
+          "total": "118/6",
+          "batting": [
+            {
+              "name": "Habibur Rahman Sohan",
+              "profile_url": "/players/habibur-rahman-sohan-126187",
+              "dismissal": "c K Hasan b Md Rubel",
+              "runs": "16",
+              "balls": "13",
+              "fours": "1",
+              "sixes": "1",
+              "strike_rate": "123.07",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Rony Talukdar",
+              "profile_url": "/players/rony-talukdar-37452",
+              "dismissal": "c Mukidul Islam b A Saqlain",
+              "runs": "45",
+              "balls": "41",
+              "fours": "5",
+              "sixes": "1",
+              "strike_rate": "109.75",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Litton Das",
+              "profile_url": "/players/litton-das-37360",
+              "dismissal": "c K Hasan b R Miah",
+              "runs": "23",
+              "balls": "21",
+              "fours": "0",
+              "sixes": "2",
+              "strike_rate": "109.52",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Ariful Islam",
+              "profile_url": "/players/ariful-islam-114562",
+              "dismissal": "lbw b Rakibul Hasan",
+              "runs": "7",
+              "balls": "12",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "58.33",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "SM Meherob Hasan",
+              "profile_url": "/players/sm-meherob-hasan-63125",
+              "dismissal": "not out",
+              "runs": "3",
+              "balls": "4",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "75.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            },
+            {
+              "name": "Mehidy Hasan Miraz",
+              "profile_url": "/players/mehidy-hasan-miraz-1018",
+              "dismissal": "lbw b Rakibul Hasan",
+              "runs": "2",
+              "balls": "3",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "66.66",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Rizwan Chowdhury",
+              "profile_url": "/players/rizwan-chowdhury-124918",
+              "dismissal": "run out (Md Rubel)",
+              "runs": "6",
+              "balls": "7",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "85.71",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Samiun Basir Ratul",
+              "profile_url": "/players/samiun-basir-ratul-145270",
+              "dismissal": "not out",
+              "runs": "9",
+              "balls": "3",
+              "fours": "0",
+              "sixes": "1",
+              "strike_rate": "300.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            }
+          ],
+          "bowling": [
+            {
+              "name": "Mukidul Islam",
+              "profile_url": "/players/mukidul-islam-48560",
+              "overs": "2",
+              "maidens": "0",
+              "runs": "22",
+              "wickets": "0",
+              "dots": "4",
+              "economy": "11.00"
+            },
+            {
+              "name": "Md Rubel",
+              "profile_url": "/players/md-rubel-152752",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "17",
+              "wickets": "1",
+              "dots": "12",
+              "economy": "4.25"
+            },
+            {
+              "name": "Rakibul Hasan",
+              "profile_url": "/players/rakibul-hasan-8180",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "25",
+              "wickets": "2",
+              "dots": "14",
+              "economy": "6.25"
+            },
+            {
+              "name": "Ruyel Miah",
+              "profile_url": "/players/ruyel-miah-94255",
+              "overs": "3",
+              "maidens": "0",
+              "runs": "34",
+              "wickets": "1",
+              "dots": "5",
+              "economy": "11.33"
+            },
+            {
+              "name": "Mosaddek Hossain Saikat",
+              "profile_url": "/players/mosaddek-hossain-saikat-37352",
+              "overs": "3",
+              "maidens": "0",
+              "runs": "14",
+              "wickets": "0",
+              "dots": "5",
+              "economy": "4.66"
+            },
+            {
+              "name": "Abdul Gaffar Saqlain",
+              "profile_url": "/players/abdul-gaffar-saqlain-133629",
+              "overs": "1.1",
+              "maidens": "0",
+              "runs": "5",
+              "wickets": "1",
+              "dots": "3",
+              "economy": "4.28"
+            }
+          ],
+          "extras": "7",
+          "extras_detail": "byes 0, leg byes 1, wides 5, no-balls 1",
+          "did_not_bat": [],
+          "fall_of_wickets": "25-1 (Habibur Rahman Sohan, 3.4), 72-2 (Litton Das, 10.2), 96-3 (Rony Talukdar, 13.6), 96-4 (Ariful Islam, 14.2), 98-5 (Mehidy Hasan Miraz, 14.5), 108-6 (Rizwan Chowdhury, 16.4)",
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Habibur Rahman Sohan",
+              "batter_two": "Rony Talukdar",
+              "runs": "25",
+              "balls": "22"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Litton Das",
+              "batter_two": "Rony Talukdar",
+              "runs": "47",
+              "balls": "40"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Rony Talukdar",
+              "batter_two": "Ariful Islam",
+              "runs": "24",
+              "balls": "22"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Ariful Islam",
+              "batter_two": "SM Meherob Hasan",
+              "runs": "0",
+              "balls": "2"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Mehidy Hasan Miraz",
+              "batter_two": "SM Meherob Hasan",
+              "runs": "2",
+              "balls": "3"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Rizwan Chowdhury",
+              "batter_two": "SM Meherob Hasan",
+              "runs": "10",
+              "balls": "11"
+            },
+            {
+              "wicket": "7th (unbroken)",
+              "batter_one": "Samiun Basir Ratul",
+              "batter_two": "SM Meherob Hasan",
+              "runs": "10",
+              "balls": "3"
+            }
+          ]
+        }
+      ],
+      "first_innings": {
+        "team": "Acme",
+        "score": "151/6",
+        "overs": "20"
+      },
+      "scorecard_source": "Crictime"
     },
     {
       "number": 8,
