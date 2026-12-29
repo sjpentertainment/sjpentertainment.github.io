@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T19:14:46.193Z",
+  "updated_at": "2026-12-29T03:03:43.681Z",
   "source": "Public YouTube RSS feeds",
   "categories": {
     "highlights": {
-      "updated_at": "2026-12-28T19:14:45.253Z",
+      "updated_at": "2026-12-29T03:03:40.512Z",
       "sources": [
         "UCt2JXOLNxqry7B_4rRZME3Q",
         "UCpcTrCXblq78GZrTUTLWeBw",
@@ -12,6 +12,33 @@
         "UCbcxFkd6B9xUU54InHv4Tig"
       ],
       "items": [
+        {
+          "id": "b-0YuUUl680",
+          "title": "Every Stunner Scored In Group E",
+          "published_at": "2026-12-29T00:30:26+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/b-0YuUUl680/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=b-0YuUUl680"
+        },
+        {
+          "id": "uRNX61J8Xys",
+          "title": "Argentina Escape Huge Cabo Verde Upset | Argentina v Cabo Verde | 2026 World Cup Highlights",
+          "published_at": "2026-12-28T22:30:35+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/uRNX61J8Xys/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=uRNX61J8Xys"
+        },
+        {
+          "id": "qAQpsuBbcY4",
+          "title": "🎙️ AKBAR ALI REFLECTS ON HIS INCREDIBLE KNOCK! Clear Men D3 Trophy T20 2026 | Match 8",
+          "published_at": "2026-12-28T19:22:52+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/qAQpsuBbcY4/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=qAQpsuBbcY4"
+        },
         {
           "id": "UXYsEVbEDpQ",
           "title": "🎙️ SHAMIM HOSSAIN PATWARY SPEAKS AFTER THE WIN! Clear Men D3 Trophy T20 2026 | Match 8",
@@ -193,15 +220,6 @@
           "video_url": "https://www.youtube.com/watch?v=hva_s0mGQOY"
         },
         {
-          "id": "SaLhAY3YKsI",
-          "title": "Fortune vs Seven Rings Cement | Match 8 | Clear Men D3 Trophy T20 2026",
-          "published_at": "2026-12-28T11:22:01+00:00",
-          "thumbnail_url": "https://i4.ytimg.com/vi/SaLhAY3YKsI/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=SaLhAY3YKsI"
-        },
-        {
           "id": "Vpsy6f5UTWI",
           "title": "Super Sub Merino Saves Spain v Belgium | Quarter Finals | 2026 World Cup Highlights",
           "published_at": "2026-12-28T10:30:36+00:00",
@@ -263,29 +281,11 @@
           "category": "highlights",
           "source": "ICC / official cricket highlights",
           "video_url": "https://www.youtube.com/watch?v=FjkE7z3iXS4"
-        },
-        {
-          "id": "UCjNL55Ga3c",
-          "title": "Every Top 50 ATP Player’s BEST Point in 2026! 🤩",
-          "published_at": "2026-12-27T17:00:06+00:00",
-          "thumbnail_url": "https://i2.ytimg.com/vi/UCjNL55Ga3c/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=UCjNL55Ga3c"
-        },
-        {
-          "id": "DUhXLl8SR3A",
-          "title": "Portugal Held To A Draw By Resilient Congo DR",
-          "published_at": "2026-12-27T16:30:37+00:00",
-          "thumbnail_url": "https://i1.ytimg.com/vi/DUhXLl8SR3A/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=DUhXLl8SR3A"
         }
       ]
     },
     "natok": {
-      "updated_at": "2026-12-28T19:14:45.349Z",
+      "updated_at": "2026-12-29T03:03:40.728Z",
       "sources": [
         "UC9FHe3sU-2xmFyEOOHWGbxA",
         "UCEm3_CDVtH0uMtT5lrM5nTQ",
@@ -565,12 +565,30 @@
       ]
     },
     "movies": {
-      "updated_at": "2026-12-28T19:14:45.463Z",
+      "updated_at": "2026-12-29T03:03:41.562Z",
       "sources": [
         "UCBOmfqgTZi7yDp4-3Lr_3lA",
         "UCGBzBkV-MinlBvHBzZawfLQ"
       ],
       "items": [
+        {
+          "id": "ZWrfwlSjGdQ",
+          "title": "What would you do in this situation?? #tesera #moviecentral #christmastwister",
+          "published_at": "2026-12-29T02:00:12+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/ZWrfwlSjGdQ/hqdefault.jpg",
+          "category": "movies",
+          "source": "Bangla movie channels",
+          "video_url": "https://www.youtube.com/watch?v=ZWrfwlSjGdQ"
+        },
+        {
+          "id": "BrOfdbOLyOA",
+          "title": "Dwayne Johnson Confronts Vin Diesel At A Street Race In Brazil | Fast Five | Action Movie Clip",
+          "published_at": "2026-12-28T23:00:06+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/BrOfdbOLyOA/hqdefault.jpg",
+          "category": "movies",
+          "source": "Bangla movie channels",
+          "video_url": "https://www.youtube.com/watch?v=BrOfdbOLyOA"
+        },
         {
           "id": "tIzNcCg9uRU",
           "title": "Locked Inside During a Deadly Virus Outbreak | Lockdown: 2025 | Full 2025 Thriller Sci-Fi Movie",
@@ -725,24 +743,6 @@
           "video_url": "https://www.youtube.com/watch?v=paQpKjdk9vo"
         },
         {
-          "id": "qf_ZzMfKq2A",
-          "title": "She Has to Choose Between Work and Christmas | All About Christmas Eve | Full New Christmas Movie",
-          "published_at": "2026-12-24T11:00:15+00:00",
-          "thumbnail_url": "https://i2.ytimg.com/vi/qf_ZzMfKq2A/hqdefault.jpg",
-          "category": "movies",
-          "source": "Bangla movie channels",
-          "video_url": "https://www.youtube.com/watch?v=qf_ZzMfKq2A"
-        },
-        {
-          "id": "b4UqEgBiYAY",
-          "title": "It's always the banks fault #tesera #moviecentral #thetreethatsavedchristmas",
-          "published_at": "2026-12-24T02:00:05+00:00",
-          "thumbnail_url": "https://i3.ytimg.com/vi/b4UqEgBiYAY/hqdefault.jpg",
-          "category": "movies",
-          "source": "Bangla movie channels",
-          "video_url": "https://www.youtube.com/watch?v=b4UqEgBiYAY"
-        },
-        {
           "id": "wDie5I6OmI4",
           "title": "BADHAAI HO | Family Entertainment | Full Movie (4K) | Ayushmann Khurrana, Sanya Malhotra",
           "published_at": "2026-12-23T09:30:40+00:00",
@@ -844,7 +844,7 @@
       ]
     },
     "music": {
-      "updated_at": "2026-12-28T19:14:45.559Z",
+      "updated_at": "2026-12-29T03:03:41.801Z",
       "sources": [
         "UCID-e04-H5Luw7tKq25QS-w",
         "UC-OoFRlDgrTF44uqlwA3Bow",
@@ -1124,7 +1124,7 @@
       ]
     },
     "entertainment": {
-      "updated_at": "2026-12-28T19:14:45.647Z",
+      "updated_at": "2026-12-29T03:03:42.605Z",
       "sources": [
         "UCIjLRyywnG8olYXAEVYGYgQ"
       ],
@@ -1267,7 +1267,7 @@
       ]
     },
     "events": {
-      "updated_at": "2026-12-28T19:14:45.738Z",
+      "updated_at": "2026-12-29T03:03:42.872Z",
       "sources": [
         "UCCqIQrVd8vknHzLoYzg8OcQ"
       ],
@@ -1413,7 +1413,7 @@
   "own_channel": {
     "channel_id": "UC8uXgBrDjG1o_wVBbl4jB-Q",
     "channel_url": "https://www.youtube.com/@obirambanglanews24",
-    "updated_at": "2026-12-28T19:14:46.192Z",
+    "updated_at": "2026-12-29T03:03:43.681Z",
     "items": [
       {
         "id": "CMJmPJQNy0w",
