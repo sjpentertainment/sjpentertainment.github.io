@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T21:21:23.579Z",
+  "updated_at": "2026-12-30T02:48:32.179Z",
   "source": "Public YouTube RSS feeds",
   "categories": {
     "highlights": {
-      "updated_at": "2026-12-29T21:21:22.587Z",
+      "updated_at": "2026-12-30T02:48:31.038Z",
       "sources": [
         "UCt2JXOLNxqry7B_4rRZME3Q",
         "UCpcTrCXblq78GZrTUTLWeBw",
@@ -12,6 +12,33 @@
         "UCbcxFkd6B9xUU54InHv4Tig"
       ],
       "items": [
+        {
+          "id": "9yTF6uD_OK0",
+          "title": "Amanjot Kaur on the work of Sree Charani as the spinner chalks up 50 T20I wickets in a year 👏 🎥 BCCI",
+          "published_at": "2026-12-30T01:38:50+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/9yTF6uD_OK0/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=9yTF6uD_OK0"
+        },
+        {
+          "id": "6SYt84S6uzk",
+          "title": "Harry Kane Is England's Hero v Congo DR",
+          "published_at": "2026-12-30T00:30:38+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/6SYt84S6uzk/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=6SYt84S6uzk"
+        },
+        {
+          "id": "Pk4xnN9T9Wg",
+          "title": "Perisic Scores 90th Minute! | Iceland 1-2 Croatia | 2018 World Cup Group Stage Highlights",
+          "published_at": "2026-12-29T22:30:10+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/Pk4xnN9T9Wg/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=Pk4xnN9T9Wg"
+        },
         {
           "id": "2_y0hm2JJ08",
           "title": "MATCH 10 BELONGS TO FORTUNE! 🏆 Clear Men D3 Trophy T20 2026!",
@@ -254,38 +281,11 @@
           "category": "highlights",
           "source": "ICC / official cricket highlights",
           "video_url": "https://www.youtube.com/watch?v=jk5rcfDwS_w"
-        },
-        {
-          "id": "-Op1brUKSg4",
-          "title": "ICC Women’s U19 T20 World Cup 2027 gets a grand launch in Dhaka",
-          "published_at": "2026-12-28T13:03:42+00:00",
-          "thumbnail_url": "https://i2.ytimg.com/vi/-Op1brUKSg4/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=-Op1brUKSg4"
-        },
-        {
-          "id": "8XjSp2muv9I",
-          "title": "The BEST Performance Of 2026 📈",
-          "published_at": "2026-12-28T13:00:24+00:00",
-          "thumbnail_url": "https://i1.ytimg.com/vi/8XjSp2muv9I/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=8XjSp2muv9I"
-        },
-        {
-          "id": "x0pZnA9fJHo",
-          "title": "Wait for Wang Zhi Yi's answer. 😂 #badminton",
-          "published_at": "2026-12-28T12:00:15+00:00",
-          "thumbnail_url": "https://i1.ytimg.com/vi/x0pZnA9fJHo/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=x0pZnA9fJHo"
         }
       ]
     },
     "natok": {
-      "updated_at": "2026-12-29T21:21:22.653Z",
+      "updated_at": "2026-12-30T02:48:31.256Z",
       "sources": [
         "UC9FHe3sU-2xmFyEOOHWGbxA",
         "UCEm3_CDVtH0uMtT5lrM5nTQ",
@@ -565,12 +565,30 @@
       ]
     },
     "movies": {
-      "updated_at": "2026-12-29T21:21:22.771Z",
+      "updated_at": "2026-12-30T02:48:31.332Z",
       "sources": [
         "UCBOmfqgTZi7yDp4-3Lr_3lA",
         "UCGBzBkV-MinlBvHBzZawfLQ"
       ],
       "items": [
+        {
+          "id": "aoV8epK34-Y",
+          "title": "Johnny Rico saves the day! #tesera #moviecentral #christmastwister",
+          "published_at": "2026-12-30T02:00:40+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/aoV8epK34-Y/hqdefault.jpg",
+          "category": "movies",
+          "source": "Bangla movie channels",
+          "video_url": "https://www.youtube.com/watch?v=aoV8epK34-Y"
+        },
+        {
+          "id": "44BbTKOaBJc",
+          "title": "Vin Diesel & Paul Walker Drag A 10-Ton Back Vault Through Rio | Fast Five | Action Movie Clip",
+          "published_at": "2026-12-29T23:00:27+00:00",
+          "thumbnail_url": "https://i1.ytimg.com/vi/44BbTKOaBJc/hqdefault.jpg",
+          "category": "movies",
+          "source": "Bangla movie channels",
+          "video_url": "https://www.youtube.com/watch?v=44BbTKOaBJc"
+        },
         {
           "id": "6URpFd41Fzk",
           "title": "Steven Seagal Has One Final Mission | True Justice: One Shot One Life | Full NEW Action Crime Movie",
@@ -725,15 +743,6 @@
           "video_url": "https://www.youtube.com/watch?v=-C-HDKDA0Oo"
         },
         {
-          "id": "H13gDGywzcE",
-          "title": "Two Dogs Stop Burglars From Ruining Christmas | The Dog Who Saved The Holidays | Christmas Movie",
-          "published_at": "2026-12-25T11:00:08+00:00",
-          "thumbnail_url": "https://i1.ytimg.com/vi/H13gDGywzcE/hqdefault.jpg",
-          "category": "movies",
-          "source": "Bangla movie channels",
-          "video_url": "https://www.youtube.com/watch?v=H13gDGywzcE"
-        },
-        {
           "id": "iZhQFxXHomY",
           "title": "Romantic Family Drama Movie | Dil Hai Tumhaara | Full Movie (HD) | Preity Zinta, Arjun Rampal",
           "published_at": "2026-12-25T09:30:28+00:00",
@@ -741,15 +750,6 @@
           "category": "movies",
           "source": "Bangla movie channels",
           "video_url": "https://www.youtube.com/watch?v=iZhQFxXHomY"
-        },
-        {
-          "id": "VQ9RxlIe9e4",
-          "title": "How could he do this to her?? #tesera #moviecentral #thetreethatsavedchristmas",
-          "published_at": "2026-12-25T02:00:10+00:00",
-          "thumbnail_url": "https://i3.ytimg.com/vi/VQ9RxlIe9e4/hqdefault.jpg",
-          "category": "movies",
-          "source": "Bangla movie channels",
-          "video_url": "https://www.youtube.com/watch?v=VQ9RxlIe9e4"
         },
         {
           "id": "wDie5I6OmI4",
@@ -844,7 +844,7 @@
       ]
     },
     "music": {
-      "updated_at": "2026-12-29T21:21:22.843Z",
+      "updated_at": "2026-12-30T02:48:31.448Z",
       "sources": [
         "UCID-e04-H5Luw7tKq25QS-w",
         "UC-OoFRlDgrTF44uqlwA3Bow",
@@ -1124,7 +1124,7 @@
       ]
     },
     "entertainment": {
-      "updated_at": "2026-12-29T21:21:22.923Z",
+      "updated_at": "2026-12-30T02:48:31.547Z",
       "sources": [
         "UCIjLRyywnG8olYXAEVYGYgQ"
       ],
@@ -1267,7 +1267,7 @@
       ]
     },
     "events": {
-      "updated_at": "2026-12-29T21:21:22.994Z",
+      "updated_at": "2026-12-30T02:48:31.693Z",
       "sources": [
         "UCCqIQrVd8vknHzLoYzg8OcQ"
       ],
@@ -1413,7 +1413,7 @@
   "own_channel": {
     "channel_id": "UC8uXgBrDjG1o_wVBbl4jB-Q",
     "channel_url": "https://www.youtube.com/@obirambanglanews24",
-    "updated_at": "2026-12-29T21:21:23.578Z",
+    "updated_at": "2026-12-30T02:48:32.179Z",
     "items": [
       {
         "id": "CMJmPJQNy0w",
