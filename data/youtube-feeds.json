@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31T17:58:10.547Z",
+  "updated_at": "2026-12-31T23:44:07.079Z",
   "source": "Public YouTube RSS feeds",
   "categories": {
     "highlights": {
-      "updated_at": "2026-12-31T17:58:09.106Z",
+      "updated_at": "2026-12-31T23:44:05.604Z",
       "sources": [
         "UCt2JXOLNxqry7B_4rRZME3Q",
         "UCpcTrCXblq78GZrTUTLWeBw",
@@ -12,6 +12,15 @@
         "UCbcxFkd6B9xUU54InHv4Tig"
       ],
       "items": [
+        {
+          "id": "2ZNr6Z7PfgQ",
+          "title": "The Bangladesh Cricket Board wishes everyone a Happy New Year 2027!",
+          "published_at": "2026-12-31T17:59:09+00:00",
+          "thumbnail_url": "https://i3.ytimg.com/vi/2ZNr6Z7PfgQ/hqdefault.jpg",
+          "category": "highlights",
+          "source": "ICC / official cricket highlights",
+          "video_url": "https://www.youtube.com/watch?v=2ZNr6Z7PfgQ"
+        },
         {
           "id": "BiM8pNCHawA",
           "title": "BLUE STAR END THE YEAR WITH A WIN! 🔥 | MATCH 13 | BLUE STAR VS ACME | CLEAR MEN D3 TROPHY T20 2026",
@@ -184,15 +193,6 @@
           "video_url": "https://www.youtube.com/watch?v=fFqNB5oUbqc"
         },
         {
-          "id": "MI83ECR0dD0",
-          "title": "PLAYER OF THE MATCH | MEHIDY HASAN MIRAZ 🎙️ | MATCH 11 | CLEAR MEN D3 TROPHY T20 2026.",
-          "published_at": "2026-12-31T07:14:52+00:00",
-          "thumbnail_url": "https://i2.ytimg.com/vi/MI83ECR0dD0/hqdefault.jpg",
-          "category": "highlights",
-          "source": "ICC / official cricket highlights",
-          "video_url": "https://www.youtube.com/watch?v=MI83ECR0dD0"
-        },
-        {
           "id": "zryA1IkQTag",
           "title": "Season's Best 2026 | Celebrating the BWF Player of the Year Award Winners",
           "published_at": "2026-12-31T05:00:11+00:00",
@@ -285,7 +285,7 @@
       ]
     },
     "natok": {
-      "updated_at": "2026-12-31T17:58:09.330Z",
+      "updated_at": "2026-12-31T23:44:05.918Z",
       "sources": [
         "UC9FHe3sU-2xmFyEOOHWGbxA",
         "UCEm3_CDVtH0uMtT5lrM5nTQ",
@@ -565,12 +565,21 @@
       ]
     },
     "movies": {
-      "updated_at": "2026-12-31T17:58:09.417Z",
+      "updated_at": "2026-12-31T23:44:06.104Z",
       "sources": [
         "UCBOmfqgTZi7yDp4-3Lr_3lA",
         "UCGBzBkV-MinlBvHBzZawfLQ"
       ],
       "items": [
+        {
+          "id": "1rCHznv1TSc",
+          "title": "Giant Bigfoot Hunts Girls in a Remote Cabin | Abominable | Full Sci Fi Horror Movie",
+          "published_at": "2026-12-31T23:00:11+00:00",
+          "thumbnail_url": "https://i2.ytimg.com/vi/1rCHznv1TSc/hqdefault.jpg",
+          "category": "movies",
+          "source": "Bangla movie channels",
+          "video_url": "https://www.youtube.com/watch?v=1rCHznv1TSc"
+        },
         {
           "id": "RnmAlQEY8NE",
           "title": "A Serial Killer Kidnapped His Girlfriend | A Prelude To Fear | Full 2026 Crime Thriller Movie",
@@ -743,15 +752,6 @@
           "video_url": "https://www.youtube.com/watch?v=obnZpzOREUU"
         },
         {
-          "id": "2JylZK4i2sI",
-          "title": "This Monster Tornado Strikes Texas On Christmas Day | Christmas Twister | Full 2026 Disaster Movie",
-          "published_at": "2026-12-26T23:00:04+00:00",
-          "thumbnail_url": "https://i3.ytimg.com/vi/2JylZK4i2sI/hqdefault.jpg",
-          "category": "movies",
-          "source": "Bangla movie channels",
-          "video_url": "https://www.youtube.com/watch?v=2JylZK4i2sI"
-        },
-        {
           "id": "1K_fuJiis7c",
           "title": "GOLMAAL RETURNS | Full Movie (HD) | Ajay Devgn, Kareena Kapoor, Arshad Warsi, Shreyas, Tusshar",
           "published_at": "2026-12-26T09:30:14+00:00",
@@ -844,7 +844,7 @@
       ]
     },
     "music": {
-      "updated_at": "2026-12-31T17:58:09.666Z",
+      "updated_at": "2026-12-31T23:44:06.348Z",
       "sources": [
         "UCID-e04-H5Luw7tKq25QS-w",
         "UC-OoFRlDgrTF44uqlwA3Bow",
@@ -1124,7 +1124,7 @@
       ]
     },
     "entertainment": {
-      "updated_at": "2026-12-31T17:58:09.829Z",
+      "updated_at": "2026-12-31T23:44:06.530Z",
       "sources": [
         "UCIjLRyywnG8olYXAEVYGYgQ"
       ],
@@ -1267,7 +1267,7 @@
       ]
     },
     "events": {
-      "updated_at": "2026-12-31T17:58:09.999Z",
+      "updated_at": "2026-12-31T23:44:06.534Z",
       "sources": [
         "UCCqIQrVd8vknHzLoYzg8OcQ"
       ],
@@ -1413,7 +1413,7 @@
   "own_channel": {
     "channel_id": "UC8uXgBrDjG1o_wVBbl4jB-Q",
     "channel_url": "https://www.youtube.com/@obirambanglanews24",
-    "updated_at": "2026-12-31T17:58:10.546Z",
+    "updated_at": "2026-12-31T23:44:07.079Z",
     "items": [
       {
         "id": "CMJmPJQNy0w",
