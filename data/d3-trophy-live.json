@@ -2,7 +2,7 @@
   "competition": "D3 T20 Trophy 2026-27",
   "source": "KhelNow",
   "source_url": "https://khelnow.com/cricket/competition/d3-t20-trophy-1592",
-  "updated_at": "2026-12-31T08:37:29Z",
+  "updated_at": "2026-12-31T16:47:31Z",
   "matches": [
     {
       "number": 1,
@@ -9485,19 +9485,195 @@
     },
     {
       "number": 12,
-      "status": "LIVE",
+      "status": "COMPLETED",
       "matchup": "Citizens Bank vs Fortune",
-      "summary": "12th Match • Shere Bangla National Stadium, Mirpur , Dhaka LIVE Citizens Bank Fortune *102/9 (17.5 ov)",
+      "summary": "Citizens Bank 111/2 (11.4 ov) vs Fortune 110/10 (19.5 ov) Result - Citizens Bank won by 8 wickets - CIB vs FRT 2026",
       "url": "https://khelnow.com/live-cricket-score/citizens-bank-vs-fortune-d3-t20-trophy-31st-december-2026-at-6-30-am-42347",
       "venue": "Shere Bangla National Stadium, Mirpur , Dhaka",
-      "live_score": "FRT 110/10 (19.5 ov)",
-      "match_state": "INNINGS BREAK",
+      "scorecard": {
+        "team": "Citizens Bank",
+        "score": "111/2",
+        "overs": "11.4",
+        "total": "111/2",
+        "batting": [
+          {
+            "name": "Iqbal Hosen",
+            "profile_url": "/players/iqbal-hosen-152709",
+            "dismissal": "c Md Abdullah b Shadhin Islam",
+            "runs": "18",
+            "balls": "11",
+            "fours": "2",
+            "sixes": "1",
+            "strike_rate": "163.63",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "Jishan Alam",
+            "profile_url": "/players/jishan-alam-112606",
+            "dismissal": "c TN Hasan b S Mia",
+            "runs": "35",
+            "balls": "21",
+            "fours": "2",
+            "sixes": "3",
+            "strike_rate": "166.66",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "Mohammad Naim Sheikh",
+            "profile_url": "/players/mohammad-naim-sheikh-63352",
+            "dismissal": "not out",
+            "runs": "48",
+            "balls": "30",
+            "fours": "5",
+            "sixes": "2",
+            "strike_rate": "160.00",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": true
+          },
+          {
+            "name": "Irfan Shukkur",
+            "profile_url": "/players/irfan-shukkur-43352",
+            "dismissal": "not out",
+            "runs": "6",
+            "balls": "8",
+            "fours": "1",
+            "sixes": "0",
+            "strike_rate": "75.00",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": true
+          }
+        ],
+        "bowling": [
+          {
+            "name": "Shamim Mia",
+            "profile_url": "/players/shamim-mia-48556",
+            "overs": "3",
+            "maidens": "0",
+            "runs": "25",
+            "wickets": "1",
+            "dots": "10",
+            "economy": "8.33"
+          },
+          {
+            "name": "Mohammad Musfik Hasan",
+            "profile_url": "/players/mohammad-musfik-hasan-156468",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "23",
+            "wickets": "0",
+            "dots": "5",
+            "economy": "11.50"
+          },
+          {
+            "name": "Shadhin Islam",
+            "profile_url": "/players/shadhin-islam-149079",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "18",
+            "wickets": "1",
+            "dots": "5",
+            "economy": "9.00"
+          },
+          {
+            "name": "Nuhayel Sandeed",
+            "profile_url": "/players/nuhayel-sandeed-138509",
+            "overs": "2.4",
+            "maidens": "0",
+            "runs": "20",
+            "wickets": "0",
+            "dots": "8",
+            "economy": "7.50"
+          },
+          {
+            "name": "Towhid Hridoy",
+            "profile_url": "/players/towhid-hridoy-63743",
+            "overs": "1",
+            "maidens": "0",
+            "runs": "18",
+            "wickets": "0",
+            "dots": "1",
+            "economy": "18.00"
+          },
+          {
+            "name": "Najmul Hossain Shanto",
+            "profile_url": "/players/najmul-hossain-shanto-1017",
+            "overs": "1",
+            "maidens": "0",
+            "runs": "7",
+            "wickets": "0",
+            "dots": "0",
+            "economy": "7.00"
+          }
+        ],
+        "extras": "4",
+        "extras_detail": "byes 0, leg byes 0, wides 4, no-balls 0",
+        "did_not_bat": [
+          "Anik Debbarma",
+          "Hasan Murad",
+          "Jaker Ali Anik",
+          "Leon Islam",
+          "Moin Khan",
+          "Sumon Khan",
+          "Tofael Ahmed"
+        ],
+        "fall_of_wickets": "46-1 (Iqbal Hosen, 4.1), 81-2 (Jishan Alam, 8.2)",
+        "partnerships": [
+          {
+            "wicket": "1st",
+            "batter_one": "Iqbal Hosen",
+            "batter_two": "Jishan Alam",
+            "runs": "46",
+            "balls": "25"
+          },
+          {
+            "wicket": "2nd",
+            "batter_one": "Jishan Alam",
+            "batter_two": "Mohammad Naim Sheikh",
+            "runs": "35",
+            "balls": "25"
+          },
+          {
+            "wicket": "3rd (unbroken)",
+            "batter_one": "Mohammad Naim Sheikh",
+            "batter_two": "Irfan Shukkur",
+            "runs": "30",
+            "balls": "20"
+          }
+        ]
+      },
+      "first_innings": {
+        "team": "Fortune",
+        "score": "110/2",
+        "overs": "19.5"
+      },
       "innings": [
         {
           "team": "Fortune",
-          "score": "110/10",
+          "score": "110/2",
           "overs": "19.5",
-          "total": "110/10",
+          "total": "110/2",
           "batting": [
             {
               "name": "Tanzid Hasan Tamim",
@@ -9815,28 +9991,205 @@
               "balls": "14"
             }
           ]
+        },
+        {
+          "team": "Citizens Bank",
+          "score": "111/2",
+          "overs": "11.4",
+          "total": "111/2",
+          "batting": [
+            {
+              "name": "Iqbal Hosen",
+              "profile_url": "/players/iqbal-hosen-152709",
+              "dismissal": "c Md Abdullah b Shadhin Islam",
+              "runs": "18",
+              "balls": "11",
+              "fours": "2",
+              "sixes": "1",
+              "strike_rate": "163.63",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Jishan Alam",
+              "profile_url": "/players/jishan-alam-112606",
+              "dismissal": "c TN Hasan b S Mia",
+              "runs": "35",
+              "balls": "21",
+              "fours": "2",
+              "sixes": "3",
+              "strike_rate": "166.66",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Mohammad Naim Sheikh",
+              "profile_url": "/players/mohammad-naim-sheikh-63352",
+              "dismissal": "not out",
+              "runs": "48",
+              "balls": "30",
+              "fours": "5",
+              "sixes": "2",
+              "strike_rate": "160.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            },
+            {
+              "name": "Irfan Shukkur",
+              "profile_url": "/players/irfan-shukkur-43352",
+              "dismissal": "not out",
+              "runs": "6",
+              "balls": "8",
+              "fours": "1",
+              "sixes": "0",
+              "strike_rate": "75.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            }
+          ],
+          "bowling": [
+            {
+              "name": "Shamim Mia",
+              "profile_url": "/players/shamim-mia-48556",
+              "overs": "3",
+              "maidens": "0",
+              "runs": "25",
+              "wickets": "1",
+              "dots": "10",
+              "economy": "8.33"
+            },
+            {
+              "name": "Mohammad Musfik Hasan",
+              "profile_url": "/players/mohammad-musfik-hasan-156468",
+              "overs": "2",
+              "maidens": "0",
+              "runs": "23",
+              "wickets": "0",
+              "dots": "5",
+              "economy": "11.50"
+            },
+            {
+              "name": "Shadhin Islam",
+              "profile_url": "/players/shadhin-islam-149079",
+              "overs": "2",
+              "maidens": "0",
+              "runs": "18",
+              "wickets": "1",
+              "dots": "5",
+              "economy": "9.00"
+            },
+            {
+              "name": "Nuhayel Sandeed",
+              "profile_url": "/players/nuhayel-sandeed-138509",
+              "overs": "2.4",
+              "maidens": "0",
+              "runs": "20",
+              "wickets": "0",
+              "dots": "8",
+              "economy": "7.50"
+            },
+            {
+              "name": "Towhid Hridoy",
+              "profile_url": "/players/towhid-hridoy-63743",
+              "overs": "1",
+              "maidens": "0",
+              "runs": "18",
+              "wickets": "0",
+              "dots": "1",
+              "economy": "18.00"
+            },
+            {
+              "name": "Najmul Hossain Shanto",
+              "profile_url": "/players/najmul-hossain-shanto-1017",
+              "overs": "1",
+              "maidens": "0",
+              "runs": "7",
+              "wickets": "0",
+              "dots": "0",
+              "economy": "7.00"
+            }
+          ],
+          "extras": "4",
+          "extras_detail": "byes 0, leg byes 0, wides 4, no-balls 0",
+          "did_not_bat": [
+            "Anik Debbarma",
+            "Hasan Murad",
+            "Jaker Ali Anik",
+            "Leon Islam",
+            "Moin Khan",
+            "Sumon Khan",
+            "Tofael Ahmed"
+          ],
+          "fall_of_wickets": "46-1 (Iqbal Hosen, 4.1), 81-2 (Jishan Alam, 8.2)",
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Iqbal Hosen",
+              "batter_two": "Jishan Alam",
+              "runs": "46",
+              "balls": "25"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Jishan Alam",
+              "batter_two": "Mohammad Naim Sheikh",
+              "runs": "35",
+              "balls": "25"
+            },
+            {
+              "wicket": "3rd (unbroken)",
+              "batter_one": "Mohammad Naim Sheikh",
+              "batter_two": "Irfan Shukkur",
+              "runs": "30",
+              "balls": "20"
+            }
+          ]
         }
       ],
-      "first_innings": {
-        "team": "Fortune",
-        "score": "110/10",
-        "overs": "19.5"
-      },
+      "scorecard_source": "Crictime"
+    },
+    {
+      "number": 13,
+      "status": "COMPLETED",
+      "matchup": "Acme vs Blue Star",
+      "summary": "Acme 105/10 (19.1 ov) vs Blue Star 108/6 (18 ov) Result - Blue Star won by 4 wickets - ACM vs BLS 2026",
+      "url": "https://khelnow.com/live-cricket-score/acme-vs-blue-star-d3-t20-trophy-31st-december-2026-at-12-00-pm-42348",
+      "venue": "Shere Bangla National Stadium, Mirpur , Dhaka",
       "scorecard": {
-        "team": "Fortune",
-        "score": "110/10",
-        "overs": "19.5",
-        "total": "110/10",
+        "team": "Blue Star",
+        "score": "108/6",
+        "overs": "18",
+        "total": "108/6",
         "batting": [
           {
-            "name": "Tanzid Hasan Tamim",
-            "profile_url": "/players/tanzid-hasan-tamim-63742",
-            "dismissal": "c S Khan b Moin Khan",
-            "runs": "11",
-            "balls": "8",
-            "fours": "2",
+            "name": "Sadikur Rahman",
+            "profile_url": "/players/sadikur-rahman-93720",
+            "dismissal": "b Nayeem Hasan",
+            "runs": "3",
+            "balls": "6",
+            "fours": "0",
             "sixes": "0",
-            "strike_rate": "137.50",
+            "strike_rate": "50.00",
             "overs": null,
             "maidens": null,
             "bowling_runs": null,
@@ -9846,14 +10199,14 @@
             "not_out": false
           },
           {
-            "name": "Najmul Hossain Shanto",
-            "profile_url": "/players/najmul-hossain-shanto-1017",
-            "dismissal": "lbw b Moin Khan",
-            "runs": "18",
-            "balls": "23",
-            "fours": "2",
-            "sixes": "0",
-            "strike_rate": "78.26",
+            "name": "Anamul Haque Bijoy",
+            "profile_url": "/players/anamul-haque-bijoy-108433",
+            "dismissal": "c PH Emon b A Saqlain",
+            "runs": "40",
+            "balls": "38",
+            "fours": "3",
+            "sixes": "1",
+            "strike_rate": "105.26",
             "overs": null,
             "maidens": null,
             "bowling_runs": null,
@@ -9863,14 +10216,14 @@
             "not_out": false
           },
           {
-            "name": "Towhid Hridoy",
-            "profile_url": "/players/towhid-hridoy-63743",
-            "dismissal": "lbw b H Murad",
-            "runs": "12",
-            "balls": "9",
-            "fours": "2",
+            "name": "Iftakhar Hossain Ifti",
+            "profile_url": "/players/iftakhar-hossain-ifti-121327",
+            "dismissal": "c Mahmudullah b Md Rubel",
+            "runs": "0",
+            "balls": "4",
+            "fours": "0",
             "sixes": "0",
-            "strike_rate": "133.33",
+            "strike_rate": "0.00",
             "overs": null,
             "maidens": null,
             "bowling_runs": null,
@@ -9880,9 +10233,26 @@
             "not_out": false
           },
           {
-            "name": "Md Abdullah",
-            "profile_url": "/players/md-abdullah-151945",
-            "dismissal": "c I Shukkur b H Murad",
+            "name": "Mahmudul Hasan Joy",
+            "profile_url": "/players/mahmudul-hasan-joy-94214",
+            "dismissal": "c Z Abrar b Rakibul Hasan",
+            "runs": "9",
+            "balls": "18",
+            "fours": "1",
+            "sixes": "0",
+            "strike_rate": "50.00",
+            "overs": null,
+            "maidens": null,
+            "bowling_runs": null,
+            "wickets": null,
+            "dots": null,
+            "economy": null,
+            "not_out": false
+          },
+          {
+            "name": "Afif Hossain",
+            "profile_url": "/players/afif-hossain-90539",
+            "dismissal": "b Nayeem Hasan",
             "runs": "0",
             "balls": "2",
             "fours": "0",
@@ -9897,82 +10267,14 @@
             "not_out": false
           },
           {
-            "name": "Akbar Ali",
-            "profile_url": "/players/akbar-ali-94112",
-            "dismissal": "b H Murad",
-            "runs": "1",
-            "balls": "2",
-            "fours": "0",
-            "sixes": "0",
-            "strike_rate": "50.00",
-            "overs": null,
-            "maidens": null,
-            "bowling_runs": null,
-            "wickets": null,
-            "dots": null,
-            "economy": null,
-            "not_out": false
-          },
-          {
-            "name": "Abdullah Al Mamun",
-            "profile_url": "/players/abdullah-al-mamun-114551",
-            "dismissal": "st I Shukkur b H Murad",
-            "runs": "3",
-            "balls": "7",
-            "fours": "0",
-            "sixes": "0",
-            "strike_rate": "42.85",
-            "overs": null,
-            "maidens": null,
-            "bowling_runs": null,
-            "wickets": null,
-            "dots": null,
-            "economy": null,
-            "not_out": false
-          },
-          {
-            "name": "Nuhayel Sandeed",
-            "profile_url": "/players/nuhayel-sandeed-138509",
-            "dismissal": "lbw b H Murad",
-            "runs": "1",
-            "balls": "7",
-            "fours": "0",
-            "sixes": "0",
-            "strike_rate": "14.28",
-            "overs": null,
-            "maidens": null,
-            "bowling_runs": null,
-            "wickets": null,
-            "dots": null,
-            "economy": null,
-            "not_out": false
-          },
-          {
-            "name": "Shabbir Roman",
-            "profile_url": "/players/shabbir-roman-156995",
-            "dismissal": "lbw b Anik Debbarma",
-            "runs": "33",
-            "balls": "26",
-            "fours": "2",
-            "sixes": "1",
-            "strike_rate": "126.92",
-            "overs": null,
-            "maidens": null,
-            "bowling_runs": null,
-            "wickets": null,
-            "dots": null,
-            "economy": null,
-            "not_out": false
-          },
-          {
-            "name": "Shamim Mia",
-            "profile_url": "/players/shamim-mia-48556",
+            "name": "Nurul Hasan",
+            "profile_url": "/players/nurul-hasan-1743",
             "dismissal": "not out",
-            "runs": "14",
-            "balls": "26",
-            "fours": "0",
-            "sixes": "0",
-            "strike_rate": "53.84",
+            "runs": "48",
+            "balls": "36",
+            "fours": "4",
+            "sixes": "2",
+            "strike_rate": "133.33",
             "overs": null,
             "maidens": null,
             "bowling_runs": null,
@@ -9982,9 +10284,9 @@
             "not_out": true
           },
           {
-            "name": "Mohammad Musfik Hasan",
-            "profile_url": "/players/mohammad-musfik-hasan-156468",
-            "dismissal": "c I Shukkur b Anik Debbarma",
+            "name": "Anamul Haque Anam",
+            "profile_url": "/players/anamul-haque-anam-154141",
+            "dismissal": "c Nayeem Hasan b A Saqlain",
             "runs": "0",
             "balls": "1",
             "fours": "0",
@@ -9999,160 +10301,761 @@
             "not_out": false
           },
           {
-            "name": "Shadhin Islam",
-            "profile_url": "/players/shadhin-islam-149079",
-            "dismissal": "c J Alam b Tofael Ahmed",
-            "runs": "6",
-            "balls": "8",
+            "name": "Abu Hasim",
+            "profile_url": "/players/abu-hasim-120513",
+            "dismissal": "not out",
+            "runs": "5",
+            "balls": "3",
             "fours": "1",
             "sixes": "0",
-            "strike_rate": "75.00",
+            "strike_rate": "166.66",
             "overs": null,
             "maidens": null,
             "bowling_runs": null,
             "wickets": null,
             "dots": null,
             "economy": null,
-            "not_out": false
+            "not_out": true
           }
         ],
         "bowling": [
           {
-            "name": "Leon Islam",
-            "profile_url": "/players/leon-islam-138414",
+            "name": "Md Rubel",
+            "profile_url": "/players/md-rubel-152752",
             "overs": "4",
             "maidens": "0",
-            "runs": "18",
-            "wickets": "0",
-            "dots": "7",
-            "economy": "4.50"
-          },
-          {
-            "name": "Moin Khan",
-            "profile_url": "/players/moin-khan-90594",
-            "overs": "4",
-            "maidens": "0",
-            "runs": "18",
-            "wickets": "2",
-            "dots": "12",
-            "economy": "4.50"
-          },
-          {
-            "name": "Tofael Ahmed",
-            "profile_url": "/players/tofael-ahmed-138569",
-            "overs": "3.5",
-            "maidens": "0",
-            "runs": "26",
+            "runs": "16",
             "wickets": "1",
             "dots": "12",
-            "economy": "6.78"
+            "economy": "4.00"
           },
           {
-            "name": "Anik Debbarma",
-            "profile_url": "/players/anik-debbarma-156425",
+            "name": "Rakibul Hasan",
+            "profile_url": "/players/rakibul-hasan-8180",
             "overs": "4",
             "maidens": "0",
-            "runs": "31",
+            "runs": "22",
+            "wickets": "1",
+            "dots": "12",
+            "economy": "5.50"
+          },
+          {
+            "name": "Nayeem Hasan",
+            "profile_url": "/players/nayeem-hasan-90620",
+            "overs": "3",
+            "maidens": "0",
+            "runs": "25",
             "wickets": "2",
-            "dots": "7",
-            "economy": "7.75"
+            "dots": "8",
+            "economy": "8.33"
           },
           {
-            "name": "Hasan Murad",
-            "profile_url": "/players/hasan-murad-63349",
-            "overs": "4",
+            "name": "Ahrar Amin",
+            "profile_url": "/players/ahrar-amin-124919",
+            "overs": "3",
             "maidens": "0",
-            "runs": "12",
-            "wickets": "5",
-            "dots": "15",
-            "economy": "3.00"
+            "runs": "16",
+            "wickets": "0",
+            "dots": "8",
+            "economy": "5.33"
+          },
+          {
+            "name": "Zawad Abrar",
+            "profile_url": "/players/zawad-abrar-147224",
+            "overs": "1",
+            "maidens": "0",
+            "runs": "5",
+            "wickets": "0",
+            "dots": "1",
+            "economy": "5.00"
+          },
+          {
+            "name": "Ruyel Miah",
+            "profile_url": "/players/ruyel-miah-94255",
+            "overs": "2",
+            "maidens": "0",
+            "runs": "22",
+            "wickets": "0",
+            "dots": "2",
+            "economy": "11.00"
+          },
+          {
+            "name": "Abdul Gaffar Saqlain",
+            "profile_url": "/players/abdul-gaffar-saqlain-133629",
+            "overs": "1",
+            "maidens": "0",
+            "runs": "1",
+            "wickets": "2",
+            "dots": "5",
+            "economy": "1.00"
           }
         ],
-        "extras": "11",
-        "extras_detail": "byes 3, leg byes 2, wides 6, no-balls 0",
-        "did_not_bat": [],
-        "fall_of_wickets": "16-1 (Tanzid Hasan Tamim, 1.6), 46-2 (Towhid Hridoy, 6.1), 46-3 (Md Abdullah, 6.3), 48-4 (Akbar Ali, 6.6), 48-5 (Najmul Hossain Shanto, 7.2), 49-6 (Nuhayel Sandeed, 8.3), 60-7 (Abdullah Al Mamun, 10.5), 100-8 (Shabbir Roman, 17.2), 100-9 (Mohammad Musfik Hasan, 17.3), 110-10 (Shadhin Islam, 19.5)",
+        "extras": "3",
+        "extras_detail": "byes 0, leg byes 1, wides 2, no-balls 0",
+        "did_not_bat": [
+          "Easin Hossain",
+          "Sofor Ali",
+          "Nahid Rana"
+        ],
+        "fall_of_wickets": "21-1 (Sadikur Rahman, 2.4), 22-2 (Iftakhar Hossain Ifti, 3.3), 38-3 (Mahmudul Hasan Joy, 7.6), 39-4 (Afif Hossain, 8.3), 93-5 (Anamul Haque Bijoy, 16.4), 93-6 (Anamul Haque Anam, 16.5)",
         "partnerships": [
           {
             "wicket": "1st",
-            "batter_one": "Tanzid Hasan Tamim",
-            "batter_two": "Najmul Hossain Shanto",
-            "runs": "16",
-            "balls": "12"
+            "batter_one": "Sadikur Rahman",
+            "batter_two": "Anamul Haque Bijoy",
+            "runs": "21",
+            "balls": "16"
           },
           {
             "wicket": "2nd",
-            "batter_one": "Towhid Hridoy",
-            "batter_two": "Najmul Hossain Shanto",
-            "runs": "30",
-            "balls": "25"
+            "batter_one": "Iftakhar Hossain Ifti",
+            "batter_two": "Anamul Haque Bijoy",
+            "runs": "1",
+            "balls": "5"
           },
           {
             "wicket": "3rd",
-            "batter_one": "Md Abdullah",
-            "batter_two": "Najmul Hossain Shanto",
-            "runs": "0",
-            "balls": "2"
+            "batter_one": "Mahmudul Hasan Joy",
+            "batter_two": "Anamul Haque Bijoy",
+            "runs": "16",
+            "balls": "27"
           },
           {
             "wicket": "4th",
-            "batter_one": "Akbar Ali",
-            "batter_two": "Najmul Hossain Shanto",
-            "runs": "2",
+            "batter_one": "Afif Hossain",
+            "batter_two": "Anamul Haque Bijoy",
+            "runs": "1",
             "balls": "3"
           },
           {
             "wicket": "5th",
-            "batter_one": "Najmul Hossain Shanto",
-            "batter_two": "Abdullah Al Mamun",
-            "runs": "0",
-            "balls": "2"
+            "batter_one": "Anamul Haque Bijoy",
+            "batter_two": "Nurul Hasan",
+            "runs": "54",
+            "balls": "49"
           },
           {
             "wicket": "6th",
-            "batter_one": "Nuhayel Sandeed",
-            "batter_two": "Abdullah Al Mamun",
-            "runs": "1",
-            "balls": "7"
-          },
-          {
-            "wicket": "7th",
-            "batter_one": "Abdullah Al Mamun",
-            "batter_two": "Shabbir Roman",
-            "runs": "11",
-            "balls": "14"
-          },
-          {
-            "wicket": "8th",
-            "batter_one": "Shabbir Roman",
-            "batter_two": "Shamim Mia",
-            "runs": "40",
-            "balls": "39"
-          },
-          {
-            "wicket": "9th",
-            "batter_one": "Mohammad Musfik Hasan",
-            "batter_two": "Shamim Mia",
+            "batter_one": "Anamul Haque Anam",
+            "batter_two": "Nurul Hasan",
             "runs": "0",
             "balls": "1"
           },
           {
-            "wicket": "10th",
-            "batter_one": "Shadhin Islam",
-            "batter_two": "Shamim Mia",
-            "runs": "10",
-            "balls": "14"
+            "wicket": "7th (unbroken)",
+            "batter_one": "Abu Hasim",
+            "batter_two": "Nurul Hasan",
+            "runs": "15",
+            "balls": "7"
           }
         ]
       },
+      "first_innings": {
+        "team": "Acme",
+        "score": "105/6",
+        "overs": "19.1"
+      },
+      "innings": [
+        {
+          "team": "Acme",
+          "score": "105/6",
+          "overs": "19.1",
+          "total": "105/6",
+          "batting": [
+            {
+              "name": "Zawad Abrar",
+              "profile_url": "/players/zawad-abrar-147224",
+              "dismissal": "st N Hasan b E Hossain",
+              "runs": "5",
+              "balls": "8",
+              "fours": "1",
+              "sixes": "0",
+              "strike_rate": "62.50",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Khalid Hasan",
+              "profile_url": "/players/khalid-hasan-126188",
+              "dismissal": "c I H Ifti b A H Anam",
+              "runs": "3",
+              "balls": "11",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "27.27",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Alamin Hossain",
+              "profile_url": "/players/alamin-hossain-156700",
+              "dismissal": "c A Hasim b A H Anam",
+              "runs": "0",
+              "balls": "7",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "0.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Parvez Hossain Emon",
+              "profile_url": "/players/parvez-hossain-emon-94776",
+              "dismissal": "c A Hasim b E Hossain",
+              "runs": "1",
+              "balls": "3",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "33.33",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Ahrar Amin",
+              "profile_url": "/players/ahrar-amin-124919",
+              "dismissal": "c E Hossain b N Rana",
+              "runs": "4",
+              "balls": "11",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "36.36",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Mahmudullah",
+              "profile_url": "/players/mahmudullah-346",
+              "dismissal": "c N Hasan b Sofor Ali",
+              "runs": "19",
+              "balls": "18",
+              "fours": "1",
+              "sixes": "1",
+              "strike_rate": "105.55",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Nayeem Hasan",
+              "profile_url": "/players/nayeem-hasan-90620",
+              "dismissal": "b E Hossain",
+              "runs": "13",
+              "balls": "18",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "72.22",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Abdul Gaffar Saqlain",
+              "profile_url": "/players/abdul-gaffar-saqlain-133629",
+              "dismissal": "c E Hossain b Sofor Ali",
+              "runs": "8",
+              "balls": "9",
+              "fours": "1",
+              "sixes": "0",
+              "strike_rate": "88.88",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Rakibul Hasan",
+              "profile_url": "/players/rakibul-hasan-8180",
+              "dismissal": "c & b N Rana",
+              "runs": "24",
+              "balls": "15",
+              "fours": "2",
+              "sixes": "1",
+              "strike_rate": "160.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Md Rubel",
+              "profile_url": "/players/md-rubel-152752",
+              "dismissal": "st N Hasan b A H Anam",
+              "runs": "1",
+              "balls": "2",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "50.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Ruyel Miah",
+              "profile_url": "/players/ruyel-miah-94255",
+              "dismissal": "not out",
+              "runs": "19",
+              "balls": "13",
+              "fours": "2",
+              "sixes": "0",
+              "strike_rate": "146.15",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            }
+          ],
+          "bowling": [
+            {
+              "name": "Abu Hasim",
+              "profile_url": "/players/abu-hasim-120513",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "17",
+              "wickets": "0",
+              "dots": "13",
+              "economy": "4.25"
+            },
+            {
+              "name": "Anamul Haque Anam",
+              "profile_url": "/players/anamul-haque-anam-154141",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "15",
+              "wickets": "3",
+              "dots": "15",
+              "economy": "3.75"
+            },
+            {
+              "name": "Easin Hossain",
+              "profile_url": "/players/easin-hossain-156431",
+              "overs": "4",
+              "maidens": "1",
+              "runs": "10",
+              "wickets": "3",
+              "dots": "16",
+              "economy": "2.50"
+            },
+            {
+              "name": "Nahid Rana",
+              "profile_url": "/players/nahid-rana-123577",
+              "overs": "3.1",
+              "maidens": "0",
+              "runs": "28",
+              "wickets": "2",
+              "dots": "7",
+              "economy": "8.84"
+            },
+            {
+              "name": "Sofor Ali",
+              "profile_url": "/players/sofor-ali-63416",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "35",
+              "wickets": "2",
+              "dots": "9",
+              "economy": "8.75"
+            }
+          ],
+          "extras": "8",
+          "extras_detail": "byes 0, leg byes 0, wides 8, no-balls 0",
+          "did_not_bat": [],
+          "fall_of_wickets": "13-1 (Zawad Abrar, 2.3), 13-2 (Khalid Hasan, 3.4), 14-3 (Parvez Hossain Emon, 4.2), 14-4 (Alamin Hossain, 5.3), 31-5 (Ahrar Amin, 7.6), 45-6 (Mahmudullah, 11.2), 56-7 (Abdul Gaffar Saqlain, 13.3), 62-8 (Nayeem Hasan, 14.3), 63-9 (Md Rubel, 15.1), 105-10 (Rakibul Hasan, 19.1)",
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Zawad Abrar",
+              "batter_two": "Khalid Hasan",
+              "runs": "13",
+              "balls": "15"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Khalid Hasan",
+              "batter_two": "Alamin Hossain",
+              "runs": "0",
+              "balls": "7"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Parvez Hossain Emon",
+              "batter_two": "Alamin Hossain",
+              "runs": "1",
+              "balls": "4"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Alamin Hossain",
+              "batter_two": "Ahrar Amin",
+              "runs": "0",
+              "balls": "7"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Ahrar Amin",
+              "batter_two": "Mahmudullah",
+              "runs": "17",
+              "balls": "15"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Mahmudullah",
+              "batter_two": "Nayeem Hasan",
+              "runs": "14",
+              "balls": "20"
+            },
+            {
+              "wicket": "7th",
+              "batter_one": "Abdul Gaffar Saqlain",
+              "batter_two": "Nayeem Hasan",
+              "runs": "11",
+              "balls": "13"
+            },
+            {
+              "wicket": "8th",
+              "batter_one": "Nayeem Hasan",
+              "batter_two": "Rakibul Hasan",
+              "runs": "6",
+              "balls": "6"
+            },
+            {
+              "wicket": "9th",
+              "batter_one": "Md Rubel",
+              "batter_two": "Rakibul Hasan",
+              "runs": "1",
+              "balls": "4"
+            },
+            {
+              "wicket": "10th",
+              "batter_one": "Rakibul Hasan",
+              "batter_two": "Ruyel Miah",
+              "runs": "42",
+              "balls": "24"
+            }
+          ]
+        },
+        {
+          "team": "Blue Star",
+          "score": "108/6",
+          "overs": "18",
+          "total": "108/6",
+          "batting": [
+            {
+              "name": "Sadikur Rahman",
+              "profile_url": "/players/sadikur-rahman-93720",
+              "dismissal": "b Nayeem Hasan",
+              "runs": "3",
+              "balls": "6",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "50.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Anamul Haque Bijoy",
+              "profile_url": "/players/anamul-haque-bijoy-108433",
+              "dismissal": "c PH Emon b A Saqlain",
+              "runs": "40",
+              "balls": "38",
+              "fours": "3",
+              "sixes": "1",
+              "strike_rate": "105.26",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Iftakhar Hossain Ifti",
+              "profile_url": "/players/iftakhar-hossain-ifti-121327",
+              "dismissal": "c Mahmudullah b Md Rubel",
+              "runs": "0",
+              "balls": "4",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "0.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Mahmudul Hasan Joy",
+              "profile_url": "/players/mahmudul-hasan-joy-94214",
+              "dismissal": "c Z Abrar b Rakibul Hasan",
+              "runs": "9",
+              "balls": "18",
+              "fours": "1",
+              "sixes": "0",
+              "strike_rate": "50.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Afif Hossain",
+              "profile_url": "/players/afif-hossain-90539",
+              "dismissal": "b Nayeem Hasan",
+              "runs": "0",
+              "balls": "2",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "0.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Nurul Hasan",
+              "profile_url": "/players/nurul-hasan-1743",
+              "dismissal": "not out",
+              "runs": "48",
+              "balls": "36",
+              "fours": "4",
+              "sixes": "2",
+              "strike_rate": "133.33",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            },
+            {
+              "name": "Anamul Haque Anam",
+              "profile_url": "/players/anamul-haque-anam-154141",
+              "dismissal": "c Nayeem Hasan b A Saqlain",
+              "runs": "0",
+              "balls": "1",
+              "fours": "0",
+              "sixes": "0",
+              "strike_rate": "0.00",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": false
+            },
+            {
+              "name": "Abu Hasim",
+              "profile_url": "/players/abu-hasim-120513",
+              "dismissal": "not out",
+              "runs": "5",
+              "balls": "3",
+              "fours": "1",
+              "sixes": "0",
+              "strike_rate": "166.66",
+              "overs": null,
+              "maidens": null,
+              "bowling_runs": null,
+              "wickets": null,
+              "dots": null,
+              "economy": null,
+              "not_out": true
+            }
+          ],
+          "bowling": [
+            {
+              "name": "Md Rubel",
+              "profile_url": "/players/md-rubel-152752",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "16",
+              "wickets": "1",
+              "dots": "12",
+              "economy": "4.00"
+            },
+            {
+              "name": "Rakibul Hasan",
+              "profile_url": "/players/rakibul-hasan-8180",
+              "overs": "4",
+              "maidens": "0",
+              "runs": "22",
+              "wickets": "1",
+              "dots": "12",
+              "economy": "5.50"
+            },
+            {
+              "name": "Nayeem Hasan",
+              "profile_url": "/players/nayeem-hasan-90620",
+              "overs": "3",
+              "maidens": "0",
+              "runs": "25",
+              "wickets": "2",
+              "dots": "8",
+              "economy": "8.33"
+            },
+            {
+              "name": "Ahrar Amin",
+              "profile_url": "/players/ahrar-amin-124919",
+              "overs": "3",
+              "maidens": "0",
+              "runs": "16",
+              "wickets": "0",
+              "dots": "8",
+              "economy": "5.33"
+            },
+            {
+              "name": "Zawad Abrar",
+              "profile_url": "/players/zawad-abrar-147224",
+              "overs": "1",
+              "maidens": "0",
+              "runs": "5",
+              "wickets": "0",
+              "dots": "1",
+              "economy": "5.00"
+            },
+            {
+              "name": "Ruyel Miah",
+              "profile_url": "/players/ruyel-miah-94255",
+              "overs": "2",
+              "maidens": "0",
+              "runs": "22",
+              "wickets": "0",
+              "dots": "2",
+              "economy": "11.00"
+            },
+            {
+              "name": "Abdul Gaffar Saqlain",
+              "profile_url": "/players/abdul-gaffar-saqlain-133629",
+              "overs": "1",
+              "maidens": "0",
+              "runs": "1",
+              "wickets": "2",
+              "dots": "5",
+              "economy": "1.00"
+            }
+          ],
+          "extras": "3",
+          "extras_detail": "byes 0, leg byes 1, wides 2, no-balls 0",
+          "did_not_bat": [
+            "Easin Hossain",
+            "Sofor Ali",
+            "Nahid Rana"
+          ],
+          "fall_of_wickets": "21-1 (Sadikur Rahman, 2.4), 22-2 (Iftakhar Hossain Ifti, 3.3), 38-3 (Mahmudul Hasan Joy, 7.6), 39-4 (Afif Hossain, 8.3), 93-5 (Anamul Haque Bijoy, 16.4), 93-6 (Anamul Haque Anam, 16.5)",
+          "partnerships": [
+            {
+              "wicket": "1st",
+              "batter_one": "Sadikur Rahman",
+              "batter_two": "Anamul Haque Bijoy",
+              "runs": "21",
+              "balls": "16"
+            },
+            {
+              "wicket": "2nd",
+              "batter_one": "Iftakhar Hossain Ifti",
+              "batter_two": "Anamul Haque Bijoy",
+              "runs": "1",
+              "balls": "5"
+            },
+            {
+              "wicket": "3rd",
+              "batter_one": "Mahmudul Hasan Joy",
+              "batter_two": "Anamul Haque Bijoy",
+              "runs": "16",
+              "balls": "27"
+            },
+            {
+              "wicket": "4th",
+              "batter_one": "Afif Hossain",
+              "batter_two": "Anamul Haque Bijoy",
+              "runs": "1",
+              "balls": "3"
+            },
+            {
+              "wicket": "5th",
+              "batter_one": "Anamul Haque Bijoy",
+              "batter_two": "Nurul Hasan",
+              "runs": "54",
+              "balls": "49"
+            },
+            {
+              "wicket": "6th",
+              "batter_one": "Anamul Haque Anam",
+              "batter_two": "Nurul Hasan",
+              "runs": "0",
+              "balls": "1"
+            },
+            {
+              "wicket": "7th (unbroken)",
+              "batter_one": "Abu Hasim",
+              "batter_two": "Nurul Hasan",
+              "runs": "15",
+              "balls": "7"
+            }
+          ]
+        }
+      ],
       "scorecard_source": "Crictime"
-    },
-    {
-      "number": 13,
-      "status": "UPCOMING",
-      "matchup": "Acme vs Blue Star",
-      "summary": "13th Match • Shere Bangla National Stadium, Mirpur , Dhaka SCHEDULED Acme Blue Star",
-      "url": "https://khelnow.com/live-cricket-score/acme-vs-blue-star-d3-t20-trophy-31st-december-2026-at-12-00-pm-42348"
     },
     {
       "number": 14,
